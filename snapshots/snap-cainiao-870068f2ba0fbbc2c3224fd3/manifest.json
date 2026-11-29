@@ -1,0 +1,90 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:4a5a76ae772e2978cd068b962bcef484aad56810082ee4141bcdc74ea6c89d23",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-cainiao-001-848b902ecd1f"
+      ],
+      "service_id": "cainiao",
+      "type": "domain",
+      "value": "gpn.cainiao.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "1fdfc4ca4f18a67e15964506aefa3439a0e71d284d1ae29c062a0686099090ea",
+  "created_at": "2026-11-29T10:30:24.143457+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "gpn.cainiao.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "gpn.cainiao.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "848b902ecd1f5dd78a28d3c471d4873b0079b354c1556ff4bb1b7eb6dbd0a8de",
+      "domains_extracted": 1,
+      "evidence_id": "EV-cainiao-001-848b902ecd1f",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://gpn.cainiao.com/",
+      "retrieved_at": "2026-11-29T10:30:24.086648+00:00",
+      "service_id": "cainiao",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://gpn.cainiao.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "c6f0acfd4eb82c605ccccbf84a4a63338f4b88daed7ac6eb341a1a1f625c91d6",
+  "generator_digest": "f4f8ee1e6996c0eacc7e1fe5705907063f45b1abd7a942e20f890215181a5209",
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "70093b9709724c22863c6f1840b5cb8e31afcd4b768d3c3a454a1a94ffb30d11",
+  "previous_domain_count": 1,
+  "release_digest": "870068f2ba0fbbc2c3224fd3440ec0b94b823910eb44147ede2ef8ec464c42a3",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "b983e4620f22fa21a07e54d2bbe011292c11847bfc89ba055518f0cc47d58b67",
+  "service_id": "cainiao",
+  "snapshot_content_sha256": "1fdfc4ca4f18a67e15964506aefa3439a0e71d284d1ae29c062a0686099090ea",
+  "snapshot_id": "snap-cainiao-870068f2ba0fbbc2c3224fd3",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://gpn.cainiao.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}
