@@ -24,6 +24,8 @@ This change registers three independent official discovery inputs. It does **not
 
 The changelog records the 2026-10-28 deprecation of SSH access through `bitbucket.org` in favor of `ssh.bitbucket.org`. The official firewall document groups the four exact Bitbucket hosts in its host allowlist. It also documents CloudFront static content delivery; CloudFront is shared infrastructure and is **not** included in this service boundary.
 
+For Source's automated evidence capture, the API host is bound to Atlassian Support's [Using API tokens](https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/) documentation, which provides canonical requests to `https://api.bitbucket.org/2.0`. The detailed [REST API reference](https://developer.atlassian.com/cloud/bitbucket/rest/) remains a curated role/reference citation, but its full HTML capture currently fails in the existing extractor with `Invalid IPv6 URL`; it is therefore not used as an automated extraction input. This is a parser-compatibility exclusion, not a relaxation of the exact host boundary.
+
 Excluded: `*.atlassian.com`, `*.cloudfront.net`, other Atlassian products and any IP/ASN range not explicitly bound to Bitbucket.
 
 ## npm

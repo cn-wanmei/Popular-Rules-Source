@@ -6494,13 +6494,13 @@ services:
     ecosystem: atlassian
     official_sources:
     - https://bitbucket.org/
-    - https://developer.atlassian.com/cloud/bitbucket/rest/
+    - https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/
     - https://developer.atlassian.com/cloud/bitbucket/changelog/
     - https://support.atlassian.com/bitbucket-cloud/docs/what-are-the-bitbucket-cloud-ip-addresses-i-should-use-to-configure-my-corporate-firewall/
     source_bindings:
     - url: https://bitbucket.org/
       adapter: official_web
-    - url: https://developer.atlassian.com/cloud/bitbucket/rest/
+    - url: https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/
       adapter: official_web
     - url: https://developer.atlassian.com/cloud/bitbucket/changelog/
       adapter: official_web
