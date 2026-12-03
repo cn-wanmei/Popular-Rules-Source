@@ -1631,8 +1631,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "3a5058ab7f395c4f891fbe959f3994b334de429c208961197262f4a6f085dd5d",
-      "snapshot_id": "snap-mediatek-3a5058ab7f395c4f891fbe95",
+      "release_digest": "98d3f4141a284d44120f3dfc0f22e46252ada84cd6a16ce657b075be7543535c",
+      "snapshot_id": "snap-mediatek-98d3f4141a284d44120f3dfc",
       "verified": true
     },
     "mercadolibre": {
@@ -1641,8 +1641,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "72e02539198c81ef2c627b9e3498daa74231ef8a972c69899dda68e109932d69",
-      "snapshot_id": "snap-mercadolibre-72e02539198c81ef2c627b9e",
+      "release_digest": "50dba246f852655008d010de9d912ee123b4ddbdcac666f7e6cf52f090ad13aa",
+      "snapshot_id": "snap-mercadolibre-50dba246f852655008d010de",
       "verified": true
     },
     "messenger": {
@@ -1681,8 +1681,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "c623fa4dfa08afb2485ebd6dfdc0ba7ed495a73fd2b50529aaff08d5451956da",
-      "snapshot_id": "snap-micron-c623fa4dfa08afb2485ebd6d",
+      "release_digest": "af3503db852490e64045ba721aba729bed4db2a5c4e6cd6308bd186456114053",
+      "snapshot_id": "snap-micron-af3503db852490e64045ba72",
       "verified": true
     },
     "migu": {
@@ -1701,8 +1701,8 @@
       "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "6799e98495054760dc13b1d335b36886719a730965b6ea34f172f7d2ffac015f",
-      "snapshot_id": "snap-mihome-6799e98495054760dc13b1d3",
+      "release_digest": "cf92053a210d1ed56c249cd4e102043c4e524d33c64bf52ac2b07074bcc13f6b",
+      "snapshot_id": "snap-mihome-cf92053a210d1ed56c249cd4",
       "verified": true
     },
     "minimax": {
@@ -1811,8 +1811,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "4c8e7d6ce10326bcc790e3901d0316e5779278b8dc2c2d20c4f99a7926906493",
-      "snapshot_id": "snap-nec-4c8e7d6ce10326bcc790e390",
+      "release_digest": "9bb793a45e1fa4367b1710e2bbcb8bd1239af99248158c0e411888edeacf7cb5",
+      "snapshot_id": "snap-nec-9bb793a45e1fa4367b1710e2",
       "verified": true
     },
     "netapp": {
@@ -1821,8 +1821,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "71f2982a4221f967c1411b304b7703bdb6a67ff2227815b3e419c775c054298e",
-      "snapshot_id": "snap-netapp-71f2982a4221f967c1411b30",
+      "release_digest": "f6654154644898f005d99863d57a8e72fee5079ca515404438058599d0325fea",
+      "snapshot_id": "snap-netapp-f6654154644898f005d99863",
       "verified": true
     },
     "neteasemail": {
@@ -1851,8 +1851,8 @@
       "domain_count": 31,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "4a9fea7b748ec7a5477b5afca3a3aa932750a45e1868ee61bb8f6178e3f45f43",
-      "snapshot_id": "snap-netflix-4a9fea7b748ec7a5477b5afc",
+      "release_digest": "267e5983ab57eeda50034b4850ef2b5f0aa8dfed32a029a26ae5c416409980cb",
+      "snapshot_id": "snap-netflix-267e5983ab57eeda50034b48",
       "verified": true
     },
     "nintendo": {
@@ -1861,8 +1861,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "bbb61f74f242ffe8080ec511482a332644354ce1bec4c36d1a77fa09affa89c4",
-      "snapshot_id": "snap-nintendo-bbb61f74f242ffe8080ec511",
+      "release_digest": "f1f6d3c469fef2ef353072c6a378de34a63a5e8f308b70a78095a4f2f47f653a",
+      "snapshot_id": "snap-nintendo-f1f6d3c469fef2ef353072c6",
       "verified": true
     },
     "nokia": {
@@ -1871,8 +1871,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "4d047ac60661230d40440584c08a50796893787a22831fef3341ba56364a8f8b",
-      "snapshot_id": "snap-nokia-4d047ac60661230d40440584",
+      "release_digest": "6d104902bc41929695157c253ead5d670e0a24939fe2a7f5070b127ab56f79ee",
+      "snapshot_id": "snap-nokia-6d104902bc41929695157c25",
       "verified": true
     },
     "nvidia": {
@@ -1971,8 +1971,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "5a54fb64da0821f279163f597415c062fadd3e2529445ac1dfaecc14a82b3b8c",
-      "snapshot_id": "snap-paloalto-5a54fb64da0821f279163f59",
+      "release_digest": "d0523f74545bb2e0d783d570222276aff01a325a97122c37da71b3ce85fd1149",
+      "snapshot_id": "snap-paloalto-d0523f74545bb2e0d783d570",
       "verified": true
     },
     "panasonic": {
@@ -1981,8 +1981,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "faffbdce3088c370c5ea0f3736ad1081f13cd1503c854f8c92e7dceccadf844f",
-      "snapshot_id": "snap-panasonic-faffbdce3088c370c5ea0f37",
+      "release_digest": "d9dd1a00047fc636c6e8f220fb37d2f82fe6914c3c31011e0ddad380bd730071",
+      "snapshot_id": "snap-panasonic-d9dd1a00047fc636c6e8f220",
       "verified": true
     },
     "perfectworld": {
@@ -1991,8 +1991,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "9a421ed26077499a706e5016647cd590da813335983b4ee17b8719cd92cd5f6e",
-      "snapshot_id": "snap-perfectworld-9a421ed26077499a706e5016",
+      "release_digest": "81477fa4bad9a606b56e34897a1f624b9702206cc175d1ad233466dda4bccd52",
+      "snapshot_id": "snap-perfectworld-81477fa4bad9a606b56e3489",
       "verified": true
     },
     "perplexity": {
@@ -2011,8 +2011,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "992aecb3897341bcc90339451107f231ac6049a9d7c67ed71d59d8a375be4921",
-      "snapshot_id": "snap-pingan-992aecb3897341bcc9033945",
+      "release_digest": "1c5941b50e0471c375360c70685a8e910100ce44d95dc9f8ff73bc28fb3839e5",
+      "snapshot_id": "snap-pingan-1c5941b50e0471c375360c70",
       "verified": true
     },
     "powerbi": {
@@ -2063,8 +2063,8 @@
       "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "12c6f036639942d04d7ee66c5f74d6f26490a1164905f6f027109cf0ba5a87d6",
-      "snapshot_id": "snap-qqdoc-12c6f036639942d04d7ee66c",
+      "release_digest": "3a67710b3c47a1912b1db7ad8c5363357c64bad1c92c2d8b63a0e5b2b85d5462",
+      "snapshot_id": "snap-qqdoc-3a67710b3c47a1912b1db7ad",
       "verified": true
     },
     "qqmail": {
@@ -2123,8 +2123,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "f8458865f186cb7357dcd461292c035af5220750915de533c03f844a4fc6ccdf",
-      "snapshot_id": "snap-rakuten-f8458865f186cb7357dcd461",
+      "release_digest": "0e5f7197946f7d6400b9f9da0be8f6ba58320a0a6b345cb7c730883e8d9e75bf",
+      "snapshot_id": "snap-rakuten-0e5f7197946f7d6400b9f9da",
       "verified": true
     },
     "roblox": {
@@ -2143,8 +2143,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "aed896bf6ee23a7679b7a5c7913ec7fb81d4000e97484134eccf3120fef0c253",
-      "snapshot_id": "snap-roborock-aed896bf6ee23a7679b7a5c7",
+      "release_digest": "58ca0d40d74e150bc4c2ed6a4deac647f86e7c529aacc45c58f7d09b2cf4b8f5",
+      "snapshot_id": "snap-roborock-58ca0d40d74e150bc4c2ed6a",
       "verified": true
     },
     "salesforce": {
@@ -2193,8 +2193,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "3eaf6f0f1201ce6e5ce006b2b07fc288408c8676cb5a5cae2cac471be1205040",
-      "snapshot_id": "snap-schneider-3eaf6f0f1201ce6e5ce006b2",
+      "release_digest": "b1a78f5f89e86c0db4aab342ae6808d00a9057bc3826250f48ab2a30c5ebc563",
+      "snapshot_id": "snap-schneider-b1a78f5f89e86c0db4aab342",
       "verified": true
     },
     "sensetime": {
@@ -2203,8 +2203,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "0190d47166058deae04570e1f1ee2386c268a237b9b0351f40b97ab18e3788f1",
-      "snapshot_id": "snap-sensetime-0190d47166058deae04570e1",
+      "release_digest": "4175411f387389a0a6ec74d7d0346c7792f66faf9e3d89cb1eb0a53be17c3155",
+      "snapshot_id": "snap-sensetime-4175411f387389a0a6ec74d7",
       "verified": true
     },
     "servicenow": {
@@ -2213,8 +2213,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "ea707f6850875288d461a03d020344c7953c25f77fe59d618a858d4b45258efe",
-      "snapshot_id": "snap-servicenow-ea707f6850875288d461a03d",
+      "release_digest": "35e2d3dfba5d7a9fbd3ea98fb41d7a8e18929d2a97aa924ba5aa93160e4e8523",
+      "snapshot_id": "snap-servicenow-35e2d3dfba5d7a9fbd3ea98f",
       "verified": true
     },
     "sfexpress": {
@@ -2263,8 +2263,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "94a7a2d7a23349f571e46b60e563854cd2f87fbc88b2e1cb4b4575cac9fa921d",
-      "snapshot_id": "snap-shopee-94a7a2d7a23349f571e46b60",
+      "release_digest": "bc94a2a84e3d91c9070d172ea6cfa50c5ac5d1c7a3d13386260845bc97956689",
+      "snapshot_id": "snap-shopee-bc94a2a84e3d91c9070d172e",
       "verified": true
     },
     "siemens": {
@@ -2273,8 +2273,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "6edbe41dd8a1be4e9f68a9f0468223326f1946f9c1986d9ece1611900dd3cf05",
-      "snapshot_id": "snap-siemens-6edbe41dd8a1be4e9f68a9f0",
+      "release_digest": "f80cde97003b1afb2345a3e29ea893cab64e8424ff39a1effaed0e7a5854d66f",
+      "snapshot_id": "snap-siemens-f80cde97003b1afb2345a3e2",
       "verified": true
     },
     "signal": {
@@ -2303,8 +2303,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "f3994f00dcaa64a5c920e178420284efa37dca087263966f2da05fc3063219a6",
-      "snapshot_id": "snap-skhynix-f3994f00dcaa64a5c920e178",
+      "release_digest": "7a7099dede028ddd8743260c855b9b314c750c2a93c04fe703528f00d9798e54",
+      "snapshot_id": "snap-skhynix-7a7099dede028ddd8743260c",
       "verified": true
     },
     "snowflake": {
@@ -2343,8 +2343,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "b48dfb77a0e8dc2691c10ceae63397047529470149e97b98381e5e2fb24acd50",
-      "snapshot_id": "snap-starlink-b48dfb77a0e8dc2691c10cea",
+      "release_digest": "41c09bfae0acf920377bc390947fb39cd5aa08297c61851b6aca9b475577bd18",
+      "snapshot_id": "snap-starlink-41c09bfae0acf920377bc390",
       "verified": true
     },
     "stripe-dashboard": {
@@ -2373,8 +2373,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "45d138ec5dd4c4da47d42464b5b55764b2618b622ae55bac031454f63e625827",
-      "snapshot_id": "snap-synopsys-45d138ec5dd4c4da47d42464",
+      "release_digest": "3f6898db4b8cf6187fce83f80d8c291c77b1957064b2e30e9ddf40b40106456e",
+      "snapshot_id": "snap-synopsys-3f6898db4b8cf6187fce83f8",
       "verified": true
     },
     "t3go": {
@@ -2383,8 +2383,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "c9c7925418554506958f4cd9ecc809ac09ad361d5082a20fe5dbb169d381afe2",
-      "snapshot_id": "snap-t3go-c9c7925418554506958f4cd9",
+      "release_digest": "53bb914373f52c82c95c08fc6795271baf9b704d47287e5f33280e054b86132c",
+      "snapshot_id": "snap-t3go-53bb914373f52c82c95c08fc",
       "verified": true
     },
     "take2": {
@@ -2393,8 +2393,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "2886da06667aa2d9b30c6f7e63c2dc5f08415e08458a2252c8426521eaa09a16",
-      "snapshot_id": "snap-take2-2886da06667aa2d9b30c6f7e",
+      "release_digest": "dadfe61920ce4dfa415dd3a1afeb7c62f9d01585e08bbde9060e2be36303f23f",
+      "snapshot_id": "snap-take2-dadfe61920ce4dfa415dd3a1",
       "verified": true
     },
     "taobao": {
@@ -2505,8 +2505,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "54a0fe35ca6be2c746691a7b57e85a7c31467b4fc6536df79039333c9f96008c",
-      "snapshot_id": "snap-ti-54a0fe35ca6be2c746691a7b",
+      "release_digest": "099fbd60643c7b282bb938689c59a69831a52cea4374dc0012de0854e43d5407",
+      "snapshot_id": "snap-ti-099fbd60643c7b282bb93868",
       "verified": true
     },
     "tiktok": {
@@ -2535,8 +2535,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "8b84053238fa60bf2354829e7d2ac1634b475173adb71604d1601f12f1165c05",
-      "snapshot_id": "snap-tongcheng-8b84053238fa60bf2354829e",
+      "release_digest": "3734c2486b0709a4d9ea412d9cc327819edadfa7e59ad6327929889e709bafb3",
+      "snapshot_id": "snap-tongcheng-3734c2486b0709a4d9ea412d",
       "verified": true
     },
     "tonghuashun": {
@@ -2545,8 +2545,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "50606d659cb6d18561f010e8b1a64653efe678890515e188e8f648b86769af10",
-      "snapshot_id": "snap-tonghuashun-50606d659cb6d18561f010e8",
+      "release_digest": "aa3ba63809c5ec164eef4e1cb8068493405bfddf0be685a210406cb569a098ee",
+      "snapshot_id": "snap-tonghuashun-aa3ba63809c5ec164eef4e1c",
       "verified": true
     },
     "toutiao": {
@@ -2565,8 +2565,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "41aecc51b306bf114bec01da0f8ffb1e3a3acbecac107a665111b57c5d7f92cf",
-      "snapshot_id": "snap-transsion-41aecc51b306bf114bec01da",
+      "release_digest": "4836a7c531003b2faf336477e3338c7f4f379ef5be8f10cde385315a673186a5",
+      "snapshot_id": "snap-transsion-4836a7c531003b2faf336477",
       "verified": true
     },
     "tsmc": {
@@ -2585,8 +2585,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "a0a8979e5692af2c342a5ef64802a8edbbb4bc21a00c6ef308860222dc3fb34a",
-      "snapshot_id": "snap-tuya-a0a8979e5692af2c342a5ef6",
+      "release_digest": "3c35e6160518e773c283e890e756e1092ac8e82dcf256e37267242ddcde45342",
+      "snapshot_id": "snap-tuya-3c35e6160518e773c283e890",
       "verified": true
     },
     "twilio": {
@@ -2605,8 +2605,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "c8ee2e4696f375a1edd8e3ddac566629cb6f0c45421234c4c47cd57db1f79eb5",
-      "snapshot_id": "snap-umc-c8ee2e4696f375a1edd8e3dd",
+      "release_digest": "f1b78f600b72f51735fc839dfb328be553827bd8f5d60ba7c5484de4fd611ffa",
+      "snapshot_id": "snap-umc-f1b78f600b72f51735fc839d",
       "verified": true
     },
     "unity": {
@@ -2615,8 +2615,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "41bbaab83cc5646465ffe248e661ae0cbe81d7db40507269d5f97d893c96fe88",
-      "snapshot_id": "snap-unity-41bbaab83cc5646465ffe248",
+      "release_digest": "70a440f172a8792eab6bfa4405cbdd71a8e0439d95eea7fc2d86af82c4dfc584",
+      "snapshot_id": "snap-unity-70a440f172a8792eab6bfa44",
       "verified": true
     },
     "venmo": {
@@ -2655,8 +2655,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "c7f88c9c8a932ddd65db4a91cfd46bdd6678fe9058121e87c47e87805c7f22da",
-      "snapshot_id": "snap-wangsu-c7f88c9c8a932ddd65db4a91",
+      "release_digest": "a389d4f8fb33016cfd217fb21267e5fd56b5decaf6e56e516b110bd4b4c4d39c",
+      "snapshot_id": "snap-wangsu-a389d4f8fb33016cfd217fb2",
       "verified": true
     },
     "wanmei": {
@@ -2695,8 +2695,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "19f14f33a7870bc5199fa4e5ac374100efbb4d724e08a90a0d58ba544bb12c69",
-      "snapshot_id": "snap-wegame-19f14f33a7870bc5199fa4e5",
+      "release_digest": "9533712797342866a0a7f034e808cba19419ab82551889e75910488093cd4b5e",
+      "snapshot_id": "snap-wegame-9533712797342866a0a7f034",
       "verified": true
     },
     "wetv": {
@@ -2715,8 +2715,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "1fc5dbb879c35740fe9e9bc718def177ed727259560e1081a000d88e7e4f900e",
-      "snapshot_id": "snap-workday-1fc5dbb879c35740fe9e9bc7",
+      "release_digest": "ef301d3c1b14494d963d234c686a47d2d66e4755d596b4966da80477fcac85b0",
+      "snapshot_id": "snap-workday-ef301d3c1b14494d963d234c",
       "verified": true
     },
     "woyun": {
@@ -2725,8 +2725,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "f97cf02ea7b3b27856f63306794336d77a79175ebfbfdbda80d45146d48f1b4c",
-      "snapshot_id": "snap-woyun-f97cf02ea7b3b27856f63306",
+      "release_digest": "091810ab252e9aebe0dd7e4338db853fd84e0c8724c8e44635ad3a92a6211801",
+      "snapshot_id": "snap-woyun-091810ab252e9aebe0dd7e43",
       "verified": true
     },
     "wps": {
@@ -2745,8 +2745,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "50d9d5ae60bc136f6e2a87424116394ddf89b243162ffd149116ed56ca1a7279",
-      "snapshot_id": "snap-wuba-50d9d5ae60bc136f6e2a8742",
+      "release_digest": "694bc8e398b381cab2767e3de59e493f08d21cee88e7c22107964683c9b371f3",
+      "snapshot_id": "snap-wuba-694bc8e398b381cab2767e3d",
       "verified": true
     },
     "xai-grok": {
@@ -2775,8 +2775,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "93a8f5bd907bc75f87e38c33ee8326ebf9dc5e7541b4d7fb68e8b5ba22676a66",
-      "snapshot_id": "snap-xgimi-93a8f5bd907bc75f87e38c33",
+      "release_digest": "86476dbd030df2ac03e2bc4b1cdd9f7b9f33eb974682370a35804e07c1b93194",
+      "snapshot_id": "snap-xgimi-86476dbd030df2ac03e2bc4b",
       "verified": true
     },
     "xianyu": {
@@ -2815,8 +2815,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "16f3e8c09c8ac2a8923b8c997a9fc5ad9e62af40b9bcc0cf0b505aa041895efc",
-      "snapshot_id": "snap-yi-16f3e8c09c8ac2a8923b8c99",
+      "release_digest": "87d3b4cdf858d46af130316fb071b350e26cca2447baeb04b41954b8dd2e75b1",
+      "snapshot_id": "snap-yi-87d3b4cdf858d46af130316f",
       "verified": true
     },
     "yonyou": {
@@ -2875,8 +2875,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "b6b9ca05aeaae2d5b162a8b3982fd31ab8778a3a6d869289099b01ca54eb62a6",
-      "snapshot_id": "snap-zhaopin-b6b9ca05aeaae2d5b162a8b3",
+      "release_digest": "c24f93f452f49f8caba27c91446b9b47b4b7ac803814ac8192299f63389fe769",
+      "snapshot_id": "snap-zhaopin-c24f93f452f49f8caba27c91",
       "verified": true
     },
     "zhipin": {
