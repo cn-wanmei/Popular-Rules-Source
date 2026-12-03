@@ -432,16 +432,14 @@
       "verified": true
     },
     "bitbucket": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 4,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "f3d0b2749d0044a7e0f95111412c38932da77a66a974d0b492d87212bfd35706",
+      "snapshot_id": "snap-bitbucket-f3d0b2749d0044a7e0f95111",
+      "verified": true
     },
     "block": {
       "blockers": [],
@@ -1874,16 +1872,14 @@
       "verified": true
     },
     "npm": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 3,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "8701e29e750bfc0a71c8b00828f956f0d8e72b77166167636d10f3c5facfd981",
+      "snapshot_id": "snap-npm-8701e29e750bfc0a71c8b008",
+      "verified": true
     },
     "nvidia": {
       "blockers": [],
@@ -2036,16 +2032,14 @@
       "verified": true
     },
     "pypi": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 3,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "2af7ae662a45e35c3557057b7f8c79acd4d3b2e11a72408367b1a4be2c86b5cb",
+      "snapshot_id": "snap-pypi-2af7ae662a45e35c3557057b",
+      "verified": true
     },
     "qihoo360": {
       "blockers": [],
