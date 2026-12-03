@@ -1,54 +1,23 @@
 {
   "batch_completeness": "COMPLETE",
-  "created_at": "2026-12-03T03:15:24.402350+00:00",
+  "created_at": "2026-12-03T05:03:53.707663+00:00",
   "executed_services": [
-    "huawei-dns-api",
-    "huawei-ecs-api",
-    "huawei-evs-api",
-    "huawei-iam-api",
-    "huawei-ims-api",
-    "huawei-obs-api",
-    "huawei-vpc-api"
+    "cloudflare"
   ],
   "incomplete": [],
   "merged_from": {
-    "merged_count": 288,
-    "previous_count": 281
+    "merged_count": 289,
+    "previous_count": 288
   },
   "missing_from_execution": [],
-  "persisted_count": 288,
-  "persistence_commit": "0c062df370fea2ba4cc4611a55be2d9f43fd6dd2",
-  "planned_service_count": "7",
+  "persisted_count": 289,
+  "planned_service_count": "1",
   "planned_services": [
-    "huawei-iam-api",
-    "huawei-ecs-api",
-    "huawei-evs-api",
-    "huawei-vpc-api",
-    "huawei-ims-api",
-    "huawei-dns-api",
-    "huawei-obs-api"
+    "cloudflare"
   ],
   "run_completeness": "COMPLETE",
   "run_service_status": {
-    "huawei-dns-api": {
-      "status": "PERSISTED"
-    },
-    "huawei-ecs-api": {
-      "status": "PERSISTED"
-    },
-    "huawei-evs-api": {
-      "status": "PERSISTED"
-    },
-    "huawei-iam-api": {
-      "status": "PERSISTED"
-    },
-    "huawei-ims-api": {
-      "status": "PERSISTED"
-    },
-    "huawei-obs-api": {
-      "status": "PERSISTED"
-    },
-    "huawei-vpc-api": {
+    "cloudflare": {
       "status": "PERSISTED"
     }
   },
@@ -768,6 +737,18 @@
       "release_path": "releases/claude/snap-claude-4aec84cea09e5629117513fa/release.json",
       "snapshot_id": "snap-claude-4aec84cea09e5629117513fa",
       "source_ref": "0c062df370fea2ba4cc4611a55be2d9f43fd6dd2",
+      "status": "PERSISTED"
+    },
+    "cloudflare": {
+      "content_digest": "610b115ae77f34c4e4aa35f0b508da6400f6590b70820986b0184259a64b083f",
+      "evidence_digest": "dbe5bcd717bebe4e2f4818d60924396dba19e55856236bf1c16603b2d36a8e5b",
+      "expected_sha256": "f3ae4e6cf50067cc7fb8d871b663bbca893286aaa4f6bd7aee31f77c63cd7aa8",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "b0b1780db8649335175d521a89ccf545bc4da134a107579053dffa09ae1a0a7c",
+      "release_digest": "fdf5a805526919b73e8f39019e3472f5a2a692ac7211c31c7eeb1bdcf2515b8b",
+      "release_identity_version": "2",
+      "release_path": "releases/cloudflare/snap-cloudflare-fdf5a805526919b73e8f3901/release.json",
+      "snapshot_id": "snap-cloudflare-fdf5a805526919b73e8f3901",
       "status": "PERSISTED"
     },
     "coinbase": {
@@ -3800,5 +3781,5 @@
       "status": "PERSISTED"
     }
   },
-  "verified_input_commit": "9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8"
+  "verified_input_commit": "b1f3d3e390900171b9295552005278f4a0edca82"
 }

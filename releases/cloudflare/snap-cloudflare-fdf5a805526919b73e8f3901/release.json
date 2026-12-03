@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "f3ae4e6cf50067cc7fb8d871b663bbca893286aaa4f6bd7aee31f77c63cd7aa8",
+    "manifest.json": "c47ebc65c92cf4b37bde793a2588178d2e43d91c3aea02f51992335bd22f3e87",
+    "provenance.json": "db62c2cfea569f8422934a468e09acce00165fad33ffcd4c17dd0fb640be440d",
+    "snapshot_content.json": "0a1c7d891444c00d740281680b3cccf373828becac1b6ad6ffa6cc137f515f7a"
+  },
+  "content_digest": "610b115ae77f34c4e4aa35f0b508da6400f6590b70820986b0184259a64b083f",
+  "created_at": "2026-12-03T05:03:38.528022+00:00",
+  "evidence_digest": "dbe5bcd717bebe4e2f4818d60924396dba19e55856236bf1c16603b2d36a8e5b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "b0b1780db8649335175d521a89ccf545bc4da134a107579053dffa09ae1a0a7c",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "fdf5a805526919b73e8f39019e3472f5a2a692ac7211c31c7eeb1bdcf2515b8b",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "cloudflare",
+  "snapshot_id": "snap-cloudflare-fdf5a805526919b73e8f3901",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}
