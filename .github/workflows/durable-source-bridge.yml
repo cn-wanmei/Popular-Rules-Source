@@ -207,6 +207,7 @@ jobs:
           python - <<'PY'
           import json
           import shutil
+          from scripts.durable_bridge_persist import copy_verified_artifact
           from datetime import datetime, timezone
           from pathlib import Path
 
@@ -279,9 +280,8 @@ jobs:
                   src = source_root / rel
                   if src.exists():
                       dst = root / rel
-                      if dst.exists():
-                          shutil.rmtree(dst) if dst.is_dir() else dst.unlink()
-                      shutil.copytree(src, dst) if src.is_dir() else shutil.copy2(src, dst)
+                      disposition = copy_verified_artifact(src, dst, rel)
+                      print(f"persist_artifact={rel} disposition={disposition}")
 
               domains_path = source_root / "generated" / "source" / service / "domains.txt"
               if not domains_path.is_file():
@@ -428,7 +428,10 @@ jobs:
           else
             git commit -m "chore(source): persist durable immutable snapshots [skip ci]"
             git fetch origin main
-            git pull --rebase origin main
+            if ! git pull --rebase origin main; then
+              python scripts/durable_bridge_persist.py resolve-rebase-conflicts
+              GIT_EDITOR=true git rebase --continue
+            fi
             git push origin main
           fi
       - name: Seal bridge report with persistence commit
@@ -449,5 +452,8 @@ jobs:
           git add -f reports/durable-bridge/latest.json
           git commit -m "chore(source): seal durable bridge evidence [skip ci]"
           git fetch origin main
-          git pull --rebase origin main
+          if ! git pull --rebase origin main; then
+            python scripts/durable_bridge_persist.py resolve-rebase-conflicts
+            GIT_EDITOR=true git rebase --continue
+          fi
           git push origin main
