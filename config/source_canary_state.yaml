@@ -38,10 +38,10 @@ services:
     reason: active_immutable_collection_binding
     last_transition: '2026-09-21'
   taobao:
-    state: production
+    state: review
     enabled: true
-    reason: collection_production_parity_2026-10-01
-    last_transition: '2026-10-01'
+    reason: release_review_removal_requalification_2026-12-03
+    last_transition: '2026-12-03'
   tencentcloud:
     state: production
     enabled: true
