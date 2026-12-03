@@ -1,0 +1,102 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:530d5f48e5f973df7ae3f10786b53c7c27a10e11b0d2681eae4cb189373b5a89",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-firebase-001-8f2d38884096"
+      ],
+      "service_id": "firebase",
+      "type": "domain",
+      "value": "console.firebase.google.com"
+    },
+    {
+      "asset_id": "sha256:081b6a69a444674d6c97a850c95640934f80fc6e52046ba87067dc3498f98800",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-firebase-001-8f2d38884096"
+      ],
+      "service_id": "firebase",
+      "type": "domain",
+      "value": "firebase.google.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "34d04f70926ac44940cee5a4aaa887bc9acd63b2dad8241451f8580fae9d5740",
+  "created_at": "2026-12-03T00:35:57.046606+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "console.firebase.google.com",
+      "firebase.google.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "console.firebase.google.com",
+    "firebase.google.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "8f2d3888409686b68097250205b76e801089c7fbd4db9289b71e1b49884acbd3",
+      "domains_extracted": 2,
+      "evidence_id": "EV-firebase-001-8f2d38884096",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://firebase.google.com/",
+      "retrieved_at": "2026-12-03T00:35:56.948963+00:00",
+      "service_id": "firebase",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://firebase.google.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "4cfaddbd780e71900b74396a1002ddd40b308bb4bc05e3ef8b2aeedbe08afa83",
+  "generator_digest": "f4f8ee1e6996c0eacc7e1fe5705907063f45b1abd7a942e20f890215181a5209",
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "de81abf06ccb4e4b84af244e4152a4683258b137dd6326b0fe1dd6e23d6b4553",
+  "previous_domain_count": 2,
+  "release_digest": "4f1e378d88bf275706b281ae32a481128c4f78009763dda17081c369ea886359",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "c5a1e5af184c38630ea55d49ab546e32e852a1d657fe943e9a7095440cd401f8",
+  "service_id": "firebase",
+  "snapshot_content_sha256": "34d04f70926ac44940cee5a4aaa887bc9acd63b2dad8241451f8580fae9d5740",
+  "snapshot_id": "snap-firebase-4f1e378d88bf275706b281ae",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://firebase.google.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}
