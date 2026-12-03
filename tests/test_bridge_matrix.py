@@ -95,6 +95,86 @@ def test_default_mode_keeps_existing_default_batch(value: str) -> None:
     assert mode == "default_processing_batch"
 
 
+
+def test_push_selects_only_changed_service_definitions() -> None:
+    stable_wave = {"existing": {"exact": ["stable.example"]}}
+    previous_registry = {
+        "unchanged": {"official_sources": ["https://unchanged.example/"]},
+        "modified": {"official_sources": ["https://before.example/"]},
+    }
+    current_registry = {
+        "unchanged": {"official_sources": ["https://unchanged.example/"]},
+        "modified": {"official_sources": ["https://after.example/"]},
+        "bitbucket": {"official_sources": ["https://bitbucket.org/"]},
+    }
+
+    services, mode = resolve_service_matrix(
+        services_input="",
+        event_name="push",
+        before_sha=BEFORE_SHA,
+        previous_services=stable_wave,
+        current_services=stable_wave,
+        default_batch=DEFAULT_BATCH,
+        changed_paths=["config/services.yaml"],
+        previous_service_definitions=previous_registry,
+        current_service_definitions=current_registry,
+    )
+
+    assert services == ["modified", "bitbucket"]
+    assert mode == "push_changed_service_config"
+
+
+def test_push_selects_service_from_self_built_asset_path() -> None:
+    stable_wave = {"existing": {"exact": ["stable.example"]}}
+    current_registry = {"npm": {"official_sources": ["https://www.npmjs.com/"]}}
+
+    services, mode = resolve_service_matrix(
+        services_input="",
+        event_name="push",
+        before_sha=BEFORE_SHA,
+        previous_services=stable_wave,
+        current_services=stable_wave,
+        default_batch=DEFAULT_BATCH,
+        changed_paths=["self_built/npm/domains.list"],
+        current_service_definitions=current_registry,
+    )
+
+    assert services == ["npm"]
+    assert mode == "push_changed_service_config"
+
+
+def test_push_global_adapter_change_fails_closed_instead_of_running_default_batch() -> None:
+    stable_wave = {"existing": {"exact": ["stable.example"]}}
+
+    with pytest.raises(ValueError, match="global source adapter configuration changed"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="push",
+            before_sha=BEFORE_SHA,
+            previous_services=stable_wave,
+            current_services=stable_wave,
+            default_batch=DEFAULT_BATCH,
+            changed_paths=["config/source_adapters.yaml"],
+        )
+
+
+def test_push_service_definition_removal_fails_closed() -> None:
+    stable_wave = {"existing": {"exact": ["stable.example"]}}
+
+    with pytest.raises(ValueError, match="removed service ids"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="push",
+            before_sha=BEFORE_SHA,
+            previous_services=stable_wave,
+            current_services=stable_wave,
+            default_batch=DEFAULT_BATCH,
+            changed_paths=["config/services.yaml"],
+            previous_service_definitions={"retiring": {"official_sources": []}},
+            current_service_definitions={},
+        )
+
+
 def test_push_without_p1_p2_changes_keeps_default_batch() -> None:
     stable = {"existing": {"exact": ["stable.example"]}}
 
