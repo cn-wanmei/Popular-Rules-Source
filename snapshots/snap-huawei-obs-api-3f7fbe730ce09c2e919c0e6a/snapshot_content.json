@@ -1,0 +1,42 @@
+{
+  "content_digest": "14ba7e146ff01f8a60f1b6ce938ed82dd17c9d52eb35c4d2b6e5c97c7b49bfc3",
+  "domains": [
+    "obs.af-north-1.myhuaweicloud.com",
+    "obs.af-south-1.myhuaweicloud.com",
+    "obs.ap-southeast-1.myhuaweicloud.com",
+    "obs.ap-southeast-2.myhuaweicloud.com",
+    "obs.ap-southeast-3.myhuaweicloud.com",
+    "obs.ap-southeast-4.myhuaweicloud.com",
+    "obs.ap-southeast-5.myhuaweicloud.com",
+    "obs.cn-east-2.myhuaweicloud.com",
+    "obs.cn-east-3.myhuaweicloud.com",
+    "obs.cn-east-4.myhuaweicloud.com",
+    "obs.cn-east-5.myhuaweicloud.com",
+    "obs.cn-north-1.myhuaweicloud.com",
+    "obs.cn-north-11.myhuaweicloud.com",
+    "obs.cn-north-12.myhuaweicloud.com",
+    "obs.cn-north-2.myhuaweicloud.com",
+    "obs.cn-north-4.myhuaweicloud.com",
+    "obs.cn-north-9.myhuaweicloud.com",
+    "obs.cn-south-1.myhuaweicloud.com",
+    "obs.cn-south-2.myhuaweicloud.com",
+    "obs.cn-south-4.myhuaweicloud.com",
+    "obs.cn-southwest-2.myhuaweicloud.com",
+    "obs.cn-southwest-3.myhuaweicloud.com",
+    "obs.eu-west-101.myhuaweicloud.eu",
+    "obs.la-north-2.myhuaweicloud.com",
+    "obs.la-south-2.myhuaweicloud.com",
+    "obs.me-east-1.myhuaweicloud.com",
+    "obs.na-mexico-1.myhuaweicloud.com",
+    "obs.ru-northwest-2.myhuaweicloud.com",
+    "obs.sa-brazil-1.myhuaweicloud.com",
+    "obs.sa-peru-1.myhuaweicloud.com",
+    "obs.tr-west-1.myhuaweicloud.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "huawei-obs-api",
+  "source_hashes": [
+    "6cc74a9e5073636eb4bb88dcfea0293da8d3a6d2d68237c26f26fb3118c00478"
+  ]
+}

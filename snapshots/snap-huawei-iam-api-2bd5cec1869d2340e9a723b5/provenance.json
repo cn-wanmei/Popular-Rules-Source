@@ -1,0 +1,361 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:b0934b4349bd025dc8c20d6f45dad9acc6262db9c645424cd48def08b877bc17",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.ae-ad-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:ab5a2f80bbea9630bc371dda6ec3fc3942a64d3c33f87c1dbcb3af1bb4be2f30",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.af-south-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:0ebdf5221bf17c436b7d760184d16255b4f9480be3b997d6e2faa7015e4944ba",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.ap-southeast-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:4e5675e3f7eb49dc198d1f29cf6b58a52c0f1e6309d25ae1fae62a45d1e7c431",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.ap-southeast-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:147e553b11adbb65537f6b0af3759ff95b66a316b77530431fc273f6f839b951",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.ap-southeast-3.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:7528a5f93ef7baa2301e42d42804b1ae474a9903759891af5b64f71ec78fd6ca",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.ap-southeast-4.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:ffffd9e644a06b7ea0a024e836795f6712fbf047aba4d0389aeaf64b6f739f5c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-east-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:10b431a6cbbafd0512614ae9680636e2216a46d80d70ec239d8c29badfe9aaa8",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-east-3.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:6a52ae2621a806e50bb8f762484e12d4c51e510f895a73907581a2da57394114",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-east-4.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:d6e86bf12899a93fd65c50f69c2c54377833be1822941b8cb451363af672d368",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-east-5.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:3364676552d42ef814d08638eefbe7ae09db3e9e483924d1b331a78f06d4f832",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-north-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:b9b09d069dd335ed8a803cdf5acd93e6f1cb320ed64690207bb616b03ca68156",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-north-12.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:d9b9282ae096378ec39bf4ce9b781409ffa02fe45e1f79ab6b628dd1082e97b4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-north-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:c790ddd1f06198e9579eb156570f2688c834a5d50fd99c9a80243a0d3639f0a4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc",
+        "EV-huawei-iam-api-002-fedce6be86ca"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-north-4.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:090232f481cd3efb3740c5cc4c2121e300996a7e6e6ea6fd27a8c1f329c23c28",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-north-9.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:5964e6d22607cd05ba4e52eba89e753512e9c609652de4f96c9ed6131148e8e3",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-south-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:404ddbab3c4088f13c20a9e3db5fbc34610c174975029f939664daf6240c0b87",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-south-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:f478eee1ecdef0406a6b65d5674d732a90262812850244d902e0e922b01a719d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.cn-southwest-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:823df3e1e4d25da4b0a4affdfb7fa7cfe347614de5687840d0c8cdc0b7a3fe33",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.eu-west-0.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:47054ff7cdf7ad4d72985321d842f54d6dbc734adbe3f49e67d2b77854e887ef",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-002-fedce6be86ca"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.eu-west-101.myhuaweicloud.eu"
+    },
+    {
+      "asset_id": "sha256:28b95d1a9a1f0709210d60b8c3cadd9ab0a1baebb1864e72bb081dd8f6528710",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.la-north-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:c3e5117c734f850aacfe8b636828be21280a40189d001351226ba77c6e95b0ff",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.la-south-2.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:8c767ef38aba630bdac2a4e16b681dee1aa3a6e396ba7604612b318b6df3c79a",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.me-east-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:95a0233b993e2791c70d3ed5e6090a90b80ac76a73936bd7ecd3cb72a59cdddf",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.my-kualalumpur-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:65e97e626773f9e8f0c49953fd9da47a9d14c1f9614674cd0c6b9ca6942e6782",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-002-fedce6be86ca"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:8554417a7472102fd18692553348f9183cb4f0109965d76d070def1d5177c7af",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.na-mexico-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:198b924d9b22b281c5226c998afb033d785644e9e71e14609d503f96e5b266e6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.ru-moscow-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:83add17e95217b3df5b0327b2a9b104cfe9d438b5216b3e528a4af2eabab6d6e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.sa-brazil-1.myhuaweicloud.com"
+    },
+    {
+      "asset_id": "sha256:9996001851e57dc1b097d3b6ca2dbb6d9f4deea8db78559af798d440dabc9c72",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-huawei-iam-api-001-2a17a7cef2bc"
+      ],
+      "service_id": "huawei-iam-api",
+      "type": "domain",
+      "value": "iam.tr-west-1.myhuaweicloud.com"
+    }
+  ],
+  "content_digest": "44128755281d0fd182ac8e3233ef6ccf73ad905e0b3756a9891ae8fb53870344",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "2a17a7cef2bcd1e33f6320cc88cbb9df71fffa5dbbdce2b73195218c7f4fbdbb",
+      "domains_extracted": 27,
+      "evidence_id": "EV-huawei-iam-api-001-2a17a7cef2bc",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/core/auth/internal/iam_endpoint.go",
+      "retrieved_at": "2026-12-03T03:13:30.259657+00:00",
+      "service_id": "huawei-iam-api",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/core/auth/internal/iam_endpoint.go",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "fedce6be86cabed297586456e174a02e12adcbf3ab2c2a2d99110464cbcf9b41",
+      "domains_extracted": 3,
+      "evidence_id": "EV-huawei-iam-api-002-fedce6be86ca",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/README.md",
+      "retrieved_at": "2026-12-03T03:13:30.446811+00:00",
+      "service_id": "huawei-iam-api",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/README.md",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "fa84d6143e79f9b9fcca8564bb154810b5ccdc38b2f4daa16e3a2f59ef26209f",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "067bcce98a8dbf436fd21acc4f16116334d31c9c49ddbae9afa1b1d8699ecef1",
+  "release_digest": "2bd5cec1869d2340e9a723b526b7b7a85d5bed827713a46131d255f232fe52f1",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "huawei-iam-api",
+  "snapshot_id": "snap-huawei-iam-api-2bd5cec1869d2340e9a723b5",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

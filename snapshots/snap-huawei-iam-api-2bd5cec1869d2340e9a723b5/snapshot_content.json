@@ -1,0 +1,41 @@
+{
+  "content_digest": "44128755281d0fd182ac8e3233ef6ccf73ad905e0b3756a9891ae8fb53870344",
+  "domains": [
+    "iam.ae-ad-1.myhuaweicloud.com",
+    "iam.af-south-1.myhuaweicloud.com",
+    "iam.ap-southeast-1.myhuaweicloud.com",
+    "iam.ap-southeast-2.myhuaweicloud.com",
+    "iam.ap-southeast-3.myhuaweicloud.com",
+    "iam.ap-southeast-4.myhuaweicloud.com",
+    "iam.cn-east-2.myhuaweicloud.com",
+    "iam.cn-east-3.myhuaweicloud.com",
+    "iam.cn-east-4.myhuaweicloud.com",
+    "iam.cn-east-5.myhuaweicloud.com",
+    "iam.cn-north-1.myhuaweicloud.com",
+    "iam.cn-north-12.myhuaweicloud.com",
+    "iam.cn-north-2.myhuaweicloud.com",
+    "iam.cn-north-4.myhuaweicloud.com",
+    "iam.cn-north-9.myhuaweicloud.com",
+    "iam.cn-south-1.myhuaweicloud.com",
+    "iam.cn-south-2.myhuaweicloud.com",
+    "iam.cn-southwest-2.myhuaweicloud.com",
+    "iam.eu-west-0.myhuaweicloud.com",
+    "iam.eu-west-101.myhuaweicloud.eu",
+    "iam.la-north-2.myhuaweicloud.com",
+    "iam.la-south-2.myhuaweicloud.com",
+    "iam.me-east-1.myhuaweicloud.com",
+    "iam.my-kualalumpur-1.myhuaweicloud.com",
+    "iam.myhuaweicloud.com",
+    "iam.na-mexico-1.myhuaweicloud.com",
+    "iam.ru-moscow-1.myhuaweicloud.com",
+    "iam.sa-brazil-1.myhuaweicloud.com",
+    "iam.tr-west-1.myhuaweicloud.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "huawei-iam-api",
+  "source_hashes": [
+    "2a17a7cef2bcd1e33f6320cc88cbb9df71fffa5dbbdce2b73195218c7f4fbdbb",
+    "fedce6be86cabed297586456e174a02e12adcbf3ab2c2a2d99110464cbcf9b41"
+  ]
+}

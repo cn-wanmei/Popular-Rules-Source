@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "4e1c17f6a9e8d02cab723931ad35e017786bf0ebab3337ad75b2b01f39fdd2dc",
+    "manifest.json": "9d1cd8c5d3e8aedbdb602d6e2342ed024fd629ff82b7076f18c22f6512414fac",
+    "provenance.json": "dc7cb03893436fe93aee04dfd26f3a332fe9861c858674e3369fb14cc6d62e5a",
+    "snapshot_content.json": "1bf92aefc8d59b5179f7484010be579be5307365eb718925bde7744685a2268e"
+  },
+  "content_digest": "7c94a2db64e272f0a6b3a8a12cf1e22dc5f5bff777ae24a2f939efb2b0ff9036",
+  "created_at": "2026-12-03T03:13:59.245890+00:00",
+  "evidence_digest": "1867ca0499dd47ba991d022e0da3f7d083a107ec57dabd3faad8c31e08563296",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "5d949cde5179b8b530ab05978890ef970d01066ea0db39cc6bd8a5cbbdf6881f",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "ebf482ec580b3b9be9ef0b6ddb49a56ec32d87c7b49cf3664264e2c01fea8fd4",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "huawei-ecs-api",
+  "snapshot_id": "snap-huawei-ecs-api-ebf482ec580b3b9be9ef0b6d",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

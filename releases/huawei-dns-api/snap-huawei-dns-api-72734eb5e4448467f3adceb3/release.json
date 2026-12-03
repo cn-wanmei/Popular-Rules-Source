@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "652186c678d71fd325eb7f654ffc21fe5fc2d3dd94ad572922cf532abb0528f8",
+    "manifest.json": "d9354c4f12cce8695b439d0e44e591d6235b3ca18243c1b4dddd647e449e6125",
+    "provenance.json": "2e092861ef0bd6e61796f9ccf93726178d73f4de9413a3051f6176ccb18d890a",
+    "snapshot_content.json": "d8e56876a6172bc140d89d4b78ff67552bd9d4f3d6cbce8d0dc3b8295bac1099"
+  },
+  "content_digest": "6c7b2015cab79b490f54daeaac6043167b2e4ce5299e630cfdf178fec71a337b",
+  "created_at": "2026-12-03T03:14:53.241007+00:00",
+  "evidence_digest": "5d97aea4a0544edc63b06d1567e931ff3b74ceb91c5b634b25d29efcaf86ff63",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "e462906973e30b1802cb2506dc1fd4341ffb07ce10845b3fd07c0bd8092459cd",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "72734eb5e4448467f3adceb327605cf9f425c642e6eb069795874cf0ac5e021b",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "huawei-dns-api",
+  "snapshot_id": "snap-huawei-dns-api-72734eb5e4448467f3adceb3",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

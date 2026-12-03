@@ -1,229 +1,53 @@
 {
   "batch_completeness": "COMPLETE",
-  "created_at": "2026-12-03T03:06:41.535452+00:00",
+  "created_at": "2026-12-03T03:15:24.402350+00:00",
   "executed_services": [
-    "mediatek",
-    "mercadolibre",
-    "messenger",
-    "micron",
-    "mihome",
-    "nec",
-    "netapp",
-    "netflix",
-    "nintendo",
-    "nokia",
-    "paloalto",
-    "panasonic",
-    "perfectworld",
-    "pingan",
-    "qqdoc",
-    "rakuten",
-    "roborock",
-    "schneider",
-    "sensetime",
-    "servicenow",
-    "shopee",
-    "siemens",
-    "skhynix",
-    "starlink",
-    "synopsys",
-    "t3go",
-    "take2",
-    "ti",
-    "tongcheng",
-    "tonghuashun",
-    "transsion",
-    "tuya",
-    "umc",
-    "unity",
-    "wangsu",
-    "wegame",
-    "workday",
-    "woyun",
-    "wuba",
-    "xgimi",
-    "yi",
-    "zhaopin"
+    "huawei-dns-api",
+    "huawei-ecs-api",
+    "huawei-evs-api",
+    "huawei-iam-api",
+    "huawei-ims-api",
+    "huawei-obs-api",
+    "huawei-vpc-api"
   ],
   "incomplete": [],
   "merged_from": {
-    "merged_count": 281,
+    "merged_count": 288,
     "previous_count": 281
   },
   "missing_from_execution": [],
-  "persisted_count": 281,
-  "persistence_commit": "59cc114cd1189a19fd4a41be457177c2c01aba8e",
-  "planned_service_count": "42",
+  "persisted_count": 288,
+  "planned_service_count": "7",
   "planned_services": [
-    "mediatek",
-    "mercadolibre",
-    "messenger",
-    "micron",
-    "mihome",
-    "nec",
-    "netapp",
-    "netflix",
-    "nintendo",
-    "nokia",
-    "paloalto",
-    "panasonic",
-    "perfectworld",
-    "pingan",
-    "qqdoc",
-    "rakuten",
-    "roborock",
-    "schneider",
-    "sensetime",
-    "servicenow",
-    "shopee",
-    "siemens",
-    "skhynix",
-    "starlink",
-    "synopsys",
-    "t3go",
-    "take2",
-    "ti",
-    "tongcheng",
-    "tonghuashun",
-    "transsion",
-    "tuya",
-    "umc",
-    "unity",
-    "wangsu",
-    "wegame",
-    "workday",
-    "woyun",
-    "wuba",
-    "xgimi",
-    "yi",
-    "zhaopin"
+    "huawei-iam-api",
+    "huawei-ecs-api",
+    "huawei-evs-api",
+    "huawei-vpc-api",
+    "huawei-ims-api",
+    "huawei-dns-api",
+    "huawei-obs-api"
   ],
   "run_completeness": "COMPLETE",
   "run_service_status": {
-    "mediatek": {
+    "huawei-dns-api": {
       "status": "PERSISTED"
     },
-    "mercadolibre": {
+    "huawei-ecs-api": {
       "status": "PERSISTED"
     },
-    "messenger": {
+    "huawei-evs-api": {
       "status": "PERSISTED"
     },
-    "micron": {
+    "huawei-iam-api": {
       "status": "PERSISTED"
     },
-    "mihome": {
+    "huawei-ims-api": {
       "status": "PERSISTED"
     },
-    "nec": {
+    "huawei-obs-api": {
       "status": "PERSISTED"
     },
-    "netapp": {
-      "status": "PERSISTED"
-    },
-    "netflix": {
-      "status": "PERSISTED"
-    },
-    "nintendo": {
-      "status": "PERSISTED"
-    },
-    "nokia": {
-      "status": "PERSISTED"
-    },
-    "paloalto": {
-      "status": "PERSISTED"
-    },
-    "panasonic": {
-      "status": "PERSISTED"
-    },
-    "perfectworld": {
-      "status": "PERSISTED"
-    },
-    "pingan": {
-      "status": "PERSISTED"
-    },
-    "qqdoc": {
-      "status": "PERSISTED"
-    },
-    "rakuten": {
-      "status": "PERSISTED"
-    },
-    "roborock": {
-      "status": "PERSISTED"
-    },
-    "schneider": {
-      "status": "PERSISTED"
-    },
-    "sensetime": {
-      "status": "PERSISTED"
-    },
-    "servicenow": {
-      "status": "PERSISTED"
-    },
-    "shopee": {
-      "status": "PERSISTED"
-    },
-    "siemens": {
-      "status": "PERSISTED"
-    },
-    "skhynix": {
-      "status": "PERSISTED"
-    },
-    "starlink": {
-      "status": "PERSISTED"
-    },
-    "synopsys": {
-      "status": "PERSISTED"
-    },
-    "t3go": {
-      "status": "PERSISTED"
-    },
-    "take2": {
-      "status": "PERSISTED"
-    },
-    "ti": {
-      "status": "PERSISTED"
-    },
-    "tongcheng": {
-      "status": "PERSISTED"
-    },
-    "tonghuashun": {
-      "status": "PERSISTED"
-    },
-    "transsion": {
-      "status": "PERSISTED"
-    },
-    "tuya": {
-      "status": "PERSISTED"
-    },
-    "umc": {
-      "status": "PERSISTED"
-    },
-    "unity": {
-      "status": "PERSISTED"
-    },
-    "wangsu": {
-      "status": "PERSISTED"
-    },
-    "wegame": {
-      "status": "PERSISTED"
-    },
-    "workday": {
-      "status": "PERSISTED"
-    },
-    "woyun": {
-      "status": "PERSISTED"
-    },
-    "wuba": {
-      "status": "PERSISTED"
-    },
-    "xgimi": {
-      "status": "PERSISTED"
-    },
-    "yi": {
-      "status": "PERSISTED"
-    },
-    "zhaopin": {
+    "huawei-vpc-api": {
       "status": "PERSISTED"
     }
   },
@@ -1840,6 +1664,90 @@
       "release_path": "releases/huawei-cloud/snap-huawei-cloud-baad7d83f4093ace2f04705c/release.json",
       "snapshot_id": "snap-huawei-cloud-baad7d83f4093ace2f04705c",
       "source_ref": "59cc114cd1189a19fd4a41be457177c2c01aba8e",
+      "status": "PERSISTED"
+    },
+    "huawei-dns-api": {
+      "content_digest": "6c7b2015cab79b490f54daeaac6043167b2e4ce5299e630cfdf178fec71a337b",
+      "evidence_digest": "5d97aea4a0544edc63b06d1567e931ff3b74ceb91c5b634b25d29efcaf86ff63",
+      "expected_sha256": "652186c678d71fd325eb7f654ffc21fe5fc2d3dd94ad572922cf532abb0528f8",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "e462906973e30b1802cb2506dc1fd4341ffb07ce10845b3fd07c0bd8092459cd",
+      "release_digest": "72734eb5e4448467f3adceb327605cf9f425c642e6eb069795874cf0ac5e021b",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-dns-api/snap-huawei-dns-api-72734eb5e4448467f3adceb3/release.json",
+      "snapshot_id": "snap-huawei-dns-api-72734eb5e4448467f3adceb3",
+      "status": "PERSISTED"
+    },
+    "huawei-ecs-api": {
+      "content_digest": "7c94a2db64e272f0a6b3a8a12cf1e22dc5f5bff777ae24a2f939efb2b0ff9036",
+      "evidence_digest": "1867ca0499dd47ba991d022e0da3f7d083a107ec57dabd3faad8c31e08563296",
+      "expected_sha256": "4e1c17f6a9e8d02cab723931ad35e017786bf0ebab3337ad75b2b01f39fdd2dc",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "5d949cde5179b8b530ab05978890ef970d01066ea0db39cc6bd8a5cbbdf6881f",
+      "release_digest": "ebf482ec580b3b9be9ef0b6ddb49a56ec32d87c7b49cf3664264e2c01fea8fd4",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-ecs-api/snap-huawei-ecs-api-ebf482ec580b3b9be9ef0b6d/release.json",
+      "snapshot_id": "snap-huawei-ecs-api-ebf482ec580b3b9be9ef0b6d",
+      "status": "PERSISTED"
+    },
+    "huawei-evs-api": {
+      "content_digest": "6f0b7dee031c2e77ebff47537d77fa4e8e4580655b0411d7a10edb56438dd428",
+      "evidence_digest": "aee21ea3c620cf1745db620ae764fb3d6f5aa41361ae8699d3e23409335b6586",
+      "expected_sha256": "20b71abbfde838b44430c9c596d7dbd554bcd56bb8a2e25e7f0d6d1c200e109c",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "621b82aa75f7e162e2a81814f799bb25c01336b0b9eb0f3322009ab87b4b1a72",
+      "release_digest": "d26c2f9129995da25e72345f9664dbd2637f3c25bea49d2f6fa9075728d996f2",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-evs-api/snap-huawei-evs-api-d26c2f9129995da25e72345f/release.json",
+      "snapshot_id": "snap-huawei-evs-api-d26c2f9129995da25e72345f",
+      "status": "PERSISTED"
+    },
+    "huawei-iam-api": {
+      "content_digest": "44128755281d0fd182ac8e3233ef6ccf73ad905e0b3756a9891ae8fb53870344",
+      "evidence_digest": "fa84d6143e79f9b9fcca8564bb154810b5ccdc38b2f4daa16e3a2f59ef26209f",
+      "expected_sha256": "d46578156f9cfb88b3deb5e4676a620af76eb2668d36d68cca76b168cf6bc29f",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "067bcce98a8dbf436fd21acc4f16116334d31c9c49ddbae9afa1b1d8699ecef1",
+      "release_digest": "2bd5cec1869d2340e9a723b526b7b7a85d5bed827713a46131d255f232fe52f1",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-iam-api/snap-huawei-iam-api-2bd5cec1869d2340e9a723b5/release.json",
+      "snapshot_id": "snap-huawei-iam-api-2bd5cec1869d2340e9a723b5",
+      "status": "PERSISTED"
+    },
+    "huawei-ims-api": {
+      "content_digest": "3b96bc218a8a3956a34f5286358eb2d95943bbf58982875ae9c3a8c9b840b1c7",
+      "evidence_digest": "638ed9e598c35f71ff30630fe494fa6b044c84a8e63cb540449de6f0463de008",
+      "expected_sha256": "4bc0fef1fe828312227e58793fc810cbed101bd47fb53b68e673683ee2b6662b",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "38f98b010bb126aff61ab6307d98c5f34f8c6ef9ac49f76d64ebab7514d4ea15",
+      "release_digest": "52365299d96f32c97fec920db5b064fd97ecf29e5c33c6c5b5f60ef61a23f415",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-ims-api/snap-huawei-ims-api-52365299d96f32c97fec920d/release.json",
+      "snapshot_id": "snap-huawei-ims-api-52365299d96f32c97fec920d",
+      "status": "PERSISTED"
+    },
+    "huawei-obs-api": {
+      "content_digest": "14ba7e146ff01f8a60f1b6ce938ed82dd17c9d52eb35c4d2b6e5c97c7b49bfc3",
+      "evidence_digest": "b812308a7bf544f11c41c6d9b60a6faf00b2e8a3af91363386e8fbd6028afe5c",
+      "expected_sha256": "2fdc2ec3075a16d3bc3214978acd6d0196ec648040fd911e0f8cba0e10bb9d4f",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "3d0b11e2205e7516c8da4737bba28c7f73cbfdf4f04005f9c75688ed31775c17",
+      "release_digest": "3f7fbe730ce09c2e919c0e6a12d066875ba2e3bd5436608ccb9f77ded4b7b002",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-obs-api/snap-huawei-obs-api-3f7fbe730ce09c2e919c0e6a/release.json",
+      "snapshot_id": "snap-huawei-obs-api-3f7fbe730ce09c2e919c0e6a",
+      "status": "PERSISTED"
+    },
+    "huawei-vpc-api": {
+      "content_digest": "1735c81612a19b99767829050bef61b0b96c7f0e8b4738b88acce9927a0f4a4d",
+      "evidence_digest": "517675addd803db6b56894bbeb881f74a2fc38f36acba2f95b9d6a7638a58c7c",
+      "expected_sha256": "428c484c5ca6111b181f7b97086bb2bdc1528aa876895b43697e71a86cf2f76e",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "734aaf371c2f69797f28be38ab52056e45e1fa1804628261ba0d4cca890bdd7f",
+      "release_digest": "31cc70dba605c3de8900d239c68fa106110b65f0a2c3338fd147149181f174a4",
+      "release_identity_version": "2",
+      "release_path": "releases/huawei-vpc-api/snap-huawei-vpc-api-31cc70dba605c3de8900d239/release.json",
+      "snapshot_id": "snap-huawei-vpc-api-31cc70dba605c3de8900d239",
       "status": "PERSISTED"
     },
     "hubspot": {
@@ -3884,5 +3792,5 @@
       "status": "PERSISTED"
     }
   },
-  "verified_input_commit": "d96a53f3be6fffaf60199d9c5c18b849147bb075"
+  "verified_input_commit": "9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8"
 }
