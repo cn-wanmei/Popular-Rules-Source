@@ -1,4 +1,5 @@
 import hashlib
+import json
 
 import pytest
 
@@ -62,8 +63,35 @@ def test_build_accumulates_domains_from_successful_adapter(monkeypatch, tmp_path
     monkeypatch.setattr(build_module, "load_service_overrides", lambda service_id: [])
     monkeypatch.setattr(build_module, "apply_overrides", lambda domains, *args, **kwargs: domains)
 
-    monkeypatch.setattr(build_module, "_generator_digest", lambda: "f" * 64)
+    generator_inputs = {
+        "code_inputs": {
+            path: hashlib.sha256(("code:" + path).encode("utf-8")).hexdigest()
+            for path in build_module.GENERATOR_CODE_INPUTS
+        },
+        "config_inputs": {
+            path: hashlib.sha256(("config:" + path).encode("utf-8")).hexdigest()
+            for path in build_module.GENERATOR_CONFIG_INPUTS
+        },
+    }
+    monkeypatch.setattr(build_module, "_generator_input_digests", lambda: generator_inputs)
+    monkeypatch.setattr(build_module, "_generator_digest", lambda input_digests=None: "f" * 64)
     result = build_module.build_service("taobao")
+    assert result["generator_digest"] == "f" * 64
+    assert result["generator_inputs"] == generator_inputs
+    snapshot_dir = tmp_path / "snapshots" / result["snapshot_id"]
+    manifest = json.loads((snapshot_dir / "manifest.json").read_text(encoding="utf-8"))
+    provenance = json.loads((snapshot_dir / "provenance.json").read_text(encoding="utf-8"))
+    generated = json.loads(
+        (tmp_path / "generated/source/taobao/provenance.json").read_text(encoding="utf-8")
+    )
+    for artifact in (manifest, provenance, generated):
+        assert artifact["generator_digest"] == "f" * 64
+        assert artifact["generator_inputs"] == generator_inputs
+        assert all(
+            len(value) == 64
+            for group in generator_inputs.values()
+            for value in group.values()
+        )
     assert result["domains"] == ["open.taobao.com"]
     assert result["domain_count"] == 1
     assert result["release_state"] == "CANDIDATE"
@@ -136,8 +164,20 @@ def test_source_bound_preserves_upstream_domains_without_manual_allowlist(monkey
     monkeypatch.setattr(build_module, "load_service_overrides", lambda service_id: [])
     monkeypatch.setattr(build_module, "apply_overrides", lambda domains, *args, **kwargs: domains)
 
-    monkeypatch.setattr(build_module, "_generator_digest", lambda: "f" * 64)
+    generator_inputs = {
+        "code_inputs": {
+            path: hashlib.sha256(("code:" + path).encode("utf-8")).hexdigest()
+            for path in build_module.GENERATOR_CODE_INPUTS
+        },
+        "config_inputs": {
+            path: hashlib.sha256(("config:" + path).encode("utf-8")).hexdigest()
+            for path in build_module.GENERATOR_CONFIG_INPUTS
+        },
+    }
+    monkeypatch.setattr(build_module, "_generator_input_digests", lambda: generator_inputs)
+    monkeypatch.setattr(build_module, "_generator_digest", lambda input_digests=None: "f" * 64)
     result = build_module.build_service("alibabacloud")
+    assert result["generator_inputs"] == generator_inputs
     assert result["domains"] == ["alibabacloud.com", "foo.alibabacloud.com"]
     assert result["domain_count"] == 2
     assert result["release_state"] == "CANDIDATE"

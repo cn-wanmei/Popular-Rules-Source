@@ -77,15 +77,28 @@ def _file_digest(path: str) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def _generator_digest() -> str:
-    code_inputs = {path: _file_digest(path) for path in GENERATOR_CODE_INPUTS}
-    config_inputs = {path: _file_digest(path) for path in GENERATOR_CONFIG_INPUTS}
+def _generator_input_digests() -> dict:
+    """Return the exact path-to-SHA256 closure included in generator_digest."""
+    return {
+        "code_inputs": {
+            path: _file_digest(path) for path in GENERATOR_CODE_INPUTS
+        },
+        "config_inputs": {
+            path: _file_digest(path) for path in GENERATOR_CONFIG_INPUTS
+        },
+    }
+
+
+def _generator_digest(input_digests: dict | None = None) -> str:
+    inputs = input_digests if input_digests is not None else _generator_input_digests()
+    if not isinstance(inputs, dict) or set(inputs) != {"code_inputs", "config_inputs"}:
+        raise ValueError("generator input digest inventory is malformed")
     return _digest({
         "version": Path("VERSION").read_text(encoding="utf-8").strip(),
         "parser_version": PARSER_VERSION,
         "generator_version": GENERATOR_VERSION,
-        "code_inputs": code_inputs,
-        "config_inputs": config_inputs,
+        "code_inputs": inputs["code_inputs"],
+        "config_inputs": inputs["config_inputs"],
     })
 
 
@@ -294,7 +307,8 @@ def build_service(service_id: str, config_path: str = "config/services.yaml") ->
         "official_required": official_required,
         "thresholds": validation.get("thresholds") or {},
     })
-    generator_digest = _generator_digest()
+    generator_inputs = _generator_input_digests()
+    generator_digest = _generator_digest(generator_inputs)
     release_digest = _digest({
         "release_identity_version": RELEASE_IDENTITY_VERSION,
         "content_digest": content_digest,
@@ -341,6 +355,7 @@ def build_service(service_id: str, config_path: str = "config/services.yaml") ->
         "evidence_digest": evidence_digest,
         "policy_digest": policy_digest,
         "generator_digest": generator_digest,
+        "generator_inputs": generator_inputs,
         "release_digest": release_digest,
         "release_identity_version": RELEASE_IDENTITY_VERSION,
         "snapshot_content_sha256": content_digest,
@@ -404,6 +419,7 @@ def build_service(service_id: str, config_path: str = "config/services.yaml") ->
             "evidence_digest": evidence_digest,
             "policy_digest": policy_digest,
             "generator_digest": generator_digest,
+            "generator_inputs": generator_inputs,
             "release_digest": release_digest,
             "release_identity_version": RELEASE_IDENTITY_VERSION,
             "assets": assets,
