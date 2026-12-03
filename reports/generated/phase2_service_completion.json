@@ -1252,88 +1252,74 @@
       "verified": true
     },
     "huawei-dns-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 27,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "72734eb5e4448467f3adceb327605cf9f425c642e6eb069795874cf0ac5e021b",
+      "snapshot_id": "snap-huawei-dns-api-72734eb5e4448467f3adceb3",
+      "verified": true
     },
     "huawei-ecs-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 33,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "ebf482ec580b3b9be9ef0b6ddb49a56ec32d87c7b49cf3664264e2c01fea8fd4",
+      "snapshot_id": "snap-huawei-ecs-api-ebf482ec580b3b9be9ef0b6d",
+      "verified": true
     },
     "huawei-evs-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 34,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "d26c2f9129995da25e72345f9664dbd2637f3c25bea49d2f6fa9075728d996f2",
+      "snapshot_id": "snap-huawei-evs-api-d26c2f9129995da25e72345f",
+      "verified": true
     },
     "huawei-iam-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 29,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "2bd5cec1869d2340e9a723b526b7b7a85d5bed827713a46131d255f232fe52f1",
+      "snapshot_id": "snap-huawei-iam-api-2bd5cec1869d2340e9a723b5",
+      "verified": true
     },
     "huawei-ims-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 33,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "52365299d96f32c97fec920db5b064fd97ecf29e5c33c6c5b5f60ef61a23f415",
+      "snapshot_id": "snap-huawei-ims-api-52365299d96f32c97fec920d",
+      "verified": true
     },
     "huawei-obs-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 31,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "3f7fbe730ce09c2e919c0e6a12d066875ba2e3bd5436608ccb9f77ded4b7b002",
+      "snapshot_id": "snap-huawei-obs-api-3f7fbe730ce09c2e919c0e6a",
+      "verified": true
     },
     "huawei-vpc-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 34,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "31cc70dba605c3de8900d239c68fa106110b65f0a2c3338fd147149181f174a4",
+      "snapshot_id": "snap-huawei-vpc-api-31cc70dba605c3de8900d239",
+      "verified": true
     },
     "hubspot": {
       "blockers": [],
