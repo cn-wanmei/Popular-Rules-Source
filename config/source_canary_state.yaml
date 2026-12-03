@@ -738,10 +738,10 @@ services:
     reason: p1_p2_wave_2026-09-27
     last_transition: '2026-09-27'
   cloudflare:
-    state: review
+    state: verified
     enabled: true
-    reason: p1_p2_wave_2026-09-27
-    last_transition: '2026-09-27'
+    reason: official_global_policy_exact_hosts_18_of_18_verified_2026-12-03
+    last_transition: '2026-12-03'
   datadog:
     state: review
     enabled: true
