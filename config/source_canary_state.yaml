@@ -1452,3 +1452,18 @@ services:
     enabled: true
     reason: subtree_wave_2026-09-27
     last_transition: '2026-09-27'
+  bitbucket:
+    state: review
+    enabled: true
+    reason: p0_independent_official_source_discovery_issue_203
+    last_transition: '2026-12-03'
+  npm:
+    state: review
+    enabled: true
+    reason: p0_independent_official_source_discovery_issue_203
+    last_transition: '2026-12-03'
+  pypi:
+    state: review
+    enabled: true
+    reason: p0_independent_official_source_discovery_issue_203
+    last_transition: '2026-12-03'
