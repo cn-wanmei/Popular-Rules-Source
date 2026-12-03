@@ -164,8 +164,20 @@ def test_source_bound_preserves_upstream_domains_without_manual_allowlist(monkey
     monkeypatch.setattr(build_module, "load_service_overrides", lambda service_id: [])
     monkeypatch.setattr(build_module, "apply_overrides", lambda domains, *args, **kwargs: domains)
 
-    monkeypatch.setattr(build_module, "_generator_digest", lambda: "f" * 64)
+    generator_inputs = {
+        "code_inputs": {
+            path: hashlib.sha256(("code:" + path).encode("utf-8")).hexdigest()
+            for path in build_module.GENERATOR_CODE_INPUTS
+        },
+        "config_inputs": {
+            path: hashlib.sha256(("config:" + path).encode("utf-8")).hexdigest()
+            for path in build_module.GENERATOR_CONFIG_INPUTS
+        },
+    }
+    monkeypatch.setattr(build_module, "_generator_input_digests", lambda: generator_inputs)
+    monkeypatch.setattr(build_module, "_generator_digest", lambda input_digests=None: "f" * 64)
     result = build_module.build_service("alibabacloud")
+    assert result["generator_inputs"] == generator_inputs
     assert result["domains"] == ["alibabacloud.com", "foo.alibabacloud.com"]
     assert result["domain_count"] == 2
     assert result["release_state"] == "CANDIDATE"
