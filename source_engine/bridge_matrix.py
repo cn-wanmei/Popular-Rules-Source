@@ -13,6 +13,9 @@ import yaml
 
 WAVE_CONFIG = Path("config/p1_p2_self_built_official_wave.yaml")
 POLICY_CONFIG = Path("config/durable_release_policy.yaml")
+SERVICE_CONFIG = Path("config/services.yaml")
+SELF_BUILT_CONFIG = Path("config/self_built_services.yaml")
+ADAPTERS_CONFIG = Path("config/source_adapters.yaml")
 ZERO_SHA = "0" * 40
 DEFAULT_ALIASES = {"default", "batch", "all-batch", "all"}
 
@@ -36,9 +39,12 @@ def parse_wave_services(document_text: str, *, source: str = "P1/P2 wave") -> di
     return {str(service_id): value for service_id, value in services.items()}
 
 
-def changed_service_ids(
+def _changed_mapping_ids(
     previous_services: Mapping[str, Any],
     current_services: Mapping[str, Any],
+    *,
+    source: str,
+    reject_removals: bool = False,
 ) -> list[str]:
     """Return changed service IDs that still exist in the current P1/P2 wave.
 
@@ -52,13 +58,96 @@ def changed_service_ids(
         for service_id in set(previous_services) | set(current_services)
         if previous_services.get(service_id, sentinel) != current_services.get(service_id, sentinel)
     }
+    removed = sorted(set(previous_services) - set(current_services))
+    if reject_removals and removed:
+        raise ValueError(
+            f"{source} removed service ids {removed}; refusing automatic release planning"
+        )
     selected = [service_id for service_id in current_services if service_id in changed]
     if changed and not selected:
         raise ValueError(
-            "P1/P2 wave changed, but no changed service remains in the current wave; "
+            f"{source} changed, but no changed service remains in the current mapping; "
             "refusing to fall back to the default processing batch"
         )
     return selected
+
+
+def changed_service_ids(
+    previous_services: Mapping[str, Any],
+    current_services: Mapping[str, Any],
+) -> list[str]:
+    """Return changed P1/P2 services, preserving current wave order."""
+    return _changed_mapping_ids(
+        previous_services, current_services, source="P1/P2 wave"
+    )
+
+
+def changed_service_config_ids(
+    *,
+    changed_paths: Sequence[str],
+    previous_service_definitions: Mapping[str, Any] | None,
+    current_service_definitions: Mapping[str, Any] | None,
+    previous_self_built_services: Mapping[str, Any] | None,
+    current_self_built_services: Mapping[str, Any] | None,
+) -> list[str]:
+    """Map service-scoped Source config/assets changes to a selective matrix.
+
+    Global adapter changes cannot be assigned safely to a subset of services;
+    they fail closed and require an explicit workflow_dispatch decision.
+    """
+    paths = set(changed_paths)
+    selected: list[str] = []
+
+    if ADAPTERS_CONFIG.as_posix() in paths:
+        raise ValueError(
+            "global source adapter configuration changed; refusing the default "
+            "processing batch because affected services cannot be inferred safely"
+        )
+
+    if SERVICE_CONFIG.as_posix() in paths:
+        if previous_service_definitions is None or current_service_definitions is None:
+            raise ValueError("service definitions are required for services.yaml push-diff planning")
+        changed = _changed_mapping_ids(
+            previous_service_definitions,
+            current_service_definitions,
+            source="config/services.yaml",
+            reject_removals=True,
+        )
+        if not changed:
+            raise ValueError(
+                "config/services.yaml changed without a service-id change; "
+                "refusing to fall back to the default processing batch"
+            )
+        selected.extend(changed)
+
+    if SELF_BUILT_CONFIG.as_posix() in paths:
+        if previous_self_built_services is None or current_self_built_services is None:
+            raise ValueError("self-built service mappings are required for self_built_services.yaml push-diff planning")
+        changed = _changed_mapping_ids(
+            previous_self_built_services,
+            current_self_built_services,
+            source="config/self_built_services.yaml",
+            reject_removals=True,
+        )
+        if not changed:
+            raise ValueError(
+                "config/self_built_services.yaml changed without a service-id change; "
+                "refusing to fall back to the default processing batch"
+            )
+        selected.extend(changed)
+
+    for raw_path in changed_paths:
+        parts = Path(raw_path).parts
+        if len(parts) >= 2 and parts[0] == "self_built":
+            service_id = parts[1]
+            if current_service_definitions is None or service_id not in current_service_definitions:
+                raise ValueError(
+                    f"self-built asset changed for unknown service {service_id!r}; "
+                    "refusing automatic release planning"
+                )
+            selected.append(service_id)
+
+    return _deduplicate(selected)
 
 
 def resolve_service_matrix(
@@ -69,6 +158,11 @@ def resolve_service_matrix(
     previous_services: Mapping[str, Any] | None,
     current_services: Mapping[str, Any],
     default_batch: Sequence[str],
+    changed_paths: Sequence[str] = (),
+    previous_service_definitions: Mapping[str, Any] | None = None,
+    current_service_definitions: Mapping[str, Any] | None = None,
+    previous_self_built_services: Mapping[str, Any] | None = None,
+    current_self_built_services: Mapping[str, Any] | None = None,
 ) -> tuple[list[str], str]:
     default_services = _deduplicate(default_batch)
     if not default_services:
@@ -86,9 +180,21 @@ def resolve_service_matrix(
     if event_name == "push" and before_sha and before_sha != ZERO_SHA:
         if previous_services is None:
             raise ValueError("previous P1/P2 service mapping is required for push-diff planning")
-        changed = changed_service_ids(previous_services, current_services)
-        if changed:
-            return changed, "push_changed_p1_p2_services"
+        changed_wave = changed_service_ids(previous_services, current_services)
+        changed_config = changed_service_config_ids(
+            changed_paths=changed_paths,
+            previous_service_definitions=previous_service_definitions,
+            current_service_definitions=current_service_definitions,
+            previous_self_built_services=previous_self_built_services,
+            current_self_built_services=current_self_built_services,
+        )
+        selected = _deduplicate([*changed_wave, *changed_config])
+        if selected:
+            if changed_wave and changed_config:
+                return selected, "push_changed_p1_p2_and_service_config"
+            if changed_config:
+                return selected, "push_changed_service_config"
+            return selected, "push_changed_p1_p2_services"
 
     return default_services, "default_processing_batch"
 
@@ -104,19 +210,37 @@ def _load_yaml_mapping(path: Path, *, key: str | None = None) -> dict[str, Any]:
     return value
 
 
-def _load_previous_wave(before_sha: str) -> dict[str, Any]:
+def _load_previous_mapping(before_sha: str, path: Path) -> dict[str, Any]:
     result = subprocess.run(
-        ["git", "show", f"{before_sha}:{WAVE_CONFIG.as_posix()}"],
+        ["git", "show", f"{before_sha}:{path.as_posix()}"],
         check=False,
         capture_output=True,
         text=True,
     )
     if result.returncode != 0:
         raise RuntimeError(
-            "cannot read the previous P1/P2 wave from push base commit "
-            f"{before_sha}: {result.stderr.strip()}"
+            f"cannot read previous configuration {path.as_posix()} from push base "
+            f"commit {before_sha}: {result.stderr.strip()}"
         )
-    return parse_wave_services(result.stdout, source=f"{before_sha}:{WAVE_CONFIG.as_posix()}")
+    return parse_wave_services(result.stdout, source=f"{before_sha}:{path.as_posix()}")
+
+
+def _load_previous_wave(before_sha: str) -> dict[str, Any]:
+    return _load_previous_mapping(before_sha, WAVE_CONFIG)
+
+
+def _changed_paths(before_sha: str) -> list[str]:
+    result = subprocess.run(
+        ["git", "diff", "--name-only", before_sha, "HEAD"],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        raise RuntimeError(
+            f"cannot inspect changed paths between {before_sha} and HEAD: {result.stderr.strip()}"
+        )
+    return [line.strip() for line in result.stdout.splitlines() if line.strip()]
 
 
 def main() -> int:
@@ -133,9 +257,20 @@ def main() -> int:
     before_sha = os.environ.get("BRIDGE_EVENT_BEFORE", "")
     services_input = os.environ.get("SERVICES_INPUT", "")
 
+    current_service_definitions = _load_yaml_mapping(SERVICE_CONFIG, key="services")
+    current_self_built_services = _load_yaml_mapping(SELF_BUILT_CONFIG, key="services")
+
     previous_services: dict[str, Any] | None = None
+    changed_paths: list[str] = []
+    previous_service_definitions: dict[str, Any] | None = None
+    previous_self_built_services: dict[str, Any] | None = None
     if event_name == "push" and before_sha and before_sha != ZERO_SHA and not services_input.strip():
         previous_services = _load_previous_wave(before_sha)
+        changed_paths = _changed_paths(before_sha)
+        if SERVICE_CONFIG.as_posix() in changed_paths:
+            previous_service_definitions = _load_previous_mapping(before_sha, SERVICE_CONFIG)
+        if SELF_BUILT_CONFIG.as_posix() in changed_paths:
+            previous_self_built_services = _load_previous_mapping(before_sha, SELF_BUILT_CONFIG)
 
     services, mode = resolve_service_matrix(
         services_input=services_input,
@@ -144,6 +279,11 @@ def main() -> int:
         previous_services=previous_services,
         current_services=current_services,
         default_batch=default_batch,
+        changed_paths=changed_paths,
+        previous_service_definitions=previous_service_definitions,
+        current_service_definitions=current_service_definitions,
+        previous_self_built_services=previous_self_built_services,
+        current_self_built_services=current_self_built_services,
     )
 
     matrix = {"service": services}
