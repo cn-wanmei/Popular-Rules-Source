@@ -40,8 +40,12 @@ def verified_snapshot(root: Path):
         raise ValueError(f"{root}: snapshot identity mismatch")
     for name in SNAPSHOT_FILES:
         path = root / name
+        if not path.is_file():
+            raise ValueError(f"{root}: required immutable file is missing: {name}")
+        if name == "checksums.json":
+            continue
         expected = str(checksums.get(name) or "")
-        if not path.is_file() or not expected or sha(path.read_bytes()) != expected:
+        if not expected or sha(path.read_bytes()) != expected:
             raise ValueError(f"{root}: checksum invalid for {name}")
     return manifest, checksums
 
