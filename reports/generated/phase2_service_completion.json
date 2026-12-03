@@ -2399,10 +2399,9 @@
     },
     "taobao": {
       "blockers": [
-        "release_state:REVIEW",
-        "declared_production_without_verified_evidence"
+        "release_state:REVIEW"
       ],
-      "declared_state": "production",
+      "declared_state": "review",
       "domain_count": 1,
       "enabled": true,
       "production_activated": false,
@@ -2912,7 +2911,5 @@
     }
   },
   "source_of_truth": "config/source_canary_state.yaml",
-  "state_drift": [
-    "taobao"
-  ]
+  "state_drift": []
 }
