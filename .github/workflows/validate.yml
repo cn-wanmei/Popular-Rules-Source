@@ -119,11 +119,22 @@ jobs:
               if rule.get("service") or rule.get("name")
           }
 
+          from pathlib import Path
           import source_engine.build as build
-          required = {
-              canonical(sid)
-              for sid in build.load_services()["services"].keys()
-          }
+          from scripts.source_collection_registration import required_collection_services
+
+          lifecycle_document = yaml.safe_load(
+              Path("config/source_canary_state.yaml").read_text(encoding="utf-8")
+          ) or {}
+          lifecycle_services = lifecycle_document.get("services") or {}
+          service_ids = set(build.load_services()["services"].keys())
+          if service_ids != set(lifecycle_services):
+              raise SystemExit(
+                  "Source service/lifecycle mismatch: "
+                  f"missing={sorted(service_ids - set(lifecycle_services))}, "
+                  f"extra={sorted(set(lifecycle_services) - service_ids)}"
+              )
+          required = set(required_collection_services(service_ids, lifecycle_services))
           missing = sorted(required - registered)
           if missing:
               raise SystemExit(f"Collection registration reconciliation failed: {missing}")
