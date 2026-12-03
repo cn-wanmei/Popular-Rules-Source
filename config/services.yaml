@@ -6489,3 +6489,109 @@ services:
     boundary:
       shared_infrastructure_allowed: false
     batch_tag: subtree-wave
+  bitbucket:
+    display_name: Bitbucket Cloud
+    ecosystem: atlassian
+    official_sources:
+    - https://bitbucket.org/
+    - https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/
+    - https://developer.atlassian.com/cloud/bitbucket/changelog/
+    - https://support.atlassian.com/bitbucket-cloud/docs/what-are-the-bitbucket-cloud-ip-addresses-i-should-use-to-configure-my-corporate-firewall/
+    source_bindings:
+    - url: https://bitbucket.org/
+      adapter: official_web
+    - url: https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/
+      adapter: official_web
+    - url: https://developer.atlassian.com/cloud/bitbucket/changelog/
+      adapter: official_web
+    - url: https://support.atlassian.com/bitbucket-cloud/docs/what-are-the-bitbucket-cloud-ip-addresses-i-should-use-to-configure-my-corporate-firewall/
+      adapter: official_web
+    allowed_host_exact:
+    - bitbucket.org
+    - api.bitbucket.org
+    - ssh.bitbucket.org
+    - altssh.bitbucket.org
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+      mode: configured
+    batch_tag: p0-independent-official-source
+  npm:
+    display_name: npm
+    ecosystem: npm
+    official_sources:
+    - https://docs.npmjs.com/about-npm/
+    - https://docs.npmjs.com/using-npm/registry.html/
+    - https://registry.npmjs.org/
+    source_bindings:
+    - url: https://docs.npmjs.com/about-npm/
+      adapter: official_web
+    - url: https://docs.npmjs.com/using-npm/registry.html/
+      adapter: official_web
+    - url: https://registry.npmjs.org/
+      adapter: official_web
+    allowed_host_exact:
+    - npmjs.com
+    - www.npmjs.com
+    - registry.npmjs.org
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+      mode: configured
+    batch_tag: p0-independent-official-source
+  pypi:
+    display_name: PyPI
+    ecosystem: python
+    official_sources:
+    - https://pypi.org/
+    - https://docs.pypi.org/api/
+    - https://docs.pypi.org/api/index-api/
+    - https://blog.pypi.org/posts/2026-09-08-file-hosting-errors/
+    - https://blog.pypi.org/posts/2026-10-14-dev-docs-move-to-dev-pypi-org/
+    source_bindings:
+    - url: https://pypi.org/
+      adapter: official_web
+    - url: https://docs.pypi.org/api/
+      adapter: official_web
+    - url: https://docs.pypi.org/api/index-api/
+      adapter: official_web
+    - url: https://blog.pypi.org/posts/2026-09-08-file-hosting-errors/
+      adapter: official_web
+    - url: https://blog.pypi.org/posts/2026-10-14-dev-docs-move-to-dev-pypi-org/
+      adapter: official_web
+    allowed_host_exact:
+    - pypi.org
+    - docs.pypi.org
+    - files.pythonhosted.org
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+      mode: configured
+    batch_tag: p0-independent-official-source
