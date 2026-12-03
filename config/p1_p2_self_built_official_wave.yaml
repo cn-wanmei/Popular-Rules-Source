@@ -20,6 +20,7 @@ services:
   kugou: {provider: tencent_music, official_source: "https://www.kugou.com/", exact: [www.kugou.com], phase: P1}
   kuwo: {provider: tencent_music, official_source: "https://m.kuwo.cn/newh5app/ranklist_detail/16", exact: [m.kuwo.cn], phase: P1}
   quanmin-k-ge: {provider: tencent_music, official_source: "https://kg.qq.com/", exact: [kg.qq.com], phase: P1}
+  cloudflare: {provider: cloudflare, official_source: "https://developers.cloudflare.com/cloudflare-one/traffic-controls/global-policies/", exact: [api.cloudflare.com, blocked.teams.cloudflare.com, cloudflare-gateway.com, cloudflareaccess.com, cloudflareclient.com, cloudflarecp.com, cloudflareok.com, cloudflareportal.com, cloudflarestatus.com, dash.cloudflare.com, dash.teams.cloudflare.com, developers.cloudflare.com, help.one.cloudflare.com, help.teams.cloudflare.com, nel.cloudflare.com, one.dash.cloudflare.com, speed.cloudflare.com, www.cloudflarestatus.com], phase: P1}
   amazonmusic: {provider: amazon, official_source: "https://music.amazon.com/", exact: [music.amazon.com], phase: P2}
   audible: {provider: amazon, official_source: "https://www.audible.com/", exact: [audible.com], phase: P2}
   goodreads: {provider: amazon, official_source: "https://www.goodreads.com/", exact: [goodreads.com], phase: P2}
