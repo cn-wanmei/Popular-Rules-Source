@@ -431,6 +431,18 @@
       "snapshot_id": "snap-birentech-794172d42ff5ff0de1bf0533",
       "verified": true
     },
+    "bitbucket": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "block": {
       "blockers": [],
       "declared_state": "review",
@@ -1861,6 +1873,18 @@
       "snapshot_id": "snap-nokia-6d104902bc41929695157c25",
       "verified": true
     },
+    "npm": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "nvidia": {
       "blockers": [],
       "declared_state": "review",
@@ -2010,6 +2034,18 @@
       "release_digest": "4a7b12792a8bd819db4df2853f5a8a76c446e31f7c9af3686caf2a2730a1734f",
       "snapshot_id": "snap-powerbi-4a7b12792a8bd819db4df285",
       "verified": true
+    },
+    "pypi": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "qihoo360": {
       "blockers": [],

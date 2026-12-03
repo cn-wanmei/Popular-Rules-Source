@@ -517,6 +517,18 @@
       "snapshot_id": "snap-birentech-794172d42ff5ff0de1bf0533",
       "state": "review"
     },
+    "bitbucket": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "block": {
       "content_digest": "ad7b17f04003735b06c40120606765953eb41391a2e0e25ef38dfe5caf967c11",
       "domain_count": 2,
@@ -2233,6 +2245,18 @@
       "snapshot_id": "snap-nokia-6d104902bc41929695157c25",
       "state": "review"
     },
+    "npm": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "nvidia": {
       "content_digest": "40d41897aca8c777eb9128f6281946b10808315a72cdcccad211aea0dd9ffcda",
       "domain_count": 3,
@@ -2411,6 +2435,18 @@
       "release_digest": "4a7b12792a8bd819db4df2853f5a8a76c446e31f7c9af3686caf2a2730a1734f",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-powerbi-4a7b12792a8bd819db4df285",
+      "state": "review"
+    },
+    "pypi": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "qihoo360": {
