@@ -8,6 +8,7 @@ on:
       - "config/services.yaml"
       - "snapshots/**"
       - "generated/**"
+      - ".github/workflows/status.yml"
   workflow_dispatch:
   workflow_run:
     workflows: ["Durable Source Bridge"]
@@ -45,5 +46,17 @@ jobs:
             echo "Status unchanged."
           else
             git commit -m "chore(source): refresh generated lifecycle status [skip ci]"
+            git push origin main
+          fi
+      - name: Seal durable report against exact lifecycle and Phase-2 ref
+        run: |
+          set -euo pipefail
+          STATUS_REF="$(git rev-parse HEAD)"
+          python scripts/durable_bridge_status_seal.py --source-ref "$STATUS_REF"
+          git add -f reports/durable-bridge/latest.json
+          if git diff --cached --quiet; then
+            echo "Durable report already sealed at exact lifecycle/Phase-2 ref."
+          else
+            git commit -m "chore(source): seal lifecycle and Phase-2 exact ref [skip ci]"
             git push origin main
           fi
