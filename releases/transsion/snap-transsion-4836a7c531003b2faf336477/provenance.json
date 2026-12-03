@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:6136258107dec06a183fedafefd8011e0e55ff30c736e7ec9eaf0829a64155f6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-transsion-001-3eca48588499"
+      ],
+      "service_id": "transsion",
+      "type": "domain",
+      "value": "transsion.com"
+    },
+    {
+      "asset_id": "sha256:ec33a4f9463e86b6896e009661e322c16f1d040a42cb4944f95d920e83a2d3a8",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-transsion-001-3eca48588499"
+      ],
+      "service_id": "transsion",
+      "type": "domain",
+      "value": "www.transsion.com"
+    }
+  ],
+  "content_digest": "a42e0b3007daa882e14bd79399c9dab26fe34a6a7accb3d937806235650ba668",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "3eca48588499b4d6a5ad8eca5597ec53d31b9400e2e097271f8151bb1b18fbc5",
+      "domains_extracted": 2,
+      "evidence_id": "EV-transsion-001-3eca48588499",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.transsion.com/",
+      "retrieved_at": "1796266860001246887",
+      "service_id": "transsion",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.transsion.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "edb9a5295d00fa95bbdf1244cb0f6e8bcb0d84f848aa319980ce4594bf2d1ab1",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "e5a2f9f46a8452e9f2484887cab20f4187d742753858c84c7fe77ea3e4152f42",
+  "release_digest": "4836a7c531003b2faf336477e3338c7f4f379ef5be8f10cde385315a673186a5",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "transsion",
+  "snapshot_id": "snap-transsion-4836a7c531003b2faf336477",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

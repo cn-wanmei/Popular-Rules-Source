@@ -27,7 +27,7 @@
     "status": "OK"
   },
   "content_digest": "89344102b1d63d159652c53456d429fbbac795e61724fa0b0b390fb0b39a38b8",
-  "created_at": "2026-11-19T11:06:07.384512+00:00",
+  "created_at": "2026-12-03T03:04:47.717985+00:00",
   "domain_count": 2,
   "domain_diff": {
     "added": [],
@@ -56,7 +56,7 @@
       "evidence_id": "EV-mediatek-001-057f0898946b",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "https://www.mediatek.com/",
-      "retrieved_at": "1795086311190695887",
+      "retrieved_at": "1796267033686710277",
       "service_id": "mediatek",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -66,7 +66,24 @@
     }
   ],
   "evidence_digest": "b1f06c1b997c48f00d8460c737a41b7fe9be4e7b6e0b3284f41fa4562b743222",
-  "generator_digest": "f4f8ee1e6996c0eacc7e1fe5705907063f45b1abd7a942e20f890215181a5209",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
   "generator_version": "3.1.0",
   "last_known_good": false,
   "official_extracted": 2,
@@ -74,7 +91,7 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "fb67ca48f0aaf44a009dd341bcad7f7aa06589c0dedf7ff73c51ca1a1ab9ecc2",
   "previous_domain_count": 2,
-  "release_digest": "3a5058ab7f395c4f891fbe959f3994b334de429c208961197262f4a6f085dd5d",
+  "release_digest": "98d3f4141a284d44120f3dfc0f22e46252ada84cd6a16ce657b075be7543535c",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
@@ -82,7 +99,7 @@
   "service_config_digest": "d9a8884b7237349f01f6510351f7cbf4751ba93b0a8e898e75eca3613fb46920",
   "service_id": "mediatek",
   "snapshot_content_sha256": "89344102b1d63d159652c53456d429fbbac795e61724fa0b0b390fb0b39a38b8",
-  "snapshot_id": "snap-mediatek-3a5058ab7f395c4f891fbe95",
+  "snapshot_id": "snap-mediatek-98d3f4141a284d44120f3dfc",
   "source_bindings": [
     {
       "adapter": null,

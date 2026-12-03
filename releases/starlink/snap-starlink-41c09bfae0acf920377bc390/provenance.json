@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:9537edf6017fd50e395bdd827888ed3cc0ef4c9b87543895a15839080eea4b3c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-starlink-001-cbf52c621185"
+      ],
+      "service_id": "starlink",
+      "type": "domain",
+      "value": "starlink.com"
+    },
+    {
+      "asset_id": "sha256:d341b7c627fce02cdb3b75619aaa09eef76a59b88563f7163acf36ff67b9d30d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-starlink-001-cbf52c621185"
+      ],
+      "service_id": "starlink",
+      "type": "domain",
+      "value": "www.starlink.com"
+    }
+  ],
+  "content_digest": "e316d083c513b8361754968748929b12d6b4f8def816ff8b706dd93377b5ddb9",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "cbf52c621185a413a8d3dbbe8280f39d80eecc35ef25480079eac394a1a64e0c",
+      "domains_extracted": 2,
+      "evidence_id": "EV-starlink-001-cbf52c621185",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.starlink.com/",
+      "retrieved_at": "1796266860085870622",
+      "service_id": "starlink",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.starlink.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "a00ebfbaf0e2feef53a7eac5dca4b0dec6a2312c52eede4ed0c54f982522ef24",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "d12da27277ba559917281debb03c84661be1a16eac256ec4b4fe898c1f4b7f6b",
+  "release_digest": "41c09bfae0acf920377bc390947fb39cd5aa08297c61851b6aca9b475577bd18",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "starlink",
+  "snapshot_id": "snap-starlink-41c09bfae0acf920377bc390",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

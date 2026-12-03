@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "9c1d1ead1bfe94a53c4f144dc8b5ff8a0526f2b4e6aecb7867c9a62d33196298",
+    "manifest.json": "0f21bdeb131f60315a22499567dca3692ac516647f94e0f0ea053f67940075ce",
+    "provenance.json": "43f60acd2e460d9d15b968080a72a8df2dc49af0defa41227021b588ed54236c",
+    "snapshot_content.json": "beb570232c22312b3b19574255e195b75428572098d97380ee99111476ddf25e"
+  },
+  "content_digest": "921b0ed5998ad24e57aa59901c31d1289272001e63629174706ba4a840a437b0",
+  "created_at": "2026-12-03T03:02:44.258860+00:00",
+  "evidence_digest": "bd9b71208bab9b7f226d58bc1335e72df322163d8b170daa0a5c665888e5554c",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "16ff5ce41b8612ae10febff40e04cbf60334399c480608989e61681ca79b7915",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "dadfe61920ce4dfa415dd3a1afeb7c62f9d01585e08bbde9060e2be36303f23f",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "take2",
+  "snapshot_id": "snap-take2-dadfe61920ce4dfa415dd3a1",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

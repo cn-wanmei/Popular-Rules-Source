@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "fae69162fd3689560296dfb4518720cf132f5f6e4c2205ff2dc0c9a9519f264f",
+    "manifest.json": "67648f6a68c75b546ee10fb1aff70e3301a5a9f9359a8b256d3b3c70163b8e9a",
+    "provenance.json": "35f9412c3b22bd47a47f16f3ab7eb052131d0c71d39781341d0ec01e27c09999",
+    "snapshot_content.json": "19696278d080d9f95df6b8de152d8081f46ada3c229bb8e749eb5bac80e73481"
+  },
+  "content_digest": "444b9808723afc073b2250fa48ea105b810610fdc901918e38c5ed3265c3260f",
+  "created_at": "2026-12-03T03:05:14.734716+00:00",
+  "evidence_digest": "7aa72adcddaa3e0bc0a12bba81b4bc5bc503b7ef1b1f7c7cc2512db5569f1ee1",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "ba382446c5c4afd2484e8d0641fc2abf3ead46cbd4f97417f402b2477aa014a0",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "d9dd1a00047fc636c6e8f220fb37d2f82fe6914c3c31011e0ddad380bd730071",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "panasonic",
+  "snapshot_id": "snap-panasonic-d9dd1a00047fc636c6e8f220",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

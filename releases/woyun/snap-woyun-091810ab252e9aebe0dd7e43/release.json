@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "c5b7059d9f3f7452dd5d56bc2decedc8dd05297cb0c152e7193105b26fd8c92c",
+    "manifest.json": "ec7bd14fbe643aa6e738ad6d03b090fcdf0e2d240fc25cc20c3e21c759b9fe29",
+    "provenance.json": "053fb1f21193c70e310f908f06b82aa664a0ed6a0ce8e0c3da6c71fe9dc90689",
+    "snapshot_content.json": "74d8fe45e9e6b27bdb34eb5db05a0d1f2e1ddd558d11c85b9f68819f9d03a34d"
+  },
+  "content_digest": "41c4263e2696b7bb563993795606f7c4b07b923d21c6a30feb7e11f43858f642",
+  "created_at": "2026-12-03T03:01:56.398807+00:00",
+  "evidence_digest": "a6ca916e950f86b578078124abc5c2b24d9df2b3ada956551b5d04db315accd6",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "7dceb19c5242b6e149dcb936f6f452e9e7e4051d0b55ce123817411859e9d692",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "091810ab252e9aebe0dd7e4338db853fd84e0c8724c8e44635ad3a92a6211801",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "woyun",
+  "snapshot_id": "snap-woyun-091810ab252e9aebe0dd7e43",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

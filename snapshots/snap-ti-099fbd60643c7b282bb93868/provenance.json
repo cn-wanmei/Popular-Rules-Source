@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:c2454b6f61017a1e4c05f5080d8be45ce6c02a4ff62615fc33f50ff6b4f2e264",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-ti-001-1c8ecc2b07d0"
+      ],
+      "service_id": "ti",
+      "type": "domain",
+      "value": "ti.com"
+    },
+    {
+      "asset_id": "sha256:33d3d0a25753ecaff577bbb4195d1792810b433dd3b2291255b131200312b319",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-ti-001-1c8ecc2b07d0"
+      ],
+      "service_id": "ti",
+      "type": "domain",
+      "value": "www.ti.com"
+    }
+  ],
+  "content_digest": "9c5991e28b6075c416542dea0f9081e2e149479bfc6a953a564501681f564691",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "1c8ecc2b07d084faa5c6ea85f1b9cd8221dbf93dd07ee9ae2d6f7d469b550bef",
+      "domains_extracted": 2,
+      "evidence_id": "EV-ti-001-1c8ecc2b07d0",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.ti.com/",
+      "retrieved_at": "1796266955993717465",
+      "service_id": "ti",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.ti.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "def4c3b5a6cae176cfcb03dbf7fb33c9a957fca7cc01452194e2f046d77b113c",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "c5bfc3cf95ddef243616a98d1d6c06df0c5daf3538394b672b7d81c1b42ad29a",
+  "release_digest": "099fbd60643c7b282bb938689c59a69831a52cea4374dc0012de0854e43d5407",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "ti",
+  "snapshot_id": "snap-ti-099fbd60643c7b282bb93868",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

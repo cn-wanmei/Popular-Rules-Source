@@ -27,7 +27,7 @@
     "status": "OK"
   },
   "content_digest": "6bc0aa236610ed4cc6182c223c4d80c5abaaa74d1ae3e4dd8c67e3e700c54d33",
-  "created_at": "2026-11-19T11:05:47.472100+00:00",
+  "created_at": "2026-12-03T03:04:31.136739+00:00",
   "domain_count": 2,
   "domain_diff": {
     "added": [],
@@ -56,7 +56,7 @@
       "evidence_id": "EV-t3go-001-601524870474",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "https://www.t3go.cn/",
-      "retrieved_at": "1795086271130389188",
+      "retrieved_at": "1796266992710015288",
       "service_id": "t3go",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -66,7 +66,24 @@
     }
   ],
   "evidence_digest": "2c1d284140e6a10ef879af5839df8713fd75062487394f836e62ab9b1a428569",
-  "generator_digest": "f4f8ee1e6996c0eacc7e1fe5705907063f45b1abd7a942e20f890215181a5209",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
   "generator_version": "3.1.0",
   "last_known_good": false,
   "official_extracted": 2,
@@ -74,7 +91,7 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "17f087c93368e2d8d0e21845013710b25ea75fe12a99ee8fc814cc5565f6ed19",
   "previous_domain_count": 2,
-  "release_digest": "c9c7925418554506958f4cd9ecc809ac09ad361d5082a20fe5dbb169d381afe2",
+  "release_digest": "53bb914373f52c82c95c08fc6795271baf9b704d47287e5f33280e054b86132c",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
@@ -82,7 +99,7 @@
   "service_config_digest": "88e42452ec4431d94ce2e2dc109bdf99c6f9d3622eae282c7220773c290dc8dd",
   "service_id": "t3go",
   "snapshot_content_sha256": "6bc0aa236610ed4cc6182c223c4d80c5abaaa74d1ae3e4dd8c67e3e700c54d33",
-  "snapshot_id": "snap-t3go-c9c7925418554506958f4cd9",
+  "snapshot_id": "snap-t3go-53bb914373f52c82c95c08fc",
   "source_bindings": [
     {
       "adapter": null,

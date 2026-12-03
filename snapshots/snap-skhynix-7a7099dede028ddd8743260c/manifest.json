@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:6b414b30ddfe5981b84afa9ef3809a9e797462d4c123f28caeb8dccd6f95db96",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-skhynix-001-9a6a3b0a3e68"
+      ],
+      "service_id": "skhynix",
+      "type": "domain",
+      "value": "skhynix.com"
+    },
+    {
+      "asset_id": "sha256:11a9ec34f4a4a68373a159b08dfb5af87f9bf8089816356936bc47292b7c551c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-skhynix-001-9a6a3b0a3e68"
+      ],
+      "service_id": "skhynix",
+      "type": "domain",
+      "value": "www.skhynix.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "cef75fd72416299b333b26e3a44074af36ebf63c0e3f3247b1cde98f5e79072b",
+  "created_at": "2026-12-03T03:04:37.405573+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "skhynix.com",
+      "www.skhynix.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "skhynix.com",
+    "www.skhynix.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "9a6a3b0a3e688e864762aad21507d97c4eb95d92f16e46131ddfd4ee9a721c0f",
+      "domains_extracted": 2,
+      "evidence_id": "EV-skhynix-001-9a6a3b0a3e68",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.skhynix.com/",
+      "retrieved_at": "1796267027761190503",
+      "service_id": "skhynix",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.skhynix.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "1f6cdbfce66db32580c283dea50bb396a579123c9a4c6000b3a0554876ff8123",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "1b2b35a60425df8a4822c3bde34a6b4a8b2b63e4b3c4b98103d6445f99ea1df4",
+  "previous_domain_count": 2,
+  "release_digest": "7a7099dede028ddd8743260c855b9b314c750c2a93c04fe703528f00d9798e54",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "b2a0a9959d5632ccc21457917b5e1c89939bcd34fbd42f97472a2c5f18dedac2",
+  "service_id": "skhynix",
+  "snapshot_content_sha256": "cef75fd72416299b333b26e3a44074af36ebf63c0e3f3247b1cde98f5e79072b",
+  "snapshot_id": "snap-skhynix-7a7099dede028ddd8743260c",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.skhynix.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

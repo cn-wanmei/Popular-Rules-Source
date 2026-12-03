@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "13eb4bfa36c43faf51c8e599f07e98428a457e03b2ceec8ef117e4fb2a49d2bd",
+    "manifest.json": "ae9d1dacdbf41ac252e8b02f13d8d179c48c4aa1a4b7d722ab721cad21575260",
+    "provenance.json": "29e5e6b709de5281e455aba503232f040ab232d35b56f1fc5ba3bf1a57d36a98",
+    "snapshot_content.json": "81d595511b20355d0bb24a3fc9060b18760726ce5753f5a0ab1c0ea3e9035002"
+  },
+  "content_digest": "89344102b1d63d159652c53456d429fbbac795e61724fa0b0b390fb0b39a38b8",
+  "created_at": "2026-12-03T03:05:19.000918+00:00",
+  "evidence_digest": "b1f06c1b997c48f00d8460c737a41b7fe9be4e7b6e0b3284f41fa4562b743222",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "fb67ca48f0aaf44a009dd341bcad7f7aa06589c0dedf7ff73c51ca1a1ab9ecc2",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "98d3f4141a284d44120f3dfc0f22e46252ada84cd6a16ce657b075be7543535c",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "mediatek",
+  "snapshot_id": "snap-mediatek-98d3f4141a284d44120f3dfc",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

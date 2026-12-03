@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:93552cd46926eb2428b67b2d19c84f4e38daebd102cf3e162e24c30093ccfbeb",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-zhaopin-001-19dedc00e289"
+      ],
+      "service_id": "zhaopin",
+      "type": "domain",
+      "value": "www.zhaopin.com"
+    },
+    {
+      "asset_id": "sha256:16699d327652bbff18f1f05f61a0c3c8e2a47264aefbd8e3d1fb75c6a1a3a872",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-zhaopin-001-19dedc00e289"
+      ],
+      "service_id": "zhaopin",
+      "type": "domain",
+      "value": "zhaopin.com"
+    }
+  ],
+  "content_digest": "41c9a457cdea8305e3b75fb6017bd6f6896d88c788b2b56c9e76344258e8d8d5",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "19dedc00e2894bb638565c04440260eb2bca3ba24320165e0f09de37d988ce67",
+      "domains_extracted": 2,
+      "evidence_id": "EV-zhaopin-001-19dedc00e289",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.zhaopin.com/",
+      "retrieved_at": "1796266952772773686",
+      "service_id": "zhaopin",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.zhaopin.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "8afde83b17b6401e5311b34ef45cacbd26d6a1e2ad8943288bb44fac14cab555",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "9142cda94c78f28d88d78588de72b9316b3e9b5df000e272610a560a9ac68c90",
+  "release_digest": "c24f93f452f49f8caba27c91446b9b47b4b7ac803814ac8192299f63389fe769",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "zhaopin",
+  "snapshot_id": "snap-zhaopin-c24f93f452f49f8caba27c91",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
