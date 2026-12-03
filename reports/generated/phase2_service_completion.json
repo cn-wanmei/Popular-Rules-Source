@@ -553,7 +553,7 @@
     },
     "cloudflare": {
       "blockers": [],
-      "declared_state": "review",
+      "declared_state": "verified",
       "domain_count": 18,
       "enabled": true,
       "production_activated": false,
