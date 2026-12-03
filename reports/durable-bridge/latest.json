@@ -1,340 +1,228 @@
 {
-  "artifact_persistence_commit": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
   "batch_completeness": "COMPLETE",
-  "created_at": "2026-12-03T13:50:22.825625+00:00",
+  "created_at": "2026-12-03T14:23:43.700873+00:00",
   "executed_services": [
-    "bitbucket",
-    "npm",
-    "pypi"
+    "mediatek",
+    "mercadolibre",
+    "messenger",
+    "micron",
+    "mihome",
+    "nec",
+    "netapp",
+    "netflix",
+    "nintendo",
+    "nokia",
+    "paloalto",
+    "panasonic",
+    "perfectworld",
+    "pingan",
+    "qqdoc",
+    "rakuten",
+    "roborock",
+    "schneider",
+    "sensetime",
+    "servicenow",
+    "shopee",
+    "siemens",
+    "skhynix",
+    "starlink",
+    "synopsys",
+    "t3go",
+    "take2",
+    "ti",
+    "tongcheng",
+    "tonghuashun",
+    "transsion",
+    "tuya",
+    "umc",
+    "unity",
+    "wangsu",
+    "wegame",
+    "workday",
+    "woyun",
+    "wuba",
+    "xgimi",
+    "yi",
+    "zhaopin"
   ],
   "incomplete": [],
-  "lifecycle_status_commit": "02106899c88ea6f4abd3c37099d2549ff3770256",
   "merged_from": {
     "merged_count": 292,
-    "previous_count": 289
+    "previous_count": 292
   },
   "missing_from_execution": [],
   "persisted_count": 292,
-  "persistence_commit": "02106899c88ea6f4abd3c37099d2549ff3770256",
-  "phase2_alignment": {
-    "lifecycle_config_sha256": "9715c01f64bdd637deab3ed832addba03d2730f47647da48a18ce8188ecff184",
-    "matched_count": 276,
-    "matched_services": [
-      "37games",
-      "adobe-firefly",
-      "adobe-fonts",
-      "adobe-stock",
-      "alibabacloud",
-      "aliexpress",
-      "alipay",
-      "amap",
-      "amazonmusic",
-      "amd",
-      "anjuke",
-      "anker",
-      "anthropic-claude",
-      "anthropic-platform",
-      "applebooks",
-      "appledev",
-      "applemaps",
-      "applemedia",
-      "applemusic",
-      "applenews",
-      "applepodcasts",
-      "appletv",
-      "appstore",
-      "arista",
-      "arm",
-      "asml",
-      "atlassian",
-      "atour",
-      "audible",
-      "autodesk",
-      "autohome",
-      "baichuan",
-      "baidu",
-      "baidu-zhidao",
-      "baidumaps",
-      "baidutieba",
-      "baiduwenku",
-      "beike",
-      "bing",
-      "birentech",
-      "bitbucket",
-      "block",
-      "boss",
-      "broadcom",
-      "byd",
-      "cadence",
-      "cambricon",
-      "caocao",
-      "capcut",
-      "chatgpt",
-      "cisco",
-      "claude",
-      "cloudflare",
-      "coinbase",
-      "copilot",
-      "coupang",
-      "crowdstrike",
-      "ctyun",
-      "dahua",
-      "dassault",
-      "databricks",
-      "datadog",
-      "deepseek",
-      "dell",
-      "discord",
-      "dji",
-      "douyin",
-      "dreame",
-      "ea",
-      "eastmoney",
-      "eleme",
-      "epicgames",
-      "equinix",
-      "ericsson",
-      "feishu",
-      "findmy",
-      "fliggy",
-      "fortinet",
-      "fujitsu",
-      "gemini",
-      "getapps",
-      "github",
-      "globalfoundries",
-      "gmail",
-      "goodreads",
-      "google-calendar",
-      "google-chat",
-      "google-contacts",
-      "google-docs",
-      "google-earth",
-      "google-forms",
-      "google-groups",
-      "google-maps",
-      "google-meet",
-      "google-news",
-      "google-photos",
-      "google-play",
-      "google-sheets",
-      "google-sites",
-      "google-slides",
-      "google-vids",
-      "google-voice",
-      "google-workspace-studio",
-      "googledrive",
-      "googlefcm",
-      "grab",
-      "groq",
-      "haier",
-      "hellobike",
-      "heytap",
-      "hikvision",
-      "hitachi",
-      "honor",
-      "honorofkings_global",
-      "hpe",
-      "huawei-appgallery",
-      "huawei-cloud",
-      "huawei-dns-api",
-      "huawei-ecs-api",
-      "huawei-evs-api",
-      "huawei-iam-api",
-      "huawei-ims-api",
-      "huawei-obs-api",
-      "huawei-vpc-api",
-      "hubspot",
-      "huggingface",
-      "huolala",
-      "ibm",
-      "icloud",
-      "iflytek",
-      "intel",
-      "internlm",
-      "intuit",
-      "jd-cloud",
-      "jdcloud",
-      "jianying",
-      "kakao",
-      "kingdee",
-      "kla",
-      "kuaishou",
-      "kuaishou-open",
-      "kugou",
-      "kunlunxin",
-      "kuwo",
-      "lamresearch",
-      "lark",
-      "lazada",
-      "lenovo",
-      "lg",
-      "linecorp",
-      "linkedin",
-      "lufax",
-      "manbang",
-      "mediatek",
-      "mercadolibre",
-      "messenger",
-      "mgtv",
-      "mi-cloud",
-      "micron",
-      "migu",
-      "mihome",
-      "minimax",
-      "mongodb",
-      "moonshot",
-      "ms365-excel",
-      "ms365-loop",
-      "ms365-mesh",
-      "ms365-onenote",
-      "ms365-planner",
-      "ms365-powerpoint",
-      "ms365-word",
-      "nec",
-      "netapp",
-      "neteasemail",
-      "neteasemusic",
-      "netflix",
-      "nintendo",
-      "nokia",
-      "npm",
-      "nvidia",
-      "office",
-      "okta",
-      "onedrive",
-      "openai",
-      "openai-api",
-      "openai-platform",
-      "outlook",
-      "palantir",
-      "paloalto",
-      "panasonic",
-      "perfectworld",
-      "perplexity",
-      "pingan",
-      "powerbi",
-      "pypi",
-      "qihoo360",
-      "qq",
-      "qqbrowser",
-      "qqdoc",
-      "qqmail",
-      "qqmusic",
-      "qualcomm",
-      "quanmin-k-ge",
-      "qunar",
-      "rakuten",
-      "roborock",
-      "salesforce",
-      "samsung",
-      "sangfor",
-      "sap",
-      "schneider",
-      "sensetime",
-      "servicenow",
-      "sfexpress",
-      "sharepoint",
-      "shiji",
-      "shimo",
-      "shopee",
-      "siemens",
-      "signal",
-      "siri",
-      "skhynix",
-      "snowflake",
-      "sony",
-      "spacex",
-      "starlink",
-      "stripe-dashboard",
-      "supermicro",
-      "synopsys",
-      "t3go",
-      "take2",
-      "teams",
-      "telegram",
-      "temu",
-      "tencentdocs",
-      "tencentvideo",
-      "tesla",
-      "testflight",
-      "ti",
-      "tongcheng",
-      "tonghuashun",
-      "toutiao",
-      "transsion",
-      "tsmc",
-      "tuya",
-      "twilio",
-      "umc",
-      "unity",
-      "venmo",
-      "vipshop",
-      "volcengine",
-      "wangsu",
-      "wanmei",
-      "wechat",
-      "wegame",
-      "wetv",
-      "workday",
-      "woyun",
-      "wps",
-      "wuba",
-      "xai-grok",
-      "xbox",
-      "xgimi",
-      "xianyu",
-      "xigua",
-      "xunlei",
-      "yi",
-      "yonyou",
-      "youdao",
-      "youku",
-      "youtube",
-      "youtubemusic",
-      "zhaopin",
-      "zhipin",
-      "zhipu",
-      "zte"
-    ],
-    "mismatched_count": 16,
-    "mismatched_services": [
-      "1688",
-      "azure",
-      "baidunetdisk",
-      "cainiao",
-      "dingding",
-      "doubao",
-      "firebase",
-      "googlecloud",
-      "honorofkings_cn",
-      "roblox",
-      "taobao",
-      "tencentcloud",
-      "tencentmeeting",
-      "tiktok",
-      "tmall",
-      "wecom"
-    ],
-    "phase2_report_sha256": "84a0e0ef4c3f7f2b6e6fc0c65cdd9ae7b506df6e00a0ab27e7d03dbc6a33862c",
-    "schema": "source_phase2_exact_ref_alignment_v1"
-  },
-  "phase2_report_commit": "02106899c88ea6f4abd3c37099d2549ff3770256",
-  "planned_service_count": "3",
+  "planned_service_count": "42",
   "planned_services": [
-    "bitbucket",
-    "npm",
-    "pypi"
+    "mediatek",
+    "mercadolibre",
+    "messenger",
+    "micron",
+    "mihome",
+    "nec",
+    "netapp",
+    "netflix",
+    "nintendo",
+    "nokia",
+    "paloalto",
+    "panasonic",
+    "perfectworld",
+    "pingan",
+    "qqdoc",
+    "rakuten",
+    "roborock",
+    "schneider",
+    "sensetime",
+    "servicenow",
+    "shopee",
+    "siemens",
+    "skhynix",
+    "starlink",
+    "synopsys",
+    "t3go",
+    "take2",
+    "ti",
+    "tongcheng",
+    "tonghuashun",
+    "transsion",
+    "tuya",
+    "umc",
+    "unity",
+    "wangsu",
+    "wegame",
+    "workday",
+    "woyun",
+    "wuba",
+    "xgimi",
+    "yi",
+    "zhaopin"
   ],
   "run_completeness": "COMPLETE",
   "run_service_status": {
-    "bitbucket": {
+    "mediatek": {
       "status": "PERSISTED"
     },
-    "npm": {
+    "mercadolibre": {
       "status": "PERSISTED"
     },
-    "pypi": {
+    "messenger": {
+      "status": "PERSISTED"
+    },
+    "micron": {
+      "status": "PERSISTED"
+    },
+    "mihome": {
+      "status": "PERSISTED"
+    },
+    "nec": {
+      "status": "PERSISTED"
+    },
+    "netapp": {
+      "status": "PERSISTED"
+    },
+    "netflix": {
+      "status": "PERSISTED"
+    },
+    "nintendo": {
+      "status": "PERSISTED"
+    },
+    "nokia": {
+      "status": "PERSISTED"
+    },
+    "paloalto": {
+      "status": "PERSISTED"
+    },
+    "panasonic": {
+      "status": "PERSISTED"
+    },
+    "perfectworld": {
+      "status": "PERSISTED"
+    },
+    "pingan": {
+      "status": "PERSISTED"
+    },
+    "qqdoc": {
+      "status": "PERSISTED"
+    },
+    "rakuten": {
+      "status": "PERSISTED"
+    },
+    "roborock": {
+      "status": "PERSISTED"
+    },
+    "schneider": {
+      "status": "PERSISTED"
+    },
+    "sensetime": {
+      "status": "PERSISTED"
+    },
+    "servicenow": {
+      "status": "PERSISTED"
+    },
+    "shopee": {
+      "status": "PERSISTED"
+    },
+    "siemens": {
+      "status": "PERSISTED"
+    },
+    "skhynix": {
+      "status": "PERSISTED"
+    },
+    "starlink": {
+      "status": "PERSISTED"
+    },
+    "synopsys": {
+      "status": "PERSISTED"
+    },
+    "t3go": {
+      "status": "PERSISTED"
+    },
+    "take2": {
+      "status": "PERSISTED"
+    },
+    "ti": {
+      "status": "PERSISTED"
+    },
+    "tongcheng": {
+      "status": "PERSISTED"
+    },
+    "tonghuashun": {
+      "status": "PERSISTED"
+    },
+    "transsion": {
+      "status": "PERSISTED"
+    },
+    "tuya": {
+      "status": "PERSISTED"
+    },
+    "umc": {
+      "status": "PERSISTED"
+    },
+    "unity": {
+      "status": "PERSISTED"
+    },
+    "wangsu": {
+      "status": "PERSISTED"
+    },
+    "wegame": {
+      "status": "PERSISTED"
+    },
+    "workday": {
+      "status": "PERSISTED"
+    },
+    "woyun": {
+      "status": "PERSISTED"
+    },
+    "wuba": {
+      "status": "PERSISTED"
+    },
+    "xgimi": {
+      "status": "PERSISTED"
+    },
+    "yi": {
+      "status": "PERSISTED"
+    },
+    "zhaopin": {
       "status": "PERSISTED"
     }
   },
@@ -2610,7 +2498,6 @@
       "status": "PERSISTED"
     },
     "mediatek": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "89344102b1d63d159652c53456d429fbbac795e61724fa0b0b390fb0b39a38b8",
       "evidence_digest": "b1f06c1b997c48f00d8460c737a41b7fe9be4e7b6e0b3284f41fa4562b743222",
       "expected_sha256": "13eb4bfa36c43faf51c8e599f07e98428a457e03b2ceec8ef117e4fb2a49d2bd",
@@ -2620,11 +2507,9 @@
       "release_identity_version": "2",
       "release_path": "releases/mediatek/snap-mediatek-98d3f4141a284d44120f3dfc/release.json",
       "snapshot_id": "snap-mediatek-98d3f4141a284d44120f3dfc",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "mercadolibre": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "16eef142ca66abf5c2a4087fd4003697fde18ab80133081f75916dd8b5a4e28b",
       "evidence_digest": "a0d64ec41b52e253d5afde16865a6fbe7129bd346178bb76598834b2bf0ba8e4",
       "expected_sha256": "89b583348b9817e22200303ee5d66a1b7cd1b931a248ef5e9d7053962d01c8af",
@@ -2634,11 +2519,9 @@
       "release_identity_version": "2",
       "release_path": "releases/mercadolibre/snap-mercadolibre-50dba246f852655008d010de/release.json",
       "snapshot_id": "snap-mercadolibre-50dba246f852655008d010de",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "messenger": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "0eb30681c0a93f4348772629f04d22348115fcbbd4ac0a18664271ef31d0343d",
       "evidence_digest": "9085995020bb737b26cc9e9528ed494a96265387e3da5d0894b53501f2543c0f",
       "expected_sha256": "b64ca9f03ac3e03601d8ffe7192da0e4358a8d862ed0993b90548d21e85b732b",
@@ -2648,7 +2531,6 @@
       "release_identity_version": "2",
       "release_path": "releases/messenger/snap-messenger-a4d93b7302af6fca97113e29/release.json",
       "snapshot_id": "snap-messenger-a4d93b7302af6fca97113e29",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "mgtv": {
@@ -2680,7 +2562,6 @@
       "status": "PERSISTED"
     },
     "micron": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "aa1a227a16a65331f5b7439fb22e6d5116730d4fa8ddcb3d990adb94bb7e0105",
       "evidence_digest": "3e784f23f9f7942eee28bf418a78c81fdd21eb0a85e776bd60cc22b23ca1bd89",
       "expected_sha256": "0363c48317215a8282649ce6a436778dd7e8cd50f6c9ef07e36606f4831951b5",
@@ -2690,7 +2571,6 @@
       "release_identity_version": "2",
       "release_path": "releases/micron/snap-micron-af3503db852490e64045ba72/release.json",
       "snapshot_id": "snap-micron-af3503db852490e64045ba72",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "migu": {
@@ -2708,7 +2588,6 @@
       "status": "PERSISTED"
     },
     "mihome": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "c4bed7e9b8653e2bcf94b82a01aefc54658027ac3377b1d7bee7440b8cc5cac2",
       "evidence_digest": "3c55558ed4fd14fd492146f6ac3ef1ed6a7fcf7d7074d7b45ac82378d0e85175",
       "expected_sha256": "e87a9ac14e668813a0602da777cb7f8aee202c66ef00c49e92c599f4e5da2a6f",
@@ -2718,7 +2597,6 @@
       "release_identity_version": "2",
       "release_path": "releases/mihome/snap-mihome-cf92053a210d1ed56c249cd4/release.json",
       "snapshot_id": "snap-mihome-cf92053a210d1ed56c249cd4",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "minimax": {
@@ -2862,7 +2740,6 @@
       "status": "PERSISTED"
     },
     "nec": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "7255f325e0bfa345c034cc71c8ebce0de96f4d562406db77de53e6304f38b5aa",
       "evidence_digest": "ef3d5fc0431b43c61c1cf4513972d0c8991b67d4e28b44ffaf3ef98d6e14a2cb",
       "expected_sha256": "42dec7e62c3009732fdec1ffc09a8cc9acad2f65871255d3e24fe8eda8d7d4a8",
@@ -2872,11 +2749,9 @@
       "release_identity_version": "2",
       "release_path": "releases/nec/snap-nec-9bb793a45e1fa4367b1710e2/release.json",
       "snapshot_id": "snap-nec-9bb793a45e1fa4367b1710e2",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "netapp": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "a6d6074ffe1af0082410731e379a6ff57bcafd033eab1b76c34acb5e45d2f6fb",
       "evidence_digest": "ed3a6df495a49d13257c89c7f5f6653fb2ae092cbc8972cf0347e98d8d093aed",
       "expected_sha256": "f9fc0735d24c45004c434cfdfcc82ea594ae94e46a3c92268eaffc9c9e40304c",
@@ -2886,7 +2761,6 @@
       "release_identity_version": "2",
       "release_path": "releases/netapp/snap-netapp-f6654154644898f005d99863/release.json",
       "snapshot_id": "snap-netapp-f6654154644898f005d99863",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "neteasemail": {
@@ -2918,7 +2792,6 @@
       "status": "PERSISTED"
     },
     "netflix": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "cd1651259d94ee21a9384bd8c78b0a6aeccc49eb8faf6b36a5a413a645c605cd",
       "evidence_digest": "105578c08c7f915694ec2d307328719666f834cfa75720b8e5d0c344e8912149",
       "expected_sha256": "b1e1bb7d32f176618ef7335b6e5ea5ced9bca71e540e694a40bf48a34d3ac5bf",
@@ -2928,11 +2801,9 @@
       "release_identity_version": "2",
       "release_path": "releases/netflix/snap-netflix-267e5983ab57eeda50034b48/release.json",
       "snapshot_id": "snap-netflix-267e5983ab57eeda50034b48",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "nintendo": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "ef91968695f17d1ed4f948c3fa060d510c5339358d17179464babd6a562d99a8",
       "evidence_digest": "107a57cb0cf3fe87b08eb3d0ac6894f0a83289f38fe5c4dfa09b4f81d110f01b",
       "expected_sha256": "9a53c30f30836e061dcacc05920cc1c507afc2eac50083596311c2fa637e8182",
@@ -2942,11 +2813,9 @@
       "release_identity_version": "2",
       "release_path": "releases/nintendo/snap-nintendo-f1f6d3c469fef2ef353072c6/release.json",
       "snapshot_id": "snap-nintendo-f1f6d3c469fef2ef353072c6",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "nokia": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "9288ff2eddafafe764155f9067f81fc56f7f77684cd73d4f635e60784d50e6be",
       "evidence_digest": "0f11e1a7caa33d2f0f25ca5a3d29fbb2098d46b4cddea8c14d9f3dafd22b841f",
       "expected_sha256": "c618f3fbcb44bd6920ec02dd9801b0cc4d920cf5dbaddecc41730907933ff9b7",
@@ -2956,7 +2825,6 @@
       "release_identity_version": "2",
       "release_path": "releases/nokia/snap-nokia-6d104902bc41929695157c25/release.json",
       "snapshot_id": "snap-nokia-6d104902bc41929695157c25",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "npm": {
@@ -3100,7 +2968,6 @@
       "status": "PERSISTED"
     },
     "paloalto": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "b21a54fd091a094b1651bd900d11a3061ff8efd71995208c035e563e23128d1b",
       "evidence_digest": "ab624c57625da1c6186f56aa52683027a80dbf91a3c1ae1b95764041b7d3db2b",
       "expected_sha256": "f452a8c5e234332922a051be4e26457ee474b3e80d6e3b462bce4d87c84e1679",
@@ -3110,11 +2977,9 @@
       "release_identity_version": "2",
       "release_path": "releases/paloalto/snap-paloalto-d0523f74545bb2e0d783d570/release.json",
       "snapshot_id": "snap-paloalto-d0523f74545bb2e0d783d570",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "panasonic": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "444b9808723afc073b2250fa48ea105b810610fdc901918e38c5ed3265c3260f",
       "evidence_digest": "7aa72adcddaa3e0bc0a12bba81b4bc5bc503b7ef1b1f7c7cc2512db5569f1ee1",
       "expected_sha256": "fae69162fd3689560296dfb4518720cf132f5f6e4c2205ff2dc0c9a9519f264f",
@@ -3124,11 +2989,9 @@
       "release_identity_version": "2",
       "release_path": "releases/panasonic/snap-panasonic-d9dd1a00047fc636c6e8f220/release.json",
       "snapshot_id": "snap-panasonic-d9dd1a00047fc636c6e8f220",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "perfectworld": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "2460524f28b8e74a26b9c9045d6f6293040ccb74b139ff5a3ed3db957530472c",
       "evidence_digest": "948ae40febfe1d16ce3d8c5e2830b745e0631ac224b2a86bcd0ec180e5b80bec",
       "expected_sha256": "760d952f0292546054de50a368c76fcffa5e0ad14bbb4ba47b171aa699f033ed",
@@ -3138,7 +3001,6 @@
       "release_identity_version": "2",
       "release_path": "releases/perfectworld/snap-perfectworld-81477fa4bad9a606b56e3489/release.json",
       "snapshot_id": "snap-perfectworld-81477fa4bad9a606b56e3489",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "perplexity": {
@@ -3156,7 +3018,6 @@
       "status": "PERSISTED"
     },
     "pingan": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "4580663a98977a70eb976abe9a155b51358b590bb1b826d9fe2303ecfacc29b8",
       "evidence_digest": "6e24fc79d77b288593918eccd0c5fbbe6535771ffa11b5a21a496725ff047c47",
       "expected_sha256": "fc8279ebdf6d00bb5875624991ca63b17d59243ffd815ee6a27e598c78c0b6fa",
@@ -3166,7 +3027,6 @@
       "release_identity_version": "2",
       "release_path": "releases/pingan/snap-pingan-1c5941b50e0471c375360c70/release.json",
       "snapshot_id": "snap-pingan-1c5941b50e0471c375360c70",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "powerbi": {
@@ -3240,7 +3100,6 @@
       "status": "PERSISTED"
     },
     "qqdoc": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "c34d1782bb376a24551974a5f86aa6e4a9ddc89b06c3f6e4bad640309753ad54",
       "evidence_digest": "3feacceeffad09bb3db158e1c1dd7001e0584b29245aebe702cdbb53912918c0",
       "expected_sha256": "4e58b4ee2afe3a108ea85790bb38f87ee4caf312aa53f769c68c7caa50808c4f",
@@ -3250,7 +3109,6 @@
       "release_identity_version": "2",
       "release_path": "releases/qqdoc/snap-qqdoc-3a67710b3c47a1912b1db7ad/release.json",
       "snapshot_id": "snap-qqdoc-3a67710b3c47a1912b1db7ad",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "qqmail": {
@@ -3324,7 +3182,6 @@
       "status": "PERSISTED"
     },
     "rakuten": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "2d609ff966aeb7eae95546ec0a53851bec2c7b5325b7d0033ca48b78af0ddf41",
       "evidence_digest": "587e32bc66050ca49feb5182f0fd651ee43e0da1d0961e0f804cb1edb0a0fa8d",
       "expected_sha256": "d30d59b9135123e163eefe34808495b7b0a4b79e9a388d1e7dd882b2e87d6e5f",
@@ -3334,7 +3191,6 @@
       "release_identity_version": "2",
       "release_path": "releases/rakuten/snap-rakuten-0e5f7197946f7d6400b9f9da/release.json",
       "snapshot_id": "snap-rakuten-0e5f7197946f7d6400b9f9da",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "roblox": {
@@ -3352,7 +3208,6 @@
       "status": "PERSISTED"
     },
     "roborock": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "98ae5ff2b447ff334d364c7d9cd31a5eac4e0a0c6b33484a2dfa2bd3d6cc32c8",
       "evidence_digest": "64f5aeb5e2321b2a7f265a318ec25d19c28c0365fbcad1f6bf85d53ef8c72589",
       "expected_sha256": "3c3b49351d3b99a1a5008a33d700fa03cbd3daf07669155e269e6b7ed6499642",
@@ -3362,7 +3217,6 @@
       "release_identity_version": "2",
       "release_path": "releases/roborock/snap-roborock-58ca0d40d74e150bc4c2ed6a/release.json",
       "snapshot_id": "snap-roborock-58ca0d40d74e150bc4c2ed6a",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "salesforce": {
@@ -3422,7 +3276,6 @@
       "status": "PERSISTED"
     },
     "schneider": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "91e48f93b04ddd7981980ee99b816dc7ed28e73eb39bd2e8e4cf2f833f48dd81",
       "evidence_digest": "904172fd5762c3b2603c6d71d8089ab4134480cd05527ad502c8f3b08c01c90c",
       "expected_sha256": "efd310f012b8840285b7ac9dab3ca4a983d6d590fa7eb00235cf6806462379f9",
@@ -3432,11 +3285,9 @@
       "release_identity_version": "2",
       "release_path": "releases/schneider/snap-schneider-b1a78f5f89e86c0db4aab342/release.json",
       "snapshot_id": "snap-schneider-b1a78f5f89e86c0db4aab342",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "sensetime": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "aff69a7919a6813f448a40be5241ff2949c992d6f4bceafc7f5b7d356d8d91c0",
       "evidence_digest": "955bb3db7de9f879549ef0ff52d7e94eab027450b2fa655479b3eb16a30f430c",
       "expected_sha256": "1957e9901668eb4bf10142c0dc575c58c82971b903de5615bc3815cedb388193",
@@ -3446,11 +3297,9 @@
       "release_identity_version": "2",
       "release_path": "releases/sensetime/snap-sensetime-4175411f387389a0a6ec74d7/release.json",
       "snapshot_id": "snap-sensetime-4175411f387389a0a6ec74d7",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "servicenow": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "c7d5de5290c3f432f86a5820880d3053ca43d520fbed23139c5cf438142e5b7c",
       "evidence_digest": "e342a1eb3e36696773cb1bd9ae93ebdd027a2e25b28a54f476d01dbe4e9b08c2",
       "expected_sha256": "b558e886b8aee5722c3d3ab004678301d80f8517c80502843038ce319ba9dbf8",
@@ -3460,7 +3309,6 @@
       "release_identity_version": "2",
       "release_path": "releases/servicenow/snap-servicenow-35e2d3dfba5d7a9fbd3ea98f/release.json",
       "snapshot_id": "snap-servicenow-35e2d3dfba5d7a9fbd3ea98f",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "sfexpress": {
@@ -3520,7 +3368,6 @@
       "status": "PERSISTED"
     },
     "shopee": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "a55a6b4d2fdb4c990c5536060f397235bd05b844f0fbf29dc9c4ec7bcba087fa",
       "evidence_digest": "8a87ff5abd1bba20f1d535596a92aeeae78ea44c2cac43aee055fc3134416a8f",
       "expected_sha256": "44898b64c93c99ae203af5b32ee62d5dd5d40bec14fd1e8bd0b31a524c1bd82c",
@@ -3530,11 +3377,9 @@
       "release_identity_version": "2",
       "release_path": "releases/shopee/snap-shopee-bc94a2a84e3d91c9070d172e/release.json",
       "snapshot_id": "snap-shopee-bc94a2a84e3d91c9070d172e",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "siemens": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "d7f92cfffc4ed1ed4b804c067659fd9472872579d6f548da150f2b39dde1fc68",
       "evidence_digest": "5ebbaca1c59fb4eac7f5a82768e9daf1cb83fb85003544e26025dd44a7c65dbd",
       "expected_sha256": "3723b008ef3ca48dd28c5ba9a6d752c0a7494c9474269f36beea18b5bd64bc39",
@@ -3544,7 +3389,6 @@
       "release_identity_version": "2",
       "release_path": "releases/siemens/snap-siemens-f80cde97003b1afb2345a3e2/release.json",
       "snapshot_id": "snap-siemens-f80cde97003b1afb2345a3e2",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "signal": {
@@ -3576,7 +3420,6 @@
       "status": "PERSISTED"
     },
     "skhynix": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "cef75fd72416299b333b26e3a44074af36ebf63c0e3f3247b1cde98f5e79072b",
       "evidence_digest": "1f6cdbfce66db32580c283dea50bb396a579123c9a4c6000b3a0554876ff8123",
       "expected_sha256": "16e509e086593fc18df0881e7b484e9ba2a45f4dbe1c7d663c063397c6b2d328",
@@ -3586,7 +3429,6 @@
       "release_identity_version": "2",
       "release_path": "releases/skhynix/snap-skhynix-7a7099dede028ddd8743260c/release.json",
       "snapshot_id": "snap-skhynix-7a7099dede028ddd8743260c",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "snowflake": {
@@ -3632,7 +3474,6 @@
       "status": "PERSISTED"
     },
     "starlink": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "e316d083c513b8361754968748929b12d6b4f8def816ff8b706dd93377b5ddb9",
       "evidence_digest": "a00ebfbaf0e2feef53a7eac5dca4b0dec6a2312c52eede4ed0c54f982522ef24",
       "expected_sha256": "b50c090d7fdc9025fa20df49a7c41cd28df4bdb67ccce248ccbc09c664b96ecf",
@@ -3642,7 +3483,6 @@
       "release_identity_version": "2",
       "release_path": "releases/starlink/snap-starlink-41c09bfae0acf920377bc390/release.json",
       "snapshot_id": "snap-starlink-41c09bfae0acf920377bc390",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "stripe-dashboard": {
@@ -3674,7 +3514,6 @@
       "status": "PERSISTED"
     },
     "synopsys": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "95c2437008db90e1475ce3d4ac8bbb2276192dc589582dafe5a122bc00d9e7f6",
       "evidence_digest": "1873aa9f9cf17f0e0c1b08e143025a63ed0ec21f5ace7bf9b2eed3f126048dfc",
       "expected_sha256": "4c137178a2fbb934a3c91dd9e77ac612a18a89477e3d411f23081fcc5238bb3d",
@@ -3684,11 +3523,9 @@
       "release_identity_version": "2",
       "release_path": "releases/synopsys/snap-synopsys-3f6898db4b8cf6187fce83f8/release.json",
       "snapshot_id": "snap-synopsys-3f6898db4b8cf6187fce83f8",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "t3go": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "6bc0aa236610ed4cc6182c223c4d80c5abaaa74d1ae3e4dd8c67e3e700c54d33",
       "evidence_digest": "2c1d284140e6a10ef879af5839df8713fd75062487394f836e62ab9b1a428569",
       "expected_sha256": "d8bc7260b5f896cec7876dc15c11e2db95cee73cc274c8de76e67bc0ef5576e6",
@@ -3698,11 +3535,9 @@
       "release_identity_version": "2",
       "release_path": "releases/t3go/snap-t3go-53bb914373f52c82c95c08fc/release.json",
       "snapshot_id": "snap-t3go-53bb914373f52c82c95c08fc",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "take2": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "921b0ed5998ad24e57aa59901c31d1289272001e63629174706ba4a840a437b0",
       "evidence_digest": "bd9b71208bab9b7f226d58bc1335e72df322163d8b170daa0a5c665888e5554c",
       "expected_sha256": "9c1d1ead1bfe94a53c4f144dc8b5ff8a0526f2b4e6aecb7867c9a62d33196298",
@@ -3712,7 +3547,6 @@
       "release_identity_version": "2",
       "release_path": "releases/take2/snap-take2-dadfe61920ce4dfa415dd3a1/release.json",
       "snapshot_id": "snap-take2-dadfe61920ce4dfa415dd3a1",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "taobao": {
@@ -3856,7 +3690,6 @@
       "status": "PERSISTED"
     },
     "ti": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "9c5991e28b6075c416542dea0f9081e2e149479bfc6a953a564501681f564691",
       "evidence_digest": "def4c3b5a6cae176cfcb03dbf7fb33c9a957fca7cc01452194e2f046d77b113c",
       "expected_sha256": "4eb3bcc513bb4ce56087bcfe8d45398e05a8a3808fe5a777db4ed31c21ea506a",
@@ -3866,7 +3699,6 @@
       "release_identity_version": "2",
       "release_path": "releases/ti/snap-ti-099fbd60643c7b282bb93868/release.json",
       "snapshot_id": "snap-ti-099fbd60643c7b282bb93868",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "tiktok": {
@@ -3898,7 +3730,6 @@
       "status": "PERSISTED"
     },
     "tongcheng": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "281471d5bc0760c3c3481f02204cfe53dbe2aee259532671677e280d87413a44",
       "evidence_digest": "dfb6f27feaa620bc10cfed5d01798322707ec6407e7c11d753ec7df5b708f673",
       "expected_sha256": "f9a148b0b47f29081a5e41026846de9af6f16e90173bf0daa03e2b28b656e243",
@@ -3908,11 +3739,9 @@
       "release_identity_version": "2",
       "release_path": "releases/tongcheng/snap-tongcheng-3734c2486b0709a4d9ea412d/release.json",
       "snapshot_id": "snap-tongcheng-3734c2486b0709a4d9ea412d",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "tonghuashun": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "0ecb0e541d8b438bd6702fc66690734917ea7b389b4154073c032e0901de0c56",
       "evidence_digest": "53af3ef085d858d899f341ceac7731728aef8caafc48cd015034810cb1fb300b",
       "expected_sha256": "a7ee842bb640de8e9e483e55cf2d96dbf3d7f76f86c7247bc006bd500f6347c3",
@@ -3922,7 +3751,6 @@
       "release_identity_version": "2",
       "release_path": "releases/tonghuashun/snap-tonghuashun-aa3ba63809c5ec164eef4e1c/release.json",
       "snapshot_id": "snap-tonghuashun-aa3ba63809c5ec164eef4e1c",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "toutiao": {
@@ -3940,7 +3768,6 @@
       "status": "PERSISTED"
     },
     "transsion": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "a42e0b3007daa882e14bd79399c9dab26fe34a6a7accb3d937806235650ba668",
       "evidence_digest": "edb9a5295d00fa95bbdf1244cb0f6e8bcb0d84f848aa319980ce4594bf2d1ab1",
       "expected_sha256": "0b0477486e8d683bd143dd91572b1aa18b14f1b06f4461da1dc59054def05699",
@@ -3950,7 +3777,6 @@
       "release_identity_version": "2",
       "release_path": "releases/transsion/snap-transsion-4836a7c531003b2faf336477/release.json",
       "snapshot_id": "snap-transsion-4836a7c531003b2faf336477",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "tsmc": {
@@ -3968,7 +3794,6 @@
       "status": "PERSISTED"
     },
     "tuya": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "b0fb7996b1fc0c715ab555078d3d2aa76742283048195dd421ae19a2d3f98a02",
       "evidence_digest": "abe01334f0e35da540ce083c8f01c3a60675d44701799467bdc57c01b7d5d5c7",
       "expected_sha256": "ec00d9bc902a5bbdd8a7c1398e61b8eee4bcf1ca17ecc9d6aaf9bdc45db99045",
@@ -3978,7 +3803,6 @@
       "release_identity_version": "2",
       "release_path": "releases/tuya/snap-tuya-3c35e6160518e773c283e890/release.json",
       "snapshot_id": "snap-tuya-3c35e6160518e773c283e890",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "twilio": {
@@ -3996,7 +3820,6 @@
       "status": "PERSISTED"
     },
     "umc": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "c867f778256a3edd890dea8f34324f64f2288773b230221a50c35ea3d8b2190c",
       "evidence_digest": "7d5bc672846b97b8c905493be4cd27b395622b7ff29cec4435d0b20b54f78c0a",
       "expected_sha256": "3b24286a51297b06ea6792a02cccf85ea845ca047556883e03d866f382c00bea",
@@ -4006,11 +3829,9 @@
       "release_identity_version": "2",
       "release_path": "releases/umc/snap-umc-f1b78f600b72f51735fc839d/release.json",
       "snapshot_id": "snap-umc-f1b78f600b72f51735fc839d",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "unity": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "1323d06198522430d1150d1973bf23ef701887bfe0610de0d08383d3cdb17fed",
       "evidence_digest": "9903432051469ed5a613c19f0079a0c8d671937807edcd7d12c86ba33bc0027f",
       "expected_sha256": "fe7cc7652288be476b68b3e8b23c37996e205b07c71bb81d0888cd51962ced19",
@@ -4020,7 +3841,6 @@
       "release_identity_version": "2",
       "release_path": "releases/unity/snap-unity-70a440f172a8792eab6bfa44/release.json",
       "snapshot_id": "snap-unity-70a440f172a8792eab6bfa44",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "venmo": {
@@ -4066,7 +3886,6 @@
       "status": "PERSISTED"
     },
     "wangsu": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "76a9cfb4b33985af0d9f500d85e93dbf5ecb33a4ba187cef3bc75b35d535453c",
       "evidence_digest": "91d7eb103537c2101af84f31792bd5c5a2ea3a58b3e554da8de56973e36bdfc8",
       "expected_sha256": "2dcef80dc192682e0e3c2b3021c0b6876e701c6cdd652f9b8b8c104799d71f7d",
@@ -4076,7 +3895,6 @@
       "release_identity_version": "2",
       "release_path": "releases/wangsu/snap-wangsu-a389d4f8fb33016cfd217fb2/release.json",
       "snapshot_id": "snap-wangsu-a389d4f8fb33016cfd217fb2",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "wanmei": {
@@ -4122,7 +3940,6 @@
       "status": "PERSISTED"
     },
     "wegame": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "bbbb36959aa7b038ff812ffabcc0821518fcc986b7abb3b1f1d3ed44b5643954",
       "evidence_digest": "3d8bbb75fe0e56a7a4e0fc139ddc47962d664e2162c8da3a8cb62bb3cb793609",
       "expected_sha256": "41da3ba2e4ebcbcdedf15e1c2e194054c98de13b74f72ab5cea81f1ab46a65de",
@@ -4132,7 +3949,6 @@
       "release_identity_version": "2",
       "release_path": "releases/wegame/snap-wegame-9533712797342866a0a7f034/release.json",
       "snapshot_id": "snap-wegame-9533712797342866a0a7f034",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "wetv": {
@@ -4150,7 +3966,6 @@
       "status": "PERSISTED"
     },
     "workday": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "029cd649279665374fd21ef8f4bc2d09402363b14f3d1b492eb4698d1fc85496",
       "evidence_digest": "ad1320473a59c7676c2e9b9e6a28831bb46a7321a609603d235e3f3d374bb051",
       "expected_sha256": "93ed49285c3875df9d6c4d09a4bc15ce91549c5b540e7d4ed54e208f194d3409",
@@ -4160,11 +3975,9 @@
       "release_identity_version": "2",
       "release_path": "releases/workday/snap-workday-ef301d3c1b14494d963d234c/release.json",
       "snapshot_id": "snap-workday-ef301d3c1b14494d963d234c",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "woyun": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "41c4263e2696b7bb563993795606f7c4b07b923d21c6a30feb7e11f43858f642",
       "evidence_digest": "a6ca916e950f86b578078124abc5c2b24d9df2b3ada956551b5d04db315accd6",
       "expected_sha256": "c5b7059d9f3f7452dd5d56bc2decedc8dd05297cb0c152e7193105b26fd8c92c",
@@ -4174,7 +3987,6 @@
       "release_identity_version": "2",
       "release_path": "releases/woyun/snap-woyun-091810ab252e9aebe0dd7e43/release.json",
       "snapshot_id": "snap-woyun-091810ab252e9aebe0dd7e43",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "wps": {
@@ -4192,7 +4004,6 @@
       "status": "PERSISTED"
     },
     "wuba": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "c5637600ae861bf60373b7b29c151135807ed7f95afa770375a79dbc24f44366",
       "evidence_digest": "bd5fdff66ab130e9b9737419cfbd72c85f06b6cf7eb17b54aa774a55b3ae625e",
       "expected_sha256": "73ee3c2d7323ccbdfd27c39b05298a35706af056e2baf14303ac6ccfc90b072b",
@@ -4202,7 +4013,6 @@
       "release_identity_version": "2",
       "release_path": "releases/wuba/snap-wuba-694bc8e398b381cab2767e3d/release.json",
       "snapshot_id": "snap-wuba-694bc8e398b381cab2767e3d",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "xai-grok": {
@@ -4234,7 +4044,6 @@
       "status": "PERSISTED"
     },
     "xgimi": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "da4bada264f7e526bc1c31a83c9544a9869c5afe4e8e78c5af50295786e9358c",
       "evidence_digest": "1fe9ee997487aa24a0d7d90d0cef1533d3c7c5609dd8a7c82ba1d99ad1c03629",
       "expected_sha256": "f94bf5ceab0d126bf2577b7b6b47e920264966729b917d5f861b3bba2ee0a47b",
@@ -4244,7 +4053,6 @@
       "release_identity_version": "2",
       "release_path": "releases/xgimi/snap-xgimi-86476dbd030df2ac03e2bc4b/release.json",
       "snapshot_id": "snap-xgimi-86476dbd030df2ac03e2bc4b",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "xianyu": {
@@ -4290,7 +4098,6 @@
       "status": "PERSISTED"
     },
     "yi": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "589dc9dada7bdf90f89a973ce3be50cf5a0693fc074959b08d7081549e0797e4",
       "evidence_digest": "2b8389eb7bc9f91296a95e0f17315ee4f08f9a2e92c4b3e23c88457e3949d9b7",
       "expected_sha256": "4334878b16484f0430213bdd46e646b8fef41c3c986e04011fc47dd475248f62",
@@ -4300,7 +4107,6 @@
       "release_identity_version": "2",
       "release_path": "releases/yi/snap-yi-87d3b4cdf858d46af130316f/release.json",
       "snapshot_id": "snap-yi-87d3b4cdf858d46af130316f",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "yonyou": {
@@ -4374,7 +4180,6 @@
       "status": "PERSISTED"
     },
     "zhaopin": {
-      "artifact_source_ref": "65eeb3c2405b6258b833e2acc7c2fa71f29df55d",
       "content_digest": "41c9a457cdea8305e3b75fb6017bd6f6896d88c788b2b56c9e76344258e8d8d5",
       "evidence_digest": "8afde83b17b6401e5311b34ef45cacbd26d6a1e2ad8943288bb44fac14cab555",
       "expected_sha256": "69d9a917187b0cacc54a0f4b6dc50031bfa7ee76110e5175d156f62a20326c8d",
@@ -4384,7 +4189,6 @@
       "release_identity_version": "2",
       "release_path": "releases/zhaopin/snap-zhaopin-c24f93f452f49f8caba27c91/release.json",
       "snapshot_id": "snap-zhaopin-c24f93f452f49f8caba27c91",
-      "source_ref": "02106899c88ea6f4abd3c37099d2549ff3770256",
       "status": "PERSISTED"
     },
     "zhipin": {
@@ -4430,5 +4234,5 @@
       "status": "PERSISTED"
     }
   },
-  "verified_input_commit": "e4d518f372237674e7ccd7f83d84eccada7f5cb3"
+  "verified_input_commit": "872b10c9df6e799e930ceee4b9b7a774a8e20b96"
 }
