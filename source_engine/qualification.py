@@ -7,6 +7,7 @@ from typing import Any
 import yaml
 
 from .build import load_services
+from .durable_view import load_durable_snapshot_manifest
 from .reconcile import audit_collection
 
 STATE_PATH = Path("config/source_canary_state.yaml")
@@ -19,17 +20,8 @@ def _lifecycle() -> dict[str, Any]:
 
 
 def _latest(service_id: str) -> dict[str, Any] | None:
-    latest = None
-    for p in Path("snapshots").glob("*/manifest.json"):
-        try:
-            data = json.loads(p.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
-            continue
-        if data.get("service_id") != service_id:
-            continue
-        if latest is None or str(data.get("created_at", "")) > str(latest.get("created_at", "")):
-            latest = data
-    return latest
+    """Qualify only the exact snapshot identity persisted by Durable Bridge."""
+    return load_durable_snapshot_manifest(service_id)
 
 
 def qualify_all() -> dict[str, Any]:
