@@ -21,8 +21,12 @@ on:
       - "generated/source/messenger/**"
       - "snapshots/snap-messenger-*/**"
       - "tests/**"
-      # Planner-only changes must not start a release run by themselves.
+      # Planner-only and status/read-model code changes must not start a release run.
       - "source_engine/bridge_matrix.py"
+      - "source_engine/status.py"
+      - "source_engine/qualification.py"
+      - "source_engine/durable_view.py"
+      - "scripts/materialize_durable_source_views.py"
       # Status/ref-sealing utilities do not generate service snapshots.
       - "scripts/durable_bridge_status_seal.py"
       - "scripts/source_collection_registration.py"
