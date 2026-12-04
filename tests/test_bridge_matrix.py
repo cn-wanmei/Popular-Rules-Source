@@ -175,34 +175,31 @@ def test_push_service_definition_removal_fails_closed() -> None:
         )
 
 
-def test_push_without_p1_p2_changes_keeps_default_batch() -> None:
+def test_push_without_service_scoped_changes_fails_closed_instead_of_running_default_batch() -> None:
     stable = {"existing": {"exact": ["stable.example"]}}
 
-    services, mode = resolve_service_matrix(
-        services_input="",
-        event_name="push",
-        before_sha=BEFORE_SHA,
-        previous_services=stable,
-        current_services=stable,
-        default_batch=DEFAULT_BATCH,
-    )
+    with pytest.raises(ValueError, match="no service-scoped P1/P2 or Source configuration change"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="push",
+            before_sha=BEFORE_SHA,
+            previous_services=stable,
+            current_services=stable,
+            default_batch=DEFAULT_BATCH,
+            changed_paths=["generated/source/example/provenance.json", "snapshots/snap-example/manifest.json"],
+        )
 
-    assert services == DEFAULT_BATCH
-    assert mode == "default_processing_batch"
 
-
-def test_push_without_previous_commit_keeps_default_batch() -> None:
-    services, mode = resolve_service_matrix(
-        services_input="",
-        event_name="push",
-        before_sha=ZERO_SHA,
-        previous_services=None,
-        current_services={"new": {"exact": ["new.example"]}},
-        default_batch=DEFAULT_BATCH,
-    )
-
-    assert services == DEFAULT_BATCH
-    assert mode == "default_processing_batch"
+def test_push_without_previous_commit_fails_closed() -> None:
+    with pytest.raises(ValueError, match="missing a valid before SHA"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="push",
+            before_sha=ZERO_SHA,
+            previous_services=None,
+            current_services={"new": {"exact": ["new.example"]}},
+            default_batch=DEFAULT_BATCH,
+        )
 
 
 def test_push_diff_requires_previous_configuration() -> None:
