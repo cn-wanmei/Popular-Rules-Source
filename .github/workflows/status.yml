@@ -6,8 +6,8 @@ on:
     paths:
       - "config/source_canary_state.yaml"
       - "config/services.yaml"
-      - "snapshots/**"
-      - "generated/**"
+      # Candidate-only generated snapshots do not update lifecycle/Phase-2.
+      # Successful Durable Source Bridge completion is the authoritative trigger.
       - ".github/workflows/status.yml"
   workflow_dispatch:
   workflow_run:
@@ -22,6 +22,8 @@ concurrency:
 
 jobs:
   status:
+    # A failed/incomplete Durable Bridge run must not refresh lifecycle status.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

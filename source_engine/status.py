@@ -9,6 +9,7 @@ from typing import Any
 import yaml
 
 from .build import load_services
+from .durable_view import load_durable_snapshot_manifest
 from .qualification import qualify_all
 
 START = "<!-- SOURCE_STATUS:START -->"
@@ -16,17 +17,12 @@ END = "<!-- SOURCE_STATUS:END -->"
 
 
 def _latest(service_id: str) -> dict[str, Any] | None:
-    latest = None
-    for path in Path("snapshots").glob("*/manifest.json"):
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
-            continue
-        if data.get("service_id") != service_id:
-            continue
-        if latest is None or str(data.get("created_at", "")) > str(latest.get("created_at", "")):
-            latest = data
-    return latest
+    """Read only the snapshot pinned by a complete Durable Bridge seal.
+
+    A newer candidate-only snapshot must not silently replace the identity used
+    by Lifecycle Status and Phase-2 qualification.
+    """
+    return load_durable_snapshot_manifest(service_id)
 
 
 def build_status_report() -> dict[str, Any]:
