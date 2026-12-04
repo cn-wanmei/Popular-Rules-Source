@@ -138,3 +138,79 @@ def load_durable_snapshot_manifest(
         raise RuntimeError(f"{service_id}: snapshot and release state disagree")
 
     return manifest
+
+
+def materialize_durable_source_views(root: Path = Path(".")) -> dict[str, Any]:
+    """Restore Collection-consumed generated files from the exact Durable Release.
+
+    Candidate-only generation may update floating generated/source files. Before
+    Lifecycle Status writes a new persistence ref, restore each PERSISTED
+    service's domains/provenance view from its sealed immutable snapshot so
+    Collection Handoff at that new ref still matches the Durable Bridge hashes.
+    Candidate snapshots remain untouched under snapshots/.
+    """
+    report_path = root / "reports" / "durable-bridge" / "latest.json"
+    if not report_path.is_file():
+        raise RuntimeError("Durable Bridge latest seal is missing")
+    report = _read_json(report_path, "Durable Bridge seal")
+    if report.get("schema") != SEAL_SCHEMA:
+        raise RuntimeError("unsupported Durable Bridge seal schema")
+    for field in ("run_completeness", "batch_completeness", "seal_completeness"):
+        if report.get(field) != "COMPLETE":
+            raise RuntimeError(f"Durable Bridge seal is incomplete: {field}={report.get(field)!r}")
+    services = report.get("services")
+    if not isinstance(services, dict):
+        raise RuntimeError("Durable Bridge services must be a mapping")
+
+    changed_files: list[str] = []
+    persisted_services = 0
+    for service_id, item in sorted(services.items()):
+        if not isinstance(item, dict) or item.get("status") != "PERSISTED":
+            raise RuntimeError(f"{service_id}: complete Durable Bridge seal contains a non-persisted service")
+        manifest = load_durable_snapshot_manifest(str(service_id), root)
+        if manifest is None:
+            raise RuntimeError(f"{service_id}: sealed snapshot manifest is unavailable")
+        snapshot_id = str(manifest["snapshot_id"])
+        snapshot_root = _safe_relative_path(
+            root, f"snapshots/{snapshot_id}", f"{service_id} sealed snapshot"
+        )
+        release_path = _safe_relative_path(
+            root, str(item["release_path"]), f"{service_id} sealed release"
+        )
+        release = _read_json(release_path, f"{service_id} sealed release")
+        checksums = release.get("checksums")
+        if not isinstance(checksums, dict):
+            raise RuntimeError(f"{service_id}: sealed release checksums are missing")
+
+        filenames = ["domains.txt"]
+        if "provenance.json" in checksums:
+            filenames.append("provenance.json")
+        for filename in filenames:
+            expected_sha = str(checksums.get(filename) or "")
+            if not SHA256.fullmatch(expected_sha):
+                raise RuntimeError(f"{service_id}: sealed checksum for {filename} is invalid")
+            source = _safe_relative_path(
+                root, f"snapshots/{snapshot_id}/{filename}", f"{service_id} sealed {filename}"
+            )
+            target = _safe_relative_path(
+                root, f"generated/source/{service_id}/{filename}", f"{service_id} generated {filename}"
+            )
+            data = source.read_bytes()
+            actual_sha = hashlib.sha256(data).hexdigest()
+            if actual_sha != expected_sha:
+                raise RuntimeError(f"{service_id}: sealed snapshot checksum mismatch: {filename}")
+            if target.is_file() and target.read_bytes() == data:
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+            changed_files.append(f"generated/source/{service_id}/{filename}")
+        persisted_services += 1
+
+    if persisted_services != int(report.get("persisted_count", -1)):
+        raise RuntimeError("Durable Bridge persisted service count does not match the seal")
+    return {
+        "schema": "source_durable_view_materialization_v1",
+        "persisted_services": persisted_services,
+        "restored_file_count": len(changed_files),
+        "restored_files": changed_files,
+    }
