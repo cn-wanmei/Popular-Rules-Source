@@ -36,7 +36,7 @@ def _sealed_fixture(root: Path) -> dict:
     }
     snapshot_root = root / "snapshots" / snapshot_id
     snapshot_root.mkdir(parents=True, exist_ok=True)
-    provenance = b'{"service_id":"example","snapshot_id":"snap-example-durable"}\\n'
+    provenance = b'{"service_id":"example","snapshot_id":"snap-example-durable"}\n'
     (snapshot_root / "domains.txt").write_bytes(domains)
     (snapshot_root / "provenance.json").write_bytes(provenance)
     _write_json(snapshot_root / "manifest.json", manifest)
@@ -142,8 +142,8 @@ def test_materialize_restores_collection_views_from_durable_release(tmp_path: Pa
     _sealed_fixture(tmp_path)
     generated = tmp_path / "generated" / "source" / "example"
     generated.mkdir(parents=True, exist_ok=True)
-    (generated / "domains.txt").write_text("candidate.example\\n", encoding="utf-8")
-    (generated / "provenance.json").write_text('{"candidate":true}\\n', encoding="utf-8")
+    (generated / "domains.txt").write_text("candidate.example\n", encoding="utf-8")
+    (generated / "provenance.json").write_text('{"candidate":true}\n', encoding="utf-8")
 
     result = materialize_durable_source_views(tmp_path)
 
