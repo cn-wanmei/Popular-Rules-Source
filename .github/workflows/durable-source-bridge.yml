@@ -7,6 +7,11 @@ on:
       - "README.md"
       - "reports/generated/**"
       - "reports/durable-bridge/**"
+      # Generated candidates and already-materialized durable artifacts must not
+      # launch an implicit default-processing Durable Bridge batch.
+      - "generated/source/**"
+      - "snapshots/**"
+      - "releases/**"
       - "config/source_canary_state.yaml"
       - "docs/**"
       - ".github/workflows/**"
