@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:b25dfd977ff22ba7cebbacfd0a851f54736436521fbff4df9aaf4ae8d05c6c36",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-capcut-001-7d6dcaddd023"
+      ],
+      "service_id": "capcut",
+      "type": "domain",
+      "value": "capcut.com"
+    },
+    {
+      "asset_id": "sha256:0b18d3c130c99cbb592e833b5ef6b4908779f31191e8146387b74198db4e10ed",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-capcut-001-7d6dcaddd023"
+      ],
+      "service_id": "capcut",
+      "type": "domain",
+      "value": "www.capcut.com"
+    }
+  ],
+  "content_digest": "a4eee893555eacc92632e84c784dfec707d011cb26939e6430009ed47b3af545",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "7d6dcaddd02335663e9addea8c06f5fc1db24c3f5c39f32c5e738d23a7526314",
+      "domains_extracted": 2,
+      "evidence_id": "EV-capcut-001-7d6dcaddd023",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.capcut.com/",
+      "retrieved_at": "1796354081978631761",
+      "service_id": "capcut",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.capcut.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "d33c6ec2286bf605fd5ece531ec0a9bb2d9d4c79179eb988e1d3b59d607900df",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "20bc05ea2c9abb37c5f94a70e781a659cd69c5f640aa89aff6db3daa811d4597",
+  "release_digest": "e5bfc39fea8fa103bd5ba31475d0580d727744c0c5842b6223c057643a479b1b",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "capcut",
+  "snapshot_id": "snap-capcut-e5bfc39fea8fa103bd5ba314",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

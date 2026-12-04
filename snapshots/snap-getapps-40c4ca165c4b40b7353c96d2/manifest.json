@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:93486dd8fca42ee85a723f71136b8fc3679fb5f862fa1fee08a80c17ede143d4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-getapps-001-a6cc55afe378"
+      ],
+      "service_id": "getapps",
+      "type": "domain",
+      "value": "global.app.mi.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "cdf3bb7746bcae26f8931a10a902850abdb6446c3832b932ddf7df25fc6eec0e",
+  "created_at": "2026-12-04T03:16:26.972188+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "global.app.mi.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "global.app.mi.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "a6cc55afe378c4e750ee81d7fe49cffc3cc6bd9580effc792ce1de2388e8eb94",
+      "domains_extracted": 1,
+      "evidence_id": "EV-getapps-001-a6cc55afe378",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://global.app.mi.com/",
+      "retrieved_at": "1796354081980631795",
+      "service_id": "getapps",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://global.app.mi.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "bb0dad842ab9735d0830ae24c76baf242dff2dd6a38ff6bd8e940d85f4e47138",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "5d8b7fd53f7caf5e35c0bd919fd62484e90399a8a43d7c46affb59888edb52d2",
+  "previous_domain_count": 1,
+  "release_digest": "40c4ca165c4b40b7353c96d27d28e969f2c4cd90f1282f9f503b096a502c4960",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "e0c817c8a61c4c4a8a372a8e5fb392fef09e19dbff233d7b79fbd59aaab838ac",
+  "service_id": "getapps",
+  "snapshot_content_sha256": "cdf3bb7746bcae26f8931a10a902850abdb6446c3832b932ddf7df25fc6eec0e",
+  "snapshot_id": "snap-getapps-40c4ca165c4b40b7353c96d2",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://global.app.mi.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

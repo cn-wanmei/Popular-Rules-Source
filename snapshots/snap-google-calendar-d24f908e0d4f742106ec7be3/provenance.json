@@ -1,0 +1,64 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:c672fdb5f5b74058296068a3e8d148fbe55332b05dbea46ab7e0abf325272722",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-google-calendar-001-eddeb78de96d"
+      ],
+      "service_id": "google-calendar",
+      "type": "domain",
+      "value": "calendar.google.com"
+    }
+  ],
+  "content_digest": "4a47808a40d92996a2ad5a81e7482f043aee136254aa9808c51557fea2d0003e",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "eddeb78de96d2c2aa5d04d1fc48d5de3b5a15cd6c29a7fe2f2b5bb71748fcb8a",
+      "domains_extracted": 1,
+      "evidence_id": "EV-google-calendar-001-eddeb78de96d",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://calendar.google.com/",
+      "retrieved_at": "1796354081980631795",
+      "service_id": "google-calendar",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://calendar.google.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "a3f595fe58d2309f507b79c29dee1d21f8b0646aa19199e0b594f857787ebbae",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "bc2f107827455502313dd55f51c61211b5dcb7861ad5184d482f8d6097670fc5",
+  "release_digest": "d24f908e0d4f742106ec7be38dd8717cbe8f30e2a6a4d828602d7459ac18dd40",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "google-calendar",
+  "snapshot_id": "snap-google-calendar-d24f908e0d4f742106ec7be3",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

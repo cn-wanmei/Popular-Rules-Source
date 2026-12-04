@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:58f91b1060cf1f4a05de434c3ad33ad7630761e7d2648fe0e432ebf9d3a8cda3",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-migu-001-b901a202dd35"
+      ],
+      "service_id": "migu",
+      "type": "domain",
+      "value": "migu.cn"
+    },
+    {
+      "asset_id": "sha256:62beeef2f834ad9442624a591385c727590ac6b0eabe3906850c97afaecea342",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-migu-001-b901a202dd35"
+      ],
+      "service_id": "migu",
+      "type": "domain",
+      "value": "www.migu.cn"
+    }
+  ],
+  "content_digest": "c64b63d597a1de62032df40572aec3b4be1d6f4709610607b498dc9bf51e057f",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "b901a202dd35ebc6b1735a7234019d170e69ce6017bcebb2c85b5d5f0be8b47a",
+      "domains_extracted": 2,
+      "evidence_id": "EV-migu-001-b901a202dd35",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.migu.cn/",
+      "retrieved_at": "1796354081985631879",
+      "service_id": "migu",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.migu.cn/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "ff4d3c2e8b5e4d580c0ae04c54a0ba1d90aa14ac15c08e9ff8f0a23136ecb033",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "1a1a79cef3fd4eb4e8098c11568b9b7e2ba2b69d1c7ff88e67e8668c0b6e2c9b",
+  "release_digest": "b0d9ba2f13890c49a20e8284702aef65b699f390b2c1a2f96a76d2b29b2de9ff",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "migu",
+  "snapshot_id": "snap-migu-b0d9ba2f13890c49a20e8284",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

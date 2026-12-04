@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:50688355bb5a7f2f68e50061a834535a0db9dafc2a76401e69d4fa02a8af9f24",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-coinbase-001-646cdddca335"
+      ],
+      "service_id": "coinbase",
+      "type": "domain",
+      "value": "coinbase.com"
+    },
+    {
+      "asset_id": "sha256:ca28db7a80fba61aa48ff50cb88d85b01c07ae6d4789eacd15c9cab7e954c478",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-coinbase-001-646cdddca335"
+      ],
+      "service_id": "coinbase",
+      "type": "domain",
+      "value": "www.coinbase.com"
+    }
+  ],
+  "content_digest": "ed8c68aa5fea5b60e2abf0f8c1a998e786a8e9cceda630b862afbf8a386491b9",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "646cdddca3350823e8e36a718020f79212cf7481a107ad2f4f9deec018f75e4c",
+      "domains_extracted": 2,
+      "evidence_id": "EV-coinbase-001-646cdddca335",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.coinbase.com/",
+      "retrieved_at": "1796354081978631761",
+      "service_id": "coinbase",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.coinbase.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "b1eb51325295036d76ce6fa2b7c6f1368854a1e44be78cabf2b236a8ec6bbc3b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "9ba48bf3edb163ec6c4eeab005a4429e0b5195db4304ec7c4c9c597ec243d9f8",
+  "release_digest": "391206d7cabb0592e5298e277f650ebc5f127f4644691bf12255ae149e86cfe6",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "coinbase",
+  "snapshot_id": "snap-coinbase-391206d7cabb0592e5298e27",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

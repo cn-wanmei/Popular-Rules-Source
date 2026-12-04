@@ -1,0 +1,114 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:139a1eeba23e12f3a910d1dbc76df509fcd5d66f881a047f0b06a28e4b690302",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-outlook-001-bde9fbdba495",
+        "EV-outlook-002-bde9fbdba495"
+      ],
+      "service_id": "outlook",
+      "type": "domain",
+      "value": "outlook.com"
+    },
+    {
+      "asset_id": "sha256:c91afcbafe287ff4a5373a33c8446d970e83167019c003f6283b1e3056682a53",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-outlook-001-bde9fbdba495",
+        "EV-outlook-002-bde9fbdba495"
+      ],
+      "service_id": "outlook",
+      "type": "domain",
+      "value": "outlook.live.com"
+    },
+    {
+      "asset_id": "sha256:6ef98107f892ad038db9ec4313861acefd684209a631fd433f7ed0134d809b7d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-outlook-001-bde9fbdba495",
+        "EV-outlook-002-bde9fbdba495"
+      ],
+      "service_id": "outlook",
+      "type": "domain",
+      "value": "outlook.office.com"
+    },
+    {
+      "asset_id": "sha256:b28eb0f40a92cf8d6dc9a6a1e6822b4f452cc41123d60c46fb1d0b299177424f",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-outlook-001-bde9fbdba495",
+        "EV-outlook-002-bde9fbdba495"
+      ],
+      "service_id": "outlook",
+      "type": "domain",
+      "value": "outlook.office365.com"
+    }
+  ],
+  "content_digest": "7a29eaa2dd61b55085a715b69149d645a81e16a9fd1e7a19e632b58dd77d650d",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "bde9fbdba49584e3ee8f8c45435dc2bdf67446d4383190632c88e16b7c07e717",
+      "domains_extracted": 4,
+      "evidence_id": "EV-outlook-001-bde9fbdba495",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://outlook.office.com/",
+      "retrieved_at": "1796354081987631912",
+      "service_id": "outlook",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://outlook.office.com/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "bde9fbdba49584e3ee8f8c45435dc2bdf67446d4383190632c88e16b7c07e717",
+      "domains_extracted": 4,
+      "evidence_id": "EV-outlook-002-bde9fbdba495",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://outlook.office.com/",
+      "retrieved_at": "1796354081987631912",
+      "service_id": "outlook",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://outlook.live.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "b1739d863de29f33bb9b359ed87af74ff03f97d68da4755b7719e8d469ad5bbc",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "08dfa74467f6d8b428e384d074724122e1dd7baccf6619a2da701c3fd38c1a11",
+  "release_digest": "07450166062d62d96bd3a1b6b3d0396cb786d03d49287ab94a0317ce1477cbf1",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "outlook",
+  "snapshot_id": "snap-outlook-07450166062d62d96bd3a1b6",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

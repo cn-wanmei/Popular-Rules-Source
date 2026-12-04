@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:e6fe33b8b9d68cdaa953e53e0d1bdd15661b79f7cd55f196c6b0a7e88e0db14c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-wetv-001-cd4d891c9515"
+      ],
+      "service_id": "wetv",
+      "type": "domain",
+      "value": "wetv.vip"
+    },
+    {
+      "asset_id": "sha256:bd1344d0cd2ce9c2b4c5e2a18e900c5430f57ed9dfec494f5db8f65e770dee04",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-wetv-001-cd4d891c9515"
+      ],
+      "service_id": "wetv",
+      "type": "domain",
+      "value": "www.wetv.vip"
+    }
+  ],
+  "content_digest": "ada35d3a8eee2895868e5ba0930931fae88627f2f065a744ab62cd2091701639",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "cd4d891c9515c3de6fe9503cc7400040a7adda7c74e5cf482bb9567cf43d8339",
+      "domains_extracted": 2,
+      "evidence_id": "EV-wetv-001-cd4d891c9515",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "self_built://self_built/wetv/domains.list",
+      "retrieved_at": "1796354081991631979",
+      "service_id": "wetv",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://wetv.vip/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "770913d405179667ea54c11464b055c909e8a79bc8b2fc5bd1ecc2523e2a70ca",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "73f0b6c71e850022f4e3f3c75e9d467c98dabf1aa7bc4422a8c5178efeee1baf",
+  "release_digest": "9a04b539fa803283716fa07d3b9d36e137df41195386d1830351b7952e377959",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "wetv",
+  "snapshot_id": "snap-wetv-9a04b539fa803283716fa07d",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

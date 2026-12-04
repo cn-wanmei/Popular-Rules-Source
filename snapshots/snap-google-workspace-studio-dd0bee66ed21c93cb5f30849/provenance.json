@@ -1,0 +1,64 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:de909162f6cf12c27ebae9397deff9c504d3ed50465a3d3efda814ad09379d9b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-google-workspace-studio-001-79f5f15f5ac1"
+      ],
+      "service_id": "google-workspace-studio",
+      "type": "domain",
+      "value": "studio.workspace.google.com"
+    }
+  ],
+  "content_digest": "892232d9338c6e9824103de555f275e29e54af6ee2a5815823575d1dff602624",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "79f5f15f5ac1931c7b92655d2ce80a7cd41cf7d4b805c0981c49b6be936c5318",
+      "domains_extracted": 1,
+      "evidence_id": "EV-google-workspace-studio-001-79f5f15f5ac1",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://studio.workspace.google.com/",
+      "retrieved_at": "1796354081981631811",
+      "service_id": "google-workspace-studio",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://studio.workspace.google.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "d17c4df47987fb10019e25641a28d1e4ff86fe06ff2b38e2ef6d42ba8af2f28d",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "da013e4278d84dc1fa465a70071e62e404162a0f5fa926be6165178a60dda769",
+  "release_digest": "dd0bee66ed21c93cb5f308496b0cb98c0edcf6add49c85db92bf15f929dfc4b9",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "google-workspace-studio",
+  "snapshot_id": "snap-google-workspace-studio-dd0bee66ed21c93cb5f30849",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

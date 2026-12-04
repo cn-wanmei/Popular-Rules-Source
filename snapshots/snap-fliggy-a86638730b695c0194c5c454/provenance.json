@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:093445996e3e5e6b1f584c4d0ca82a0785b2a04f4dc42fa93f504494942738d1",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-fliggy-001-4dc00ce9324a"
+      ],
+      "service_id": "fliggy",
+      "type": "domain",
+      "value": "fliggy.com"
+    },
+    {
+      "asset_id": "sha256:e6f688b440420478629382b6827686d7475feada89011e73d5c1a4ffccc9308b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-fliggy-001-4dc00ce9324a"
+      ],
+      "service_id": "fliggy",
+      "type": "domain",
+      "value": "www.fliggy.com"
+    }
+  ],
+  "content_digest": "28832036d94f273e367d01526f537ad63b68a729bd98cc07d00f924cfef534ac",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "4dc00ce9324adadf9c9ac1ecee46bdaa7930aaea0bca617cd7ee7e9d7a593bfd",
+      "domains_extracted": 2,
+      "evidence_id": "EV-fliggy-001-4dc00ce9324a",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "self_built://self_built/fliggy/domains.list",
+      "retrieved_at": "1796354081979631778",
+      "service_id": "fliggy",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.fliggy.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "e983610691203045df951186712ed51318f182d8f9c8b7091407baeeca6f6dc8",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "66041454e5cd463326d51414b4c3ac1cd075b0f63a925304ec3abfd6d5c010b7",
+  "release_digest": "a86638730b695c0194c5c454a853a37da2e2dc5ebd114e8e291cd9428066953b",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "fliggy",
+  "snapshot_id": "snap-fliggy-a86638730b695c0194c5c454",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

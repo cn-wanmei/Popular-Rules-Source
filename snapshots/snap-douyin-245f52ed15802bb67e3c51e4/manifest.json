@@ -1,0 +1,251 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:8edf44d1de6a22a4dfe21ce5f7f5ca1e9e24435b303fa13113187ea5b1c31fcc",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "amemv.com"
+    },
+    {
+      "asset_id": "sha256:4012da15777cda1c02ebfac0655e9f625d6c26e5c4a90147d85a5f1f4fdb032f",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "douyincdn.com"
+    },
+    {
+      "asset_id": "sha256:6f7503921eb75eeb2d931d2bb45e4929f18b30884e5eb4067ad9fbe45f465bfa",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "douyinpic.com"
+    },
+    {
+      "asset_id": "sha256:14f229fdf8d0a082abab7c89ac2ee9ae9a1865149f208f34dc13f37bd082456f",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "douyinstatic.com"
+    },
+    {
+      "asset_id": "sha256:c3e55c6598ba9b8cb2d2f96b0c81c513f90b1ef475d4474dba0a434107ac5af8",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "douyinvod.com"
+    },
+    {
+      "asset_id": "sha256:c26ece8d8625d7aadf9a42b5173fbc5074b70de49b24ce2b892e8a19491ccedd",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "idouyinvod.com"
+    },
+    {
+      "asset_id": "sha256:778619e6fc6b8219166bb677d6210cf3cfde9c21e3b4dc26800ee8f13356cda1",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "ixigua.com"
+    },
+    {
+      "asset_id": "sha256:fd95362294c11916476eae407e314336fb28134622949bce59617fd92d327653",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "ixiguavideo.com"
+    },
+    {
+      "asset_id": "sha256:f55db3f6bd569cca21b1629dbff01c34c88ea4b89b2cd1ab649750e1326b06ab",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "lf3-static.bytednsdoc.com"
+    },
+    {
+      "asset_id": "sha256:92ef878536563b328dc961dbc1e28e2e786e3b72258ce3eed673da2d1e9a8ea8",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "pstatp.com"
+    },
+    {
+      "asset_id": "sha256:91dbe74b5b7bca4015c09ff900aaa35c7214dd6a448b09ad958f44331832cd0a",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "snssdk.com"
+    },
+    {
+      "asset_id": "sha256:d740ddf2e483b74c810b543e187bc7884e4ce49c645372af78bc02b024f961e0",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "toutiao.com"
+    },
+    {
+      "asset_id": "sha256:1b08cb6eed8e2c68732a3ed0d18ef3bad611374cbdfec3f4cf99dca8ef11a2a0",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-douyin-001-020e742fe4a7"
+      ],
+      "service_id": "douyin",
+      "type": "domain",
+      "value": "v5-dy-o-abtest.zjcdn.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "71e34cd52461859ccd32b96a0599b5705e473f47988e292e7cee971ba2dd2442",
+  "created_at": "2026-12-04T03:16:18.837550+00:00",
+  "domain_count": 13,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 13,
+    "previous_count": 13,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "amemv.com",
+      "douyincdn.com",
+      "douyinpic.com",
+      "douyinstatic.com",
+      "douyinvod.com",
+      "idouyinvod.com",
+      "ixigua.com",
+      "ixiguavideo.com",
+      "lf3-static.bytednsdoc.com",
+      "pstatp.com",
+      "snssdk.com",
+      "toutiao.com",
+      "v5-dy-o-abtest.zjcdn.com"
+    ],
+    "unchanged_count": 13
+  },
+  "domains": [
+    "amemv.com",
+    "douyincdn.com",
+    "douyinpic.com",
+    "douyinstatic.com",
+    "douyinvod.com",
+    "idouyinvod.com",
+    "ixigua.com",
+    "ixiguavideo.com",
+    "lf3-static.bytednsdoc.com",
+    "pstatp.com",
+    "snssdk.com",
+    "toutiao.com",
+    "v5-dy-o-abtest.zjcdn.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "upstream",
+      "confidence": "high",
+      "content_hash": "020e742fe4a7084268af6aa52c4153bf5bfd54c4d7a17466f42cd3461609e32a",
+      "domains_extracted": 13,
+      "evidence_id": "EV-douyin-001-020e742fe4a7",
+      "parser_version": "upstream-rule-v1",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouYin/DouYin.list",
+      "retrieved_at": "2026-12-04T03:16:18.777969+00:00",
+      "service_id": "douyin",
+      "source_method": "upstream_rule",
+      "source_type": "upstream_rule",
+      "source_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouYin/DouYin.list",
+      "status": "verified",
+      "strength": "S2"
+    }
+  ],
+  "evidence_digest": "a8e828017e2ce00fbf19a9dc09ea077a3ae0ec31fec9d5f8dbc62eb9d1b61b47",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 0,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "d28004d05d51fb8a06871a630ab44c2033d5888e724437edb24637348287b7b3",
+  "previous_domain_count": 13,
+  "release_digest": "245f52ed15802bb67e3c51e4b70c73446bad085ed1a1e5ff86378a885a0f210f",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "89a114dd5d14ba7df692d08d5f9603ee0f3a296cb18df81615ebef32077a139a",
+  "service_id": "douyin",
+  "snapshot_content_sha256": "71e34cd52461859ccd32b96a0599b5705e473f47988e292e7cee971ba2dd2442",
+  "snapshot_id": "snap-douyin-245f52ed15802bb67e3c51e4",
+  "source_bindings": [
+    {
+      "adapter": "upstream_rule",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouYin/DouYin.list"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "upstream"
+    ],
+    "official_required": false
+  },
+  "trusted_extracted": 13,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

@@ -1,0 +1,64 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:5ae43693661f8bab539b678b828414b56af88cf4f957b1bc8fbf72d2ff47aab8",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-ms365-word-001-771a5a796ab0"
+      ],
+      "service_id": "ms365-word",
+      "type": "domain",
+      "value": "word.cloud.microsoft"
+    }
+  ],
+  "content_digest": "bc80d0fc0c660d2fdb15161b5b0ad806c842f2f949e7c5b037f0728769f2e1f7",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "771a5a796ab0ef7224648b713d54fec0ddd64d5a2d5dbdc60b01710b7f1160b2",
+      "domains_extracted": 1,
+      "evidence_id": "EV-ms365-word-001-771a5a796ab0",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://word.cloud.microsoft/",
+      "retrieved_at": "1796354081986631895",
+      "service_id": "ms365-word",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://word.cloud.microsoft/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "494d25d3fd2b18da1d64e2c4b101af343ad5d158f7b828118704fc436dfae9ea",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "a548b3aa05868f9552dcbb687e276aa85dc14a3472e74aa534a087ec622fe38a",
+  "release_digest": "db13e20cfb4705a5bc013bb171f513d1c8349c7f2f975bfd311920a02594453c",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "ms365-word",
+  "snapshot_id": "snap-ms365-word-db13e20cfb4705a5bc013bb1",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

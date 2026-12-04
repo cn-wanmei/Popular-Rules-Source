@@ -21,7 +21,32 @@
       "value": "www.goofish.com"
     }
   ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
   "content_digest": "e3119c652a52b799a81ca2cc6b4127b7819a85ba397e436770fb35bc9188515c",
+  "created_at": "2026-12-04T03:18:24.991387+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "goofish.com",
+      "www.goofish.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "goofish.com",
+    "www.goofish.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -31,7 +56,7 @@
       "evidence_id": "EV-xianyu-001-d4ba0f7f08e9",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "self_built://self_built/xianyu/domains.list",
-      "retrieved_at": "1790503238269349744",
+      "retrieved_at": "1796354081992631996",
       "service_id": "xianyu",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -41,17 +66,54 @@
     }
   ],
   "evidence_digest": "8e6498ff221aba267803720b8015150b8d0681f554a6efd92186f7bddbb2a97d",
-  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "6ac96e627aaa99088026e8353cf8b1a510e979f2a86487b20f295a03c23fa73b",
-  "release_digest": "9c17d7cdd33a5e0cc0f5930d7abcda342fed7f5bc96910e46d37e7cd3f234e19",
+  "previous_domain_count": 2,
+  "release_digest": "6ccdfef937f850e68b0e4e59eaa030fe181d6f5ca866f609cdb15b44e8e709e5",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "91f4c76fb73ca82a1e9c4e919de71a45c7832670d8651e8cfbfea44887709f47",
   "service_id": "xianyu",
-  "snapshot_id": "snap-xianyu-9c17d7cdd33a5e0cc0f5930d",
+  "snapshot_content_sha256": "e3119c652a52b799a81ca2cc6b4127b7819a85ba397e436770fb35bc9188515c",
+  "snapshot_id": "snap-xianyu-6ccdfef937f850e68b0e4e59",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.goofish.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

@@ -1,0 +1,24 @@
+{
+  "content_digest": "d1f1b452466d542fb81b49706488b4728747071a2e41dc47a3f63e7a948587ef",
+  "domains": [
+    "account-cn.alibabacloud.com",
+    "alibabacloud.co.in",
+    "alibabacloud.com",
+    "alibabacloud.com.au",
+    "alibabacloud.com.hk",
+    "alibabacloud.com.my",
+    "alibabacloud.com.sg",
+    "alibabacloud.com.tw",
+    "alibabacloudsso.com",
+    "alicloud.com",
+    "api.alibabacloud.com",
+    "cn.alibabacloud.com",
+    "status.alibabacloud.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "alibabacloud",
+  "source_hashes": [
+    "8dd19e5afdc31add4a23617ca561c3158074b65d9e1056647443862d7638283e"
+  ]
+}

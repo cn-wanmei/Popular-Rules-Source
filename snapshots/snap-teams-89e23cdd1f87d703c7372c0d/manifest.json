@@ -1,0 +1,143 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:9ccff6cc17f92df0cba9cbc2f95042e4779915256391a4c776e859dd5ff82acd",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-teams-001-798202ddb4c4"
+      ],
+      "service_id": "teams",
+      "type": "domain",
+      "value": "teams.cdn.live.net"
+    },
+    {
+      "asset_id": "sha256:704bac4646989c4450c5c310497e83af2062065b64860345b2e1abebc252cdf2",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-teams-001-798202ddb4c4"
+      ],
+      "service_id": "teams",
+      "type": "domain",
+      "value": "teams.events.data.microsoft.com"
+    },
+    {
+      "asset_id": "sha256:142186c393bc22c5c74547a217722ceeaea3ba344cf56b139d85cdd4f38b651c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-teams-001-798202ddb4c4"
+      ],
+      "service_id": "teams",
+      "type": "domain",
+      "value": "teams.live.com"
+    },
+    {
+      "asset_id": "sha256:02d522fdae7a44938248af805e6498d5d4d5017ef7c876b0924a1d2e2086e821",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-teams-001-798202ddb4c4"
+      ],
+      "service_id": "teams",
+      "type": "domain",
+      "value": "teams.microsoft.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "563f80231062e824df9a8c2e25f3df58b2b8120acbf3a058f47ba235cb66ed9b",
+  "created_at": "2026-12-04T03:18:00.325567+00:00",
+  "domain_count": 4,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 4,
+    "previous_count": 4,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "teams.cdn.live.net",
+      "teams.events.data.microsoft.com",
+      "teams.live.com",
+      "teams.microsoft.com"
+    ],
+    "unchanged_count": 4
+  },
+  "domains": [
+    "teams.cdn.live.net",
+    "teams.events.data.microsoft.com",
+    "teams.live.com",
+    "teams.microsoft.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "upstream",
+      "confidence": "high",
+      "content_hash": "798202ddb4c44c7d3661fa7c304646e58d9296e2678e39a5ea575a2c79f50a3f",
+      "domains_extracted": 4,
+      "evidence_id": "EV-teams-001-798202ddb4c4",
+      "parser_version": "upstream-rule-v1",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Teams/Teams.list",
+      "retrieved_at": "2026-12-04T03:18:00.259812+00:00",
+      "service_id": "teams",
+      "source_method": "upstream_rule",
+      "source_type": "upstream_rule",
+      "source_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Teams/Teams.list",
+      "status": "verified",
+      "strength": "S2"
+    }
+  ],
+  "evidence_digest": "16d731ba94dd1cfe8d1b90856ff66611710a97a148d08c0571c7d446ad9f60f1",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 0,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "f0f808e56e88e0da4f8db37e1ead246b227749456bed82765fa4731fbe006932",
+  "previous_domain_count": 4,
+  "release_digest": "89e23cdd1f87d703c7372c0d04730c8d404a000e68d8df21d6a3e40feadc6e95",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "5c378c9342c54e9638f1c895605ebdee36d834d7407031d33b64decee9f539d1",
+  "service_id": "teams",
+  "snapshot_content_sha256": "563f80231062e824df9a8c2e25f3df58b2b8120acbf3a058f47ba235cb66ed9b",
+  "snapshot_id": "snap-teams-89e23cdd1f87d703c7372c0d",
+  "source_bindings": [
+    {
+      "adapter": "upstream_rule",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Teams/Teams.list"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "upstream"
+    ],
+    "official_required": false
+  },
+  "trusted_extracted": 4,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

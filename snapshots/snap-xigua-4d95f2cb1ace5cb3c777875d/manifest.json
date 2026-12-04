@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:ee916c90fb51b1531fbf1e1bd830594c06397471d6205256b003be0e29bb320d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-xigua-001-9af4e1adc5c6"
+      ],
+      "service_id": "xigua",
+      "type": "domain",
+      "value": "ixigua.com"
+    },
+    {
+      "asset_id": "sha256:7771184769c269cc349a0b15d10d6c1b4705a325392a16d04c2ec639997476dc",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-xigua-001-9af4e1adc5c6"
+      ],
+      "service_id": "xigua",
+      "type": "domain",
+      "value": "www.ixigua.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "ba0746ed73b21669b53c34f5c93f53519a7c58bbc4645463532b04f15592a17a",
+  "created_at": "2026-12-04T03:18:25.528853+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "ixigua.com",
+      "www.ixigua.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "ixigua.com",
+    "www.ixigua.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "9af4e1adc5c630c489a1522e3449534afe7efaac20c0f05ad92cecdb6ad2ad61",
+      "domains_extracted": 2,
+      "evidence_id": "EV-xigua-001-9af4e1adc5c6",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "self_built://self_built/xigua/domains.list",
+      "retrieved_at": "1796354081992631996",
+      "service_id": "xigua",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.ixigua.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "4512334e8873d0f7a60bb5edf72e7d36e0f96193a177a4194dc274fec93c8b7f",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "e90f0e109deee5c43ab6fe65cfd2fe51ed19a074fd804d06080e40b61281e8d7",
+  "previous_domain_count": 2,
+  "release_digest": "4d95f2cb1ace5cb3c777875d72b97f626a314fa80e7ca4777d48acb331f6d972",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "3328675b0913f71696e85bf246fbe4c4e778fbc7f38790678d1b836ffc0dbc9b",
+  "service_id": "xigua",
+  "snapshot_content_sha256": "ba0746ed73b21669b53c34f5c93f53519a7c58bbc4645463532b04f15592a17a",
+  "snapshot_id": "snap-xigua-4d95f2cb1ace5cb3c777875d",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.ixigua.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

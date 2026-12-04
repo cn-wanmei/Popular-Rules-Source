@@ -281,7 +281,84 @@
       "value": "yun-hl.3g.qq.com"
     }
   ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
   "content_digest": "30c7ce7830e6ee3bd9c59dd673513670e704ce6e1090d925d3d641ce2e774b2b",
+  "created_at": "2026-12-04T03:18:18.147212+00:00",
+  "domain_count": 28,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 28,
+    "previous_count": 28,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "apd-pcdnwxlogin.teg.tencent-cloud.net",
+      "btrace.qq.com",
+      "dldir1.qq.com",
+      "iot-tencent.com",
+      "map.qq.com",
+      "qlogo.cn",
+      "qpic.cn",
+      "servicewechat.com",
+      "slife.xy-asia.com",
+      "soup.v.qq.com",
+      "tenpay.com",
+      "up-hl.3g.qq.com",
+      "vweixinf.tc.qq.com",
+      "vweixinthumb.tc.qq.com",
+      "wechat.com",
+      "wechatlegal.net",
+      "wechatos.net",
+      "wechatpay.com",
+      "weixin.com",
+      "weixin.qq.com",
+      "weixin110.qq.com",
+      "weixinbridge.com",
+      "weixinsxy.com",
+      "wup.imtt.qq.com",
+      "wx.qq.com",
+      "wxapp.tc.qq.com",
+      "wxs.qq.com",
+      "yun-hl.3g.qq.com"
+    ],
+    "unchanged_count": 28
+  },
+  "domains": [
+    "apd-pcdnwxlogin.teg.tencent-cloud.net",
+    "btrace.qq.com",
+    "dldir1.qq.com",
+    "iot-tencent.com",
+    "map.qq.com",
+    "qlogo.cn",
+    "qpic.cn",
+    "servicewechat.com",
+    "slife.xy-asia.com",
+    "soup.v.qq.com",
+    "tenpay.com",
+    "up-hl.3g.qq.com",
+    "vweixinf.tc.qq.com",
+    "vweixinthumb.tc.qq.com",
+    "wechat.com",
+    "wechatlegal.net",
+    "wechatos.net",
+    "wechatpay.com",
+    "weixin.com",
+    "weixin.qq.com",
+    "weixin110.qq.com",
+    "weixinbridge.com",
+    "weixinsxy.com",
+    "wup.imtt.qq.com",
+    "wx.qq.com",
+    "wxapp.tc.qq.com",
+    "wxs.qq.com",
+    "yun-hl.3g.qq.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "upstream",
@@ -291,7 +368,7 @@
       "evidence_id": "EV-wechat-001-ce1f7bea4715",
       "parser_version": "upstream-rule-v1",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.list",
-      "retrieved_at": "2026-09-27T01:42:14.668036+00:00",
+      "retrieved_at": "2026-12-04T03:18:18.079318+00:00",
       "service_id": "wechat",
       "source_method": "upstream_rule",
       "source_type": "upstream_rule",
@@ -301,17 +378,54 @@
     }
   ],
   "evidence_digest": "4453803603c623b9c90a9e14dbf817d4e89e7b63b69bd7b59604cc6cce79dd31",
-  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 0,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "f2dc4e13f4b78ccbc70391032accd31894f4128818e0b18e4a87e53dcc17f07c",
-  "release_digest": "84a8d3ac3ff682614f4d74707143b49e1270a28f3f3b8c58b5928d8be8828350",
+  "previous_domain_count": 28,
+  "release_digest": "234e922ca306041943a7a428f9cf4a7715055cec9a028e840e7457910cdf9349",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "722dc438c2e4d22f756ebfe8f16b14578eac2ac75171efaf17ac07524e0e0fea",
   "service_id": "wechat",
-  "snapshot_id": "snap-wechat-84a8d3ac3ff682614f4d7470",
+  "snapshot_content_sha256": "30c7ce7830e6ee3bd9c59dd673513670e704ce6e1090d925d3d641ce2e774b2b",
+  "snapshot_id": "snap-wechat-234e922ca306041943a7a428",
+  "source_bindings": [
+    {
+      "adapter": "upstream_rule",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.list"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "upstream"
     ],
     "official_required": false
-  }
+  },
+  "trusted_extracted": 30,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

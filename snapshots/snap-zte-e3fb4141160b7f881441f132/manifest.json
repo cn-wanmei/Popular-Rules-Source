@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:f532c474ced299f6938e8bef18ea6f2711b59ed2916a2cc0194a7682989c55be",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-zte-001-eb72ee3a3095"
+      ],
+      "service_id": "zte",
+      "type": "domain",
+      "value": "www.zte.com.cn"
+    },
+    {
+      "asset_id": "sha256:efb346e34d7959230e8bc16d9edeb39690d6db34c77ded59c83ab4e3fb88b330",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-zte-001-eb72ee3a3095"
+      ],
+      "service_id": "zte",
+      "type": "domain",
+      "value": "zte.com.cn"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "4b8f3f4a19a192460116efa3ffebb8a94217c5844c691ee980468b615169a140",
+  "created_at": "2026-12-04T03:18:32.676995+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.zte.com.cn",
+      "zte.com.cn"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "www.zte.com.cn",
+    "zte.com.cn"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "eb72ee3a309531acecf9923983644f3b6b31aff4d9caf7507f023c1f083327fd",
+      "domains_extracted": 2,
+      "evidence_id": "EV-zte-001-eb72ee3a3095",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.zte.com.cn/",
+      "retrieved_at": "1796354081992631996",
+      "service_id": "zte",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.zte.com.cn/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "960a6b5beeb61732b4b36e797497cfda8822d442060b2230950f7c2a465ecb54",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "d1b9c5ed0c14c1541138b3313061a3f1398c19e34375dcf10ef46b00f13cb458",
+  "previous_domain_count": 2,
+  "release_digest": "e3fb4141160b7f881441f132810141e6f067cfed6e57b9f4776f40487d953fe6",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "e2c0a0fe5650d24b9ae79d0c36c08bce5afc3574f8878c980086ab94e472f67d",
+  "service_id": "zte",
+  "snapshot_content_sha256": "4b8f3f4a19a192460116efa3ffebb8a94217c5844c691ee980468b615169a140",
+  "snapshot_id": "snap-zte-e3fb4141160b7f881441f132",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.zte.com.cn/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

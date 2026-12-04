@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:26527be2e28bb0cd1d7bd0ca1dc6e5ebf94d114a7f4b58befdc212e7c315bd3b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-samsung-001-22f50ae4cfa1"
+      ],
+      "service_id": "samsung",
+      "type": "domain",
+      "value": "samsung.com"
+    },
+    {
+      "asset_id": "sha256:eb1f5a6f1483dc698b917b4d3b47ae2cfdbc269d8263d1168ffd611f75a297e5",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-samsung-001-22f50ae4cfa1"
+      ],
+      "service_id": "samsung",
+      "type": "domain",
+      "value": "www.samsung.com"
+    }
+  ],
+  "content_digest": "381dd936c4d77ad3e1311385daa36164185d78c1e2d7d4be438adc77dac15e2f",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "22f50ae4cfa13c28633fc6c1384dd53c0c0905e2f8156a4f0c8e137c65ef4f11",
+      "domains_extracted": 2,
+      "evidence_id": "EV-samsung-001-22f50ae4cfa1",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.samsung.com/",
+      "retrieved_at": "1796354081988631929",
+      "service_id": "samsung",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.samsung.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "92f690eeef0a294b22f495a9ece894e8e4b76748c864c1aefb7bdf9ea18e505b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "f42f80a28f976692389f5431d7cd61dbf8c5e7d56e36f2defb290a49e69f8d9e",
+  "release_digest": "25953011df92f3542d79d96e2e55a3d1c6e669ff7197145e0e42a6404a6b1612",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "samsung",
+  "snapshot_id": "snap-samsung-25953011df92f3542d79d96e",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

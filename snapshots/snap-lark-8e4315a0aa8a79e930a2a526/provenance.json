@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:c7275de86934de39c91ad80d28273ef5d896cbcd6f8dede67db769ecbec79cf5",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-lark-001-2a6a084a6065"
+      ],
+      "service_id": "lark",
+      "type": "domain",
+      "value": "larksuite.com"
+    },
+    {
+      "asset_id": "sha256:3065a55c7f3f1f3a7bdac2f76d4ec00200a974ec9d6821e10d1c4eacf503ed15",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-lark-001-2a6a084a6065"
+      ],
+      "service_id": "lark",
+      "type": "domain",
+      "value": "www.larksuite.com"
+    }
+  ],
+  "content_digest": "b582a6e840e44dc7513927474806d24d6264a2cab07fac64cdb7f44a0fc08700",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "2a6a084a6065c268873082884de9f426e83a7683d5b2e2fccc246a85499ffd2c",
+      "domains_extracted": 2,
+      "evidence_id": "EV-lark-001-2a6a084a6065",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.larksuite.com/",
+      "retrieved_at": "1796354081984631862",
+      "service_id": "lark",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.larksuite.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "9390b6f907236b44b2e3ea1bf237ae329418ce3b29ed48797442165a889ac2bb",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "835467f0a3686f2dc2047e706eafa8bd7b95caf0b0223b7b4680a83c9ae9b9fe",
+  "release_digest": "8e4315a0aa8a79e930a2a526c1639c1fe7a59ca29444acde161b9c5db0cb82f8",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "lark",
+  "snapshot_id": "snap-lark-8e4315a0aa8a79e930a2a526",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

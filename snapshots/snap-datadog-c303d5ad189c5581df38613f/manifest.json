@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:adaa4692a0f0c53379aea353c6c1d42c99ddce3aafb45435966700dd70a0eebb",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-datadog-001-2e72c1fd7532"
+      ],
+      "service_id": "datadog",
+      "type": "domain",
+      "value": "datadoghq.com"
+    },
+    {
+      "asset_id": "sha256:1c829346666ba9d4ba2a635a1337ba52d2a8e3bc9f8023bb0957a9d39deb7b01",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-datadog-001-2e72c1fd7532"
+      ],
+      "service_id": "datadog",
+      "type": "domain",
+      "value": "www.datadoghq.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "f7fb5be1d5eaab9741ffe4b2535a84372da29c3ad80a6ea5c31c8b50e7751117",
+  "created_at": "2026-12-04T03:16:11.727845+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "datadoghq.com",
+      "www.datadoghq.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "datadoghq.com",
+    "www.datadoghq.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "2e72c1fd7532fac3c07298d7f330c209a71cafdb5ab6ccbaed34934456bb4c85",
+      "domains_extracted": 2,
+      "evidence_id": "EV-datadog-001-2e72c1fd7532",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.datadoghq.com/",
+      "retrieved_at": "1796354081979631778",
+      "service_id": "datadog",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.datadoghq.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "106c02a07e7a44077dfa980d8cb84e77e191742765be70c9e63441583159ec26",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "daa364b40fb5486d51850fd096bba1404079ffb44424cb9a53d84fc5294eff7e",
+  "previous_domain_count": 2,
+  "release_digest": "c303d5ad189c5581df38613ff62b990a1ebaac07bb68bc6d524d0d70d8a7c42c",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "bd2465841ea0b7ce625bd09d8573c2c9e0db223415e231c6061395e4327dc828",
+  "service_id": "datadog",
+  "snapshot_content_sha256": "f7fb5be1d5eaab9741ffe4b2535a84372da29c3ad80a6ea5c31c8b50e7751117",
+  "snapshot_id": "snap-datadog-c303d5ad189c5581df38613f",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.datadoghq.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}
