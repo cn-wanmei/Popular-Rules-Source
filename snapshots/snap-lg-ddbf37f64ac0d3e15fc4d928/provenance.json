@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:5ff1707f019e47ff6056289c6e743089c69c6f20cd87c7fc7d7546efbeeb14bb",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-lg-001-c556e7606e82"
+      ],
+      "service_id": "lg",
+      "type": "domain",
+      "value": "lg.com"
+    },
+    {
+      "asset_id": "sha256:5faa27eef2bdc4e0443df7c84e58eb71d2578262a6b6b50aadcfb3313604c2ba",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-lg-001-c556e7606e82"
+      ],
+      "service_id": "lg",
+      "type": "domain",
+      "value": "www.lg.com"
+    }
+  ],
+  "content_digest": "70101307d14ade2258d0422d5cfe9c75a98ec24d408f5913caa1aaf52dbae96b",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "c556e7606e82a13c2b06807148955024359b248dd6554444a75593a95a858af0",
+      "domains_extracted": 2,
+      "evidence_id": "EV-lg-001-c556e7606e82",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.lg.com/",
+      "retrieved_at": "1796354081984631862",
+      "service_id": "lg",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.lg.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "6b2ea774c5f6eea4647c4ee3d9f31ce441bcb0364754a0c1d42f5b4ac0f9bdb5",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "e636f7f9b2b1c86d6089939776ee2ab4fa8dfea84ccde18513e01fa66df3124c",
+  "release_digest": "ddbf37f64ac0d3e15fc4d9284cd53c4368e5644d8d6da7becae9799e13a96f2d",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "lg",
+  "snapshot_id": "snap-lg-ddbf37f64ac0d3e15fc4d928",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

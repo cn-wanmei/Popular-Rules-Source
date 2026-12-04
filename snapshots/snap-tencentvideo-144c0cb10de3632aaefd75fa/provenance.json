@@ -1,0 +1,224 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:679946c70fbc532340387d6db3e055aab3922e89f21883c9cac29d67a3b2f9b6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "00713915daab0be43def5c338c02c80b.dlied1.cdntips.net"
+    },
+    {
+      "asset_id": "sha256:3aba95a306cf0cd0ef748c85700580ada670f1857ad4f749ec996a5424a6449e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net"
+    },
+    {
+      "asset_id": "sha256:d9e8585d88da952caed92d2906c1fc88ab731f88d75aca4ea188aae1918f454a",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "apd-pcdnvodstat.teg.tencent-cloud.net"
+    },
+    {
+      "asset_id": "sha256:6ad5a1390babab0b705bed74ea2445e04b72b45eccdd42e2c7d73a2adc4f5137",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "dldir1.qq.com"
+    },
+    {
+      "asset_id": "sha256:a76f7ff7cc381caa9552138545e5d89f7f71dbc84c8d8b1e4bc8cd89283a19f9",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "iacc.qq.com"
+    },
+    {
+      "asset_id": "sha256:607b756f578bd9bb1ab126a6c8c63852dbd125f037806e1f844caf038509db4c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "ins-eeww7kom.ias.tencent-cloud.net"
+    },
+    {
+      "asset_id": "sha256:fd657a7fc7fea9d8cc8ff3de3a635f349883706a66bbcb711c737f4304577047",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "ios.video.mpush.qq.com"
+    },
+    {
+      "asset_id": "sha256:93d6b735221a8f12df9b2e4767066ee78d8f20e22323e3b0b6b7197c44f70905",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "pgdt.gtimg.cn"
+    },
+    {
+      "asset_id": "sha256:51b4d43f3880f7d0c39522da9b7730a999e207c24128ac3801ffcdb2e11b11ce",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "rdelivery.qq.com"
+    },
+    {
+      "asset_id": "sha256:1a01976e1140b4b60371995f684a3482abd153e80e20544b2a925e6271aebcda",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "ts.qq.com"
+    },
+    {
+      "asset_id": "sha256:67533dc98e89b57a1fe151658cc9ce15ef748f5237e37faad9cae9152701a916",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "v.qq.com"
+    },
+    {
+      "asset_id": "sha256:4479cbc45654cf5a9ff22fe2491f552b81b124c452f8972d84923945b8683cae",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "v.smtcdns.com"
+    },
+    {
+      "asset_id": "sha256:47bc53ea6f8d00c5fe9965e12e4d6e4d8dc322d39cfb34da62477f2571778503",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "v.streaming.qq.com"
+    },
+    {
+      "asset_id": "sha256:231d285abf1525969e08c7199543f079831ed08c6bf873802e3ca1499f125cd4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "video-public-1258344701.shiply-cdn.qq.com"
+    },
+    {
+      "asset_id": "sha256:6750cd90357836d18265fa8a27a4b4dc81110a8a1a459ee5c7f0f5c6224cb4e4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "video-search-1258344701.shiply-cdn.qq.com"
+    },
+    {
+      "asset_id": "sha256:08b194d26ca077c31e4e289a8eb99c74e65471979b2bb5f4a1c111ffa9888279",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "video-vip-1258344701.shiply-cdn.qq.com"
+    },
+    {
+      "asset_id": "sha256:8685f6a46fc8e5049c8d7fcdef2b5ebb2725de9432be0fbf28761196b78a4e71",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentvideo-001-2f74f99c2f48"
+      ],
+      "service_id": "tencentvideo",
+      "type": "domain",
+      "value": "video.qq.com"
+    }
+  ],
+  "content_digest": "ec349aad951edd0b3cca859f77991910491e694979104700b3ff20628ea87ab4",
+  "evidence": [
+    {
+      "authority": "upstream",
+      "confidence": "high",
+      "content_hash": "2f74f99c2f48a2133044b7f725faaa21a5621fd503c640599e1ac8b5eb48890b",
+      "domains_extracted": 19,
+      "evidence_id": "EV-tencentvideo-001-2f74f99c2f48",
+      "parser_version": "upstream-rule-v1",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TencentVideo/TencentVideo.list",
+      "retrieved_at": "2026-12-04T03:18:07.361482+00:00",
+      "service_id": "tencentvideo",
+      "source_method": "upstream_rule",
+      "source_type": "upstream_rule",
+      "source_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TencentVideo/TencentVideo.list",
+      "status": "verified",
+      "strength": "S2"
+    }
+  ],
+  "evidence_digest": "f0990d266636753f48fbeb43244d5ce53027de9001e69f902a6290103d13dceb",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "679fa28e918bce1dbbf0edd360d7b1d5b8c676e04ea53b8ac72090fabc0a736e",
+  "release_digest": "144c0cb10de3632aaefd75fafe80f3c7ea5bf4d84ef91217511eccedd8d6e438",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "tencentvideo",
+  "snapshot_id": "snap-tencentvideo-144c0cb10de3632aaefd75fa",
+  "source_policy": {
+    "allowed_authorities": [
+      "upstream"
+    ],
+    "official_required": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:7f490a6d2809179a668f3e53c5358b5a24eb46b3b496c3d9422f8836001e37dc",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-sfexpress-001-f04276e1f2e6"
+      ],
+      "service_id": "sfexpress",
+      "type": "domain",
+      "value": "sf-express.com"
+    },
+    {
+      "asset_id": "sha256:3bd2ee1ef3202cd8fa5a79decd80bc36d3c604cbfcbf1aa4c946b10fb8ef6be2",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-sfexpress-001-f04276e1f2e6"
+      ],
+      "service_id": "sfexpress",
+      "type": "domain",
+      "value": "www.sf-express.com"
+    }
+  ],
+  "content_digest": "aee65a436592be920077e49c953faca5a1bf1293607033a340c6079c70e932a4",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "f04276e1f2e656fb3485d7409835c3bdf1949caee450d45e5bd2099e76098ce7",
+      "domains_extracted": 2,
+      "evidence_id": "EV-sfexpress-001-f04276e1f2e6",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.sf-express.com/",
+      "retrieved_at": "1796354081988631929",
+      "service_id": "sfexpress",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.sf-express.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "9046a31c16d1e35c126d55a2c60827cf134f02594505b56484220b85a2d8e66a",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "1a370c30d2a669c6f8f2d2147546793f420bc99147eab74de69a13d8802b33ac",
+  "release_digest": "dc2f27f55e9e2624d4768debc0f7bda32e8a8860b60998dc605ca621f2667d63",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "sfexpress",
+  "snapshot_id": "snap-sfexpress-dc2f27f55e9e2624d4768deb",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:fe67045bddda58ee8fe958da7e599df1ac7d7e55893538f7d6c0ca3496bc34b7",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-manbang-001-2ac08d511650"
+      ],
+      "service_id": "manbang",
+      "type": "domain",
+      "value": "www.ymm56.com"
+    },
+    {
+      "asset_id": "sha256:455e1a1cd287b8738e15f2af65c5b4b445dba4c17115fc46481c1d979cdad5e5",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-manbang-001-2ac08d511650"
+      ],
+      "service_id": "manbang",
+      "type": "domain",
+      "value": "ymm56.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "40387fcdeccd5aa8720ffca4576c3b72fea456cb644e74480c86858c83883a04",
+  "created_at": "2026-12-04T03:17:07.105923+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.ymm56.com",
+      "ymm56.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "www.ymm56.com",
+    "ymm56.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "2ac08d51165001e7c9dc2d9e737d2ac77402b93965cc637e317f10a65fee6b2f",
+      "domains_extracted": 2,
+      "evidence_id": "EV-manbang-001-2ac08d511650",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.ymm56.com/",
+      "retrieved_at": "1796354081985631879",
+      "service_id": "manbang",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.ymm56.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "f7bc10150d6f328dbc69b91765d33d54b82f4cf6984db6adb9e0030dd6211867",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "7dfa2b129eaacfa3bcc299686a38e65080b6d299b2cc3a42d60b3418d4dd2226",
+  "previous_domain_count": 2,
+  "release_digest": "b03648c01e0059c84e0f95239bd765acac0046d9e83303a49e78b7758138dc5a",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "29bb9ccd5bf90ffe1aa77f40be90483ade6b1f97a1c4a6d33e4d7e23c8dc74c4",
+  "service_id": "manbang",
+  "snapshot_content_sha256": "40387fcdeccd5aa8720ffca4576c3b72fea456cb644e74480c86858c83883a04",
+  "snapshot_id": "snap-manbang-b03648c01e0059c84e0f9523",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.ymm56.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

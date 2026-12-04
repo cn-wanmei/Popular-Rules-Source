@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:4afc871e92a9c6a191ff8449999509f7429c97cbec18d877741d5ad417cbc557",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-coupang-001-6f9858975c20"
+      ],
+      "service_id": "coupang",
+      "type": "domain",
+      "value": "coupang.com"
+    },
+    {
+      "asset_id": "sha256:7a316a41bcb07e8c0997bfbf78657d0edc671af4d0c8ba76380f06cd0b559e54",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-coupang-001-6f9858975c20"
+      ],
+      "service_id": "coupang",
+      "type": "domain",
+      "value": "www.coupang.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "f240da37238c27c7ecba9498a7fadbdc30b560baab71b05823000387d15276e9",
+  "created_at": "2026-12-04T03:16:08.612560+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "coupang.com",
+      "www.coupang.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "coupang.com",
+    "www.coupang.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "6f9858975c20fe509bd190ce32139a6e77e232cdc168fc8c8a49074718be87e2",
+      "domains_extracted": 2,
+      "evidence_id": "EV-coupang-001-6f9858975c20",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.coupang.com/",
+      "retrieved_at": "1796354081978631761",
+      "service_id": "coupang",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.coupang.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "c64a2dcdda4740dad5c56eaa62df6bdbf799fd5edbbfdc7ffe0b4525e21183c4",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "24325953e1c67ccc6258b8b2b13934b308c6a0196760f2c83b5cd398bd94551b",
+  "previous_domain_count": 2,
+  "release_digest": "a284f7deaf100b69d0c8298291fc5ed888be29af9829524d7943a29521dc4398",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "031da76a952496e98e5dd201dc7837a788828b6180e2b80d575dd25b527191c9",
+  "service_id": "coupang",
+  "snapshot_content_sha256": "f240da37238c27c7ecba9498a7fadbdc30b560baab71b05823000387d15276e9",
+  "snapshot_id": "snap-coupang-a284f7deaf100b69d0c82982",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.coupang.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

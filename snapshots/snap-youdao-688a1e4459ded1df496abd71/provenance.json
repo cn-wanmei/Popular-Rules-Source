@@ -1,0 +1,214 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:0197c739b56b9f4f4e4edc56399b1ff816920b91ca448c55fbdd316caf28ef52",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "ai.youdao.com"
+    },
+    {
+      "asset_id": "sha256:3af5195e558c183f0493332485319ce39acdec57f81403c041049004a78240f3",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "baoku.youdao.com"
+    },
+    {
+      "asset_id": "sha256:2749605821c8a9f1db0d5630edaf6a5b7e1da19234ae974a6258ed024c907d89",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "c.youdao.com"
+    },
+    {
+      "asset_id": "sha256:9d11f4f32567853c229dba43f6693d347c9eaf5c44adf144ae4794976e11f324",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "dsp.youdao.com"
+    },
+    {
+      "asset_id": "sha256:d3dcefb0a058d66a01f7779ebb204969cb624d35e1242e4d1f05808e021d4c0e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "f.youdao.com"
+    },
+    {
+      "asset_id": "sha256:0caec8cc8a293dfdbaa488514ce2abd4b62a55aac8511da7db0cba12b5a3f763",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "hr.youdao.com"
+    },
+    {
+      "asset_id": "sha256:a307b5ef83023f669e8b3f390c0999b7974aa6bcc376faefba61d4796f4ed8aa",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "ir.youdao.com"
+    },
+    {
+      "asset_id": "sha256:480ef0c3744818fd2a49f660748bb89155d5b539b7f018860b783c88d6427127",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "ke.youdao.com"
+    },
+    {
+      "asset_id": "sha256:e3b9fa63e0770632cbb011efb3b6cb2a18e5713d672f5bec877821fca3559c9f",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "lobsterai.youdao.com"
+    },
+    {
+      "asset_id": "sha256:e250d12f83c62948c439b8de3bac78934cd11fc95966b6bd3e0ca69391aded6a",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "school.youdao.com"
+    },
+    {
+      "asset_id": "sha256:b73b0e71bb02580a55cff3cb55a348782c012cf43ea6754ee769afeb24531166",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "shared.youdao.com"
+    },
+    {
+      "asset_id": "sha256:c78ffa1694c349f08b8f73aad434d08a8588d089d4272d4b6ad02a02245b46b4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "smart.youdao.com"
+    },
+    {
+      "asset_id": "sha256:56ca380f23ccfc9e3bf4c88a420841d97a1f0aada0f0b195a744766ea07a2899",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "tongdao.youdao.com"
+    },
+    {
+      "asset_id": "sha256:125f414b7ffaa4ddecb49320c2985093e949c352f03b20ebc193f2d94fa54e03",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "www.youdao.com"
+    },
+    {
+      "asset_id": "sha256:10ebc904cbc254e5deddb3bfa78377e4cf27f83734087bee8a7cac9bee980af0",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "zhihui.youdao.com"
+    },
+    {
+      "asset_id": "sha256:2f6e4971f5bab5fdc411906500a01704e133a47a43c677e95ccd05692902057a",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-youdao-001-207144133802"
+      ],
+      "service_id": "youdao",
+      "type": "domain",
+      "value": "zy-llm.youdao.com"
+    }
+  ],
+  "content_digest": "4fbe2d250fd00f2fa2618e382ec81000810f0a80697aa84212124e2abc036e00",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "207144133802f57516730b1435f5aeb71774ef59dff14a7df426c08954407e86",
+      "domains_extracted": 16,
+      "evidence_id": "EV-youdao-001-207144133802",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.youdao.com/",
+      "retrieved_at": "2026-12-04T03:18:28.944948+00:00",
+      "service_id": "youdao",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.youdao.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "3bd08d573f32febdaf1dda26b1d55b938efcf9ea60ab401692c705aacdee6d3e",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "661a62e8dbbc219a341bb0c0fd4caf76cbd8589235031aa71f355f4e45b7ee39",
+  "release_digest": "688a1e4459ded1df496abd71b2602a69aff8aaf9f424aa3593bf8628f1634011",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "youdao",
+  "snapshot_id": "snap-youdao-688a1e4459ded1df496abd71",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

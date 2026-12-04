@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:5a359bd509f814e26cc0179f3e62167cec04d6bf2cbad6bbd27ecaec2dc2f3af",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-shiji-001-b1c8a0142cbc"
+      ],
+      "service_id": "shiji",
+      "type": "domain",
+      "value": "sjht.com"
+    },
+    {
+      "asset_id": "sha256:3596df8e9b491435493d10fe06f03d752c2cc4b27cd003614928927c791b7cd6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-shiji-001-b1c8a0142cbc"
+      ],
+      "service_id": "shiji",
+      "type": "domain",
+      "value": "www.sjht.com"
+    }
+  ],
+  "content_digest": "684e194ea4b2d67d5c62cff0ed3cc93d80ef9f94e8a6a96cbffdbf9dbfcca2f0",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "b1c8a0142cbcaa3aa66a73dcc36fe69885e6e345fde3e590a75b7a2bb4348d60",
+      "domains_extracted": 2,
+      "evidence_id": "EV-shiji-001-b1c8a0142cbc",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "self_built://self_built/shiji/domains.list",
+      "retrieved_at": "1796354081989631945",
+      "service_id": "shiji",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.sjht.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "02cb2064bd25f97b0fc77df49cb4624edeb3e53d7a5367732974e753024ebf30",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "3d3f485262641f2bb9e45084c32bd7f07e9d1306ecc11bd86ad75b7bfad20c60",
+  "release_digest": "d97e5f6e744ecbbb37187071b2e8d03737a2be6756b5e1234b76af20df1b3e16",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "shiji",
+  "snapshot_id": "snap-shiji-d97e5f6e744ecbbb37187071",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

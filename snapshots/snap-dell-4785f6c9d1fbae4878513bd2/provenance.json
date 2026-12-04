@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:f764eb633788e65c4aab597abfd45ead324ad32ad368c62f2cf18c38693a4188",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-dell-001-352b6f0aa510"
+      ],
+      "service_id": "dell",
+      "type": "domain",
+      "value": "dell.com"
+    },
+    {
+      "asset_id": "sha256:a4f9466130c29d4cdf69a35a00b2f16ecc539bf6e23131f92f070a6c7558d700",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-dell-001-352b6f0aa510"
+      ],
+      "service_id": "dell",
+      "type": "domain",
+      "value": "www.dell.com"
+    }
+  ],
+  "content_digest": "44ada0f087d052a497cde9f8e7590852b3dbe0f1696ae8b51bd32c75a8b988eb",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "352b6f0aa510c024686888831750a30db2fb46927081bb4e5b0054ce03358722",
+      "domains_extracted": 2,
+      "evidence_id": "EV-dell-001-352b6f0aa510",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.dell.com/",
+      "retrieved_at": "1796354081979631778",
+      "service_id": "dell",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.dell.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "87bfeb0091afce4995dc236a1b7eed179fcdc742527ee6fe1da4df7a510d52c0",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "be709bd555cc400a7d654ec3d7be83621463cd17bb0bef38991c2bfe9f1e1f73",
+  "release_digest": "4785f6c9d1fbae4878513bd2fc655caca6dbd99cbc55a7a191d536ba777995ef",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "dell",
+  "snapshot_id": "snap-dell-4785f6c9d1fbae4878513bd2",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

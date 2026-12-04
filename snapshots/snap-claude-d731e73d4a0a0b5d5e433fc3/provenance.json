@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:cc0cf32281db2d4481a588d7facaccda45fc9a0ead98ed1e4104a2c77d1f5e75",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-claude-001-870e7e25d798"
+      ],
+      "service_id": "claude",
+      "type": "domain",
+      "value": "anthropic.com"
+    },
+    {
+      "asset_id": "sha256:766573951445b7a3b2beaf66663be4e07261fad391973d90406814ceea35170d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-claude-001-870e7e25d798"
+      ],
+      "service_id": "claude",
+      "type": "domain",
+      "value": "cdn.usefathom.com"
+    },
+    {
+      "asset_id": "sha256:455a6697498624842630a6e69926b321ac9fb48bf1c0cf6cc267a9cfa5a7267a",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-claude-001-870e7e25d798"
+      ],
+      "service_id": "claude",
+      "type": "domain",
+      "value": "claude.ai"
+    }
+  ],
+  "content_digest": "04999f1cbf3cd882e18ebd164db57158b7e21cfb3aa90a9d9dc269cfabac0225",
+  "evidence": [
+    {
+      "authority": "upstream",
+      "confidence": "high",
+      "content_hash": "870e7e25d798e7f00338507f773b0eea4dfd15e25e9df0a27d5ae421ae1ab378",
+      "domains_extracted": 3,
+      "evidence_id": "EV-claude-001-870e7e25d798",
+      "parser_version": "upstream-rule-v1",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.list",
+      "retrieved_at": "2026-12-04T03:16:06.538713+00:00",
+      "service_id": "claude",
+      "source_method": "upstream_rule",
+      "source_type": "upstream_rule",
+      "source_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.list",
+      "status": "verified",
+      "strength": "S2"
+    }
+  ],
+  "evidence_digest": "ea7639cfcc66e8f5f89ab1df1720ce28bdc0e08dbca3d2583b4af09b84322ac3",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "679fa28e918bce1dbbf0edd360d7b1d5b8c676e04ea53b8ac72090fabc0a736e",
+  "release_digest": "d731e73d4a0a0b5d5e433fc336c7656bd7332ad20340a0c62b57613ff062ee3a",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "claude",
+  "snapshot_id": "snap-claude-d731e73d4a0a0b5d5e433fc3",
+  "source_policy": {
+    "allowed_authorities": [
+      "upstream"
+    ],
+    "official_required": false
+  }
+}

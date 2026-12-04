@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:77bb1d7c5950b639f955474e84bcf2bb77527da6b43ad024f93fbc232c019f7e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-qunar-001-b04584c76e55"
+      ],
+      "service_id": "qunar",
+      "type": "domain",
+      "value": "qunar.com"
+    },
+    {
+      "asset_id": "sha256:173aebb989962ca3f09ab25547042d9dfd2ba9cfc332c179b007a8c7fddd120b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-qunar-001-b04584c76e55"
+      ],
+      "service_id": "qunar",
+      "type": "domain",
+      "value": "www.qunar.com"
+    }
+  ],
+  "content_digest": "01ab13cc7f4f98a247f8611acc0dde890e52e279579ee351b358141e797d18dc",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "b04584c76e55b0c131a393d1ae01d8ec926394fdb5efec043178281a4eeaac0c",
+      "domains_extracted": 2,
+      "evidence_id": "EV-qunar-001-b04584c76e55",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.qunar.com/",
+      "retrieved_at": "1796354081988631929",
+      "service_id": "qunar",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.qunar.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "6c53104cc521423caa3a788990df1c76c96cc094e1c515bda8221d2a8622bd65",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "ac75efb920030cf2287f274b8dae0cd5a5bdf0f30bc4eb47763541ad7dd833d5",
+  "release_digest": "f9c8c86e97a5ee710e1aa4cb4e5efde380df007cedca4ea57d5e8c352baabc64",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "qunar",
+  "snapshot_id": "snap-qunar-f9c8c86e97a5ee710e1aa4cb",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

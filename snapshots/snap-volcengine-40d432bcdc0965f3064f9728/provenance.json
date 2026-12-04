@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:3e14e6ac05f4249896f4e29d910e8246033dbaac91697aed2052c3977de33a57",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-volcengine-001-1640aee02428"
+      ],
+      "service_id": "volcengine",
+      "type": "domain",
+      "value": "volcengine.com"
+    },
+    {
+      "asset_id": "sha256:1cde43cd15225aa8f35f329fe06a85889f5873215ad7964ed075ba7cae2fe7ab",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-volcengine-001-1640aee02428"
+      ],
+      "service_id": "volcengine",
+      "type": "domain",
+      "value": "www.volcengine.com"
+    }
+  ],
+  "content_digest": "a228d9e216045e5fa4e44b7a12cbcca756ae3fb3554d66296af5579fdbe17efc",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "1640aee024286d7ea8b06a39959d9cd4576fada7d4e23df3fea4bb1419f3ecc0",
+      "domains_extracted": 2,
+      "evidence_id": "EV-volcengine-001-1640aee02428",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.volcengine.com/",
+      "retrieved_at": "1796354081991631979",
+      "service_id": "volcengine",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.volcengine.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "bd07204c83890586c539c49d516fb32dc13158afb926780718d2119172cb12a3",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "d7518681b5a334c92f76a7414664eeaf3baf9e201cd13ded5084776dac580d8b",
+  "release_digest": "40d432bcdc0965f3064f97287ecb610b10f14070e6300ba0a291f11720fb629f",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "volcengine",
+  "snapshot_id": "snap-volcengine-40d432bcdc0965f3064f9728",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

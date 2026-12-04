@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:635cbe3f88e345e580d829251bc2eff008c5a9efb94dd155f190d20bd3798f1b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentmeeting-001-8f99b02cb90b"
+      ],
+      "service_id": "tencentmeeting",
+      "type": "domain",
+      "value": "cdn.meeting.tencent.com"
+    },
+    {
+      "asset_id": "sha256:a844b1a3fe9aecb835d6ab84b8f4e80c0b2214a426217c5222897899ebb7440d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentmeeting-001-8f99b02cb90b"
+      ],
+      "service_id": "tencentmeeting",
+      "type": "domain",
+      "value": "meeting.tencent.com"
+    },
+    {
+      "asset_id": "sha256:3f95ab11efecd79e1ba7011e276f0b2e2f21636e1bf04d9e3977ebded1b4f725",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-tencentmeeting-001-8f99b02cb90b"
+      ],
+      "service_id": "tencentmeeting",
+      "type": "domain",
+      "value": "report.meeting.tencent.com"
+    }
+  ],
+  "content_digest": "efc9a532db82d58fa1e87ae6499e4300d1708a7ad6b047710373786cfc1776fb",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "8f99b02cb90bd22772e7e5b7b93793d94cf064ef417ed1a553c207621b58e4cb",
+      "domains_extracted": 3,
+      "evidence_id": "EV-tencentmeeting-001-8f99b02cb90b",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://meeting.tencent.com/",
+      "retrieved_at": "2026-12-04T03:18:06.846962+00:00",
+      "service_id": "tencentmeeting",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://meeting.tencent.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "9eb36675f4145f9e339bd5d6bd29b933ddd1b38a4377896d5ffbe2cdfb02de61",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "3007582d5d95028c4fc41eaaa7a0e1f42565b05285b580293711f683217c0a1d",
+  "release_digest": "f79a12c6cef3756924c6e74ec2bbd1251586267521deeb10f4e5f7bab9303686",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "tencentmeeting",
+  "snapshot_id": "snap-tencentmeeting-f79a12c6cef3756924c6e74e",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

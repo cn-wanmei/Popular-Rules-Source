@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:43143f18e3c947c730b9db62ed51b66087780461da6eea1d61c984480c21d55f",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-temu-001-04078cf78896"
+      ],
+      "service_id": "temu",
+      "type": "domain",
+      "value": "temu.com"
+    },
+    {
+      "asset_id": "sha256:88eaf156230dd969305640944677d13cb7b7878c940784389de7d957b56ad7a4",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-temu-001-04078cf78896"
+      ],
+      "service_id": "temu",
+      "type": "domain",
+      "value": "www.temu.com"
+    }
+  ],
+  "content_digest": "cc2ea1bf538c3be3016f7dc14cf8ec6431486b94397cd5e8dbf75e2a758b5efe",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "04078cf78896f32af505415660fa3633570898cab0feb1e5a006f9d28cd23289",
+      "domains_extracted": 2,
+      "evidence_id": "EV-temu-001-04078cf78896",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.temu.com/",
+      "retrieved_at": "1796354081990631962",
+      "service_id": "temu",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.temu.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "b62d643d45ff7de21521e398665669c1faa223deb7a6b427f60fed31090971a8",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "3b39ab18afb0698102a3c5187aa48741aeaec7c1a7fab31036f05666725d3a5b",
+  "release_digest": "17b30f98ba9ebe98558e5efb80a7ec3c93fe64e28b2fd5c63f95f3823ea34166",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "temu",
+  "snapshot_id": "snap-temu-17b30f98ba9ebe98558e5efb",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

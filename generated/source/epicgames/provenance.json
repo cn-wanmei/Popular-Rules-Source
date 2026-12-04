@@ -31,7 +31,34 @@
       "value": "www.epicgames.com"
     }
   ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
   "content_digest": "425745d7bfcab5c94c71b398002286d5b47b544199f9f81bf9f30934ffc96ed1",
+  "created_at": "2026-12-04T03:16:21.735963+00:00",
+  "domain_count": 3,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 3,
+    "previous_count": 3,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "epicgames.com",
+      "store.epicgames.com",
+      "www.epicgames.com"
+    ],
+    "unchanged_count": 3
+  },
+  "domains": [
+    "epicgames.com",
+    "store.epicgames.com",
+    "www.epicgames.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -41,7 +68,7 @@
       "evidence_id": "EV-epicgames-001-b1ce03f345ad",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "https://store.epicgames.com/",
-      "retrieved_at": "1790508610925271203",
+      "retrieved_at": "1796354081979631778",
       "service_id": "epicgames",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -51,17 +78,54 @@
     }
   ],
   "evidence_digest": "6e6023ad75f2ce60fa29a9ce143ad8c7d21cebd50abec5cea7bd5fb57278d417",
-  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 3,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "5839a37505802e78a55e153922bd113189514b76fff01c2f6638f85c7a22f254",
-  "release_digest": "f438fd86b26ddbc65fa37dfa0db0d0d244164141dce36974e122c4a0b0580ca7",
+  "previous_domain_count": 3,
+  "release_digest": "2c550d701b541f40041da8e2ff572ba9c5e7a33d233f85662a637416dc2f191c",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "d663963b9e094b9723245855d40f80ff3ff4a3cd21fe7871bafd4c27c1dab187",
   "service_id": "epicgames",
-  "snapshot_id": "snap-epicgames-f438fd86b26ddbc65fa37dfa",
+  "snapshot_content_sha256": "425745d7bfcab5c94c71b398002286d5b47b544199f9f81bf9f30934ffc96ed1",
+  "snapshot_id": "snap-epicgames-2c550d701b541f40041da8e2",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://store.epicgames.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 3,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

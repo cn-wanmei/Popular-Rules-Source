@@ -21,7 +21,32 @@
       "value": "www.fujitsu.com"
     }
   ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
   "content_digest": "7df0320fa6415aeb563cf85f165613997c774ee669081c849e8d6e48f9b1d9aa",
+  "created_at": "2026-12-04T03:16:26.027911+00:00",
+  "domain_count": 2,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 2,
+    "previous_count": 2,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "fujitsu.com",
+      "www.fujitsu.com"
+    ],
+    "unchanged_count": 2
+  },
+  "domains": [
+    "fujitsu.com",
+    "www.fujitsu.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -31,7 +56,7 @@
       "evidence_id": "EV-fujitsu-001-91c648dada90",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "https://www.fujitsu.com/",
-      "retrieved_at": "1790508426559071085",
+      "retrieved_at": "1796354081980631795",
       "service_id": "fujitsu",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -41,17 +66,54 @@
     }
   ],
   "evidence_digest": "349e653ebcc694d47a6e393e995255aaecbbf3a04a1c2a4b31919f67d9cba315",
-  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "03c60b90ad3831011c82ea2fc8f546241e0babdcc4c4eaccc3ba673bfc8e8ac7",
-  "release_digest": "ce2d7e601c70496da9f4590f5632280aec5dbe610151591e9d170f659677ce1f",
+  "previous_domain_count": 2,
+  "release_digest": "a97156f989ed0683c0ca30c2a180f3a6c282b466cfcd1cf2205b6407abbc0df6",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "073f768d82db105f5b40537ef1cb1dce86c51a0e1bcda4b0ac0b9ddd436efad5",
   "service_id": "fujitsu",
-  "snapshot_id": "snap-fujitsu-ce2d7e601c70496da9f4590f",
+  "snapshot_content_sha256": "7df0320fa6415aeb563cf85f165613997c774ee669081c849e8d6e48f9b1d9aa",
+  "snapshot_id": "snap-fujitsu-a97156f989ed0683c0ca30c2",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.fujitsu.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

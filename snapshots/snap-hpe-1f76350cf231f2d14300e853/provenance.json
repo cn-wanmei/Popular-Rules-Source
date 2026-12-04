@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:b69384cb1810108413ff3dc94bfa18f18e4c096fe11441728f8d5fe38b78fd7b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-hpe-001-107dc5657d00"
+      ],
+      "service_id": "hpe",
+      "type": "domain",
+      "value": "hpe.com"
+    },
+    {
+      "asset_id": "sha256:641af8b60581025e5651f1fdd71c2962e61a37d805b365d5e0a94030f528df38",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-hpe-001-107dc5657d00"
+      ],
+      "service_id": "hpe",
+      "type": "domain",
+      "value": "www.hpe.com"
+    }
+  ],
+  "content_digest": "62920042e7a3e8a9f12a605f40e11ebd046655a6f6ec7a814da79c00509cf7be",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "107dc5657d00869e48e8967ba722b1f3256708637689a2f75d70b9465b06c4c6",
+      "domains_extracted": 2,
+      "evidence_id": "EV-hpe-001-107dc5657d00",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://www.hpe.com/",
+      "retrieved_at": "1796354081982631828",
+      "service_id": "hpe",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://www.hpe.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "06dd9b6c28aa120a8efbd32f8e44dfae7b31dbb46a71a91cd15713cff43a130c",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "77a1ee210015c0724c3c3e6cbe386c20ea2c74e671c4af78814d0f6e7695f961",
+  "release_digest": "1f76350cf231f2d14300e853554d15a601fa9df059596655e507f11d60d33210",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "hpe",
+  "snapshot_id": "snap-hpe-1f76350cf231f2d14300e853",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
