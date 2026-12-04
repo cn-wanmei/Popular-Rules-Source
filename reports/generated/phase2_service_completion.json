@@ -4,11 +4,11 @@
     "1688": {
       "blockers": [],
       "declared_state": "production",
-      "domain_count": 1,
+      "domain_count": 2,
       "enabled": true,
       "production_activated": true,
-      "release_digest": "ee628c6e2b5eab818aa1199f25ed5c0f21657df6b499e14ad7743aeb16f237a8",
-      "snapshot_id": "snap-1688-ee628c6e2b5eab818aa1199f",
+      "release_digest": "222302f3a20ecb7c08c72ed09a2942e0ae41aa83c1a0086b47ddd9c0679ac776",
+      "snapshot_id": "snap-1688-222302f3a20ecb7c08c72ed0",
       "verified": true
     },
     "37games": {
@@ -324,11 +324,11 @@
     "azure": {
       "blockers": [],
       "declared_state": "canary",
-      "domain_count": 152,
+      "domain_count": 149,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "8369ea2810cb538f45633d8688db90e034385e250f0278373ae22dcb7ab2d583",
-      "snapshot_id": "snap-azure-8369ea2810cb538f45633d86",
+      "release_digest": "b3a73e93d99fb11dc21e4888464ecf33428bdf5185a1a077419fe8633cac1235",
+      "snapshot_id": "snap-azure-b3a73e93d99fb11dc21e4888",
       "verified": true
     },
     "baichuan": {
@@ -377,8 +377,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "0a118c6342ca5f52ee6ade656cdb2e0f976582b32a64f0fd8a28453c7c642420",
-      "snapshot_id": "snap-baidunetdisk-0a118c6342ca5f52ee6ade65",
+      "release_digest": "2030ef27118ea52d548a56679ee7246d241941355d1c56cda06926ef03a3d032",
+      "snapshot_id": "snap-baidunetdisk-2030ef27118ea52d548a5667",
       "verified": true
     },
     "baidutieba": {
@@ -497,8 +497,8 @@
       "domain_count": 1,
       "enabled": true,
       "production_activated": true,
-      "release_digest": "6eef8b8a6459171baecd19f89c4ded9f7d97e3cfc9ff9961db3c91e54cc8cdd3",
-      "snapshot_id": "snap-cainiao-6eef8b8a6459171baecd19f8",
+      "release_digest": "a8a898392298ebaa644a783ed30f4f5dc994c4245e175974ad71a3552b9293d8",
+      "snapshot_id": "snap-cainiao-a8a898392298ebaa644a783e",
       "verified": true
     },
     "cambricon": {
@@ -687,8 +687,8 @@
       "domain_count": 3,
       "enabled": true,
       "production_activated": true,
-      "release_digest": "aa37180ecad3f6f17a39446d6034fa82e93004f37919dfd68f2bec9adf238511",
-      "snapshot_id": "snap-dingding-aa37180ecad3f6f17a39446d",
+      "release_digest": "09ae1ecd000f1688f61e99a07f7c36fae8ad0dbd7c9287f8857344ec6e3a70ad",
+      "snapshot_id": "snap-dingding-09ae1ecd000f1688f61e99a0",
       "verified": true
     },
     "discord": {
@@ -717,8 +717,8 @@
       "domain_count": 4,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "e852b9f0857689de6ebefae21579b73caad5d986b75747df21ec262fa09415d6",
-      "snapshot_id": "snap-doubao-e852b9f0857689de6ebefae2",
+      "release_digest": "5396a151dcae37583b6bd5894ac59361d3946fd1556aa1aa96f3b6cd85c9c80c",
+      "snapshot_id": "snap-doubao-5396a151dcae37583b6bd589",
       "verified": true
     },
     "douyin": {
@@ -827,8 +827,8 @@
       "domain_count": 2,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "34eff0af5e7bcb578c5c9723e8c9e4a68ddf863cecf9b74ae6a863600f513c57",
-      "snapshot_id": "snap-firebase-34eff0af5e7bcb578c5c9723",
+      "release_digest": "7161fac5d50d09fc4a2605be5e66642e5b73984dfb92bb3006eabac113781aca",
+      "snapshot_id": "snap-firebase-7161fac5d50d09fc4a2605be",
       "verified": true
     },
     "fliggy": {
@@ -1107,8 +1107,8 @@
       "domain_count": 5,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "5f607dc35b8ce928cc4de9ff3cfd248fac03bb6aa6e18e1f4723a199d9a3dff6",
-      "snapshot_id": "snap-googlecloud-5f607dc35b8ce928cc4de9ff",
+      "release_digest": "b6d12a6bdc42f9c4ae1d0b741f5ea4752ae4eaff8f3256240430b1147cee8573",
+      "snapshot_id": "snap-googlecloud-b6d12a6bdc42f9c4ae1d0b74",
       "verified": true
     },
     "googledrive": {
@@ -1217,8 +1217,8 @@
       "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "07e7e6a891ed2efe973277a7a769a525c82f369b1430fcd80db6322fb02a08f6",
-      "snapshot_id": "snap-honorofkings_cn-07e7e6a891ed2efe973277a7",
+      "release_digest": "a804aed53545aac4f58d34d88537443431ba0c92a9ac3819e0a85c5e0db49d00",
+      "snapshot_id": "snap-honorofkings_cn-a804aed53545aac4f58d34d8",
       "verified": true
     },
     "honorofkings_global": {
@@ -2146,11 +2146,11 @@
     "roblox": {
       "blockers": [],
       "declared_state": "review",
-      "domain_count": 49,
+      "domain_count": 47,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "4f680f292f43efb5f081d6a91a917ba6bc4cb5fc00755a4e2e2eed33e1808771",
-      "snapshot_id": "snap-roblox-4f680f292f43efb5f081d6a9",
+      "release_digest": "7ab801cc1c6d8e5d601d02896371c06ae0a767172d0a006077d77d71320e7e28",
+      "snapshot_id": "snap-roblox-7ab801cc1c6d8e5d601d0289",
       "verified": true
     },
     "roborock": {
@@ -2421,8 +2421,8 @@
       "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "8c481aadb69b7dfa622f32e90810da4939a58524ccb089ac497c23651525f185",
-      "snapshot_id": "snap-taobao-8c481aadb69b7dfa622f32e9",
+      "release_digest": "834d549e8982036ce1438963983527791e70997603616758bac4fb8f7c29d38b",
+      "snapshot_id": "snap-taobao-834d549e8982036ce1438963",
       "verified": false
     },
     "teams": {
@@ -2458,11 +2458,11 @@
     "tencentcloud": {
       "blockers": [],
       "declared_state": "production",
-      "domain_count": 3,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": true,
-      "release_digest": "e32bd12cd10262e2d58b1114d3c81176a32c2c18350bc3f6864d464f3265feec",
-      "snapshot_id": "snap-tencentcloud-e32bd12cd10262e2d58b1114",
+      "release_digest": "e55bc8c508e839813ae20cd04f7af034fd4b76745c5ee1efc49b14b3ca57a7b8",
+      "snapshot_id": "snap-tencentcloud-e55bc8c508e839813ae20cd0",
       "verified": true
     },
     "tencentdocs": {
@@ -2481,8 +2481,8 @@
       "domain_count": 3,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "144c9349b4471f30cc8f41b619f45552bf65a0da7f8bad3ed7ab902234257764",
-      "snapshot_id": "snap-tencentmeeting-144c9349b4471f30cc8f41b6",
+      "release_digest": "19826cb5a6a9fb912f7be3fce61babf6375dbb04e220978079881c931c73b1ec",
+      "snapshot_id": "snap-tencentmeeting-19826cb5a6a9fb912f7be3fc",
       "verified": true
     },
     "tencentvideo": {
@@ -2528,11 +2528,11 @@
     "tiktok": {
       "blockers": [],
       "declared_state": "verified",
-      "domain_count": 32,
+      "domain_count": 29,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "abad8ec098d0563044b778daf38884f0d0092946a4083044145070666ae42935",
-      "snapshot_id": "snap-tiktok-abad8ec098d0563044b778da",
+      "release_digest": "d7c408670d9f72fda616937c2419e8311119b1827bdb34848a2d6748e3a934e6",
+      "snapshot_id": "snap-tiktok-d7c408670d9f72fda616937c",
       "verified": true
     },
     "tmall": {
@@ -2541,8 +2541,8 @@
       "domain_count": 8,
       "enabled": true,
       "production_activated": true,
-      "release_digest": "28dfc2667ee9156f5a0f3b24f664c6848328c5f4e7dc9d72e7d611bc7eb1a1da",
-      "snapshot_id": "snap-tmall-28dfc2667ee9156f5a0f3b24",
+      "release_digest": "17de7049e2f7bf67cb88c7859d6d071375e89173e148cbceee484925843f8a90",
+      "snapshot_id": "snap-tmall-17de7049e2f7bf67cb88c785",
       "verified": true
     },
     "tongcheng": {
@@ -2701,8 +2701,8 @@
       "domain_count": 3,
       "enabled": true,
       "production_activated": false,
-      "release_digest": "fbc5b3973ae1fef9f3ae0f27a8731809cee4ab21b330b25d67223ce324b65a2e",
-      "snapshot_id": "snap-wecom-fbc5b3973ae1fef9f3ae0f27",
+      "release_digest": "019997bd4957a3511ce1304bf965575ac063a47364c37283ecb5302335476153",
+      "snapshot_id": "snap-wecom-019997bd4957a3511ce1304b",
       "verified": true
     },
     "wegame": {

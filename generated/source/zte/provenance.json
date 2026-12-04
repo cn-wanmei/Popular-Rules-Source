@@ -21,32 +21,7 @@
       "value": "zte.com.cn"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "4b8f3f4a19a192460116efa3ffebb8a94217c5844c691ee980468b615169a140",
-  "created_at": "2026-09-27T10:04:03.617228+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [
-      "www.zte.com.cn",
-      "zte.com.cn"
-    ],
-    "added_count": 2,
-    "current_count": 2,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "www.zte.com.cn",
-    "zte.com.cn"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -67,36 +42,16 @@
   ],
   "evidence_digest": "960a6b5beeb61732b4b36e797497cfda8822d442060b2230950f7c2a465ecb54",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "d1b9c5ed0c14c1541138b3313061a3f1398c19e34375dcf10ef46b00f13cb458",
-  "previous_domain_count": 0,
   "release_digest": "95b5ec6396a3b58bdced15f105abca72ee07624ab5dd2e40b446d166dad61d4a",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "e2c0a0fe5650d24b9ae79d0c36c08bce5afc3574f8878c980086ab94e472f67d",
+  "schema": "source_provenance_v3",
   "service_id": "zte",
-  "snapshot_content_sha256": "4b8f3f4a19a192460116efa3ffebb8a94217c5844c691ee980468b615169a140",
   "snapshot_id": "snap-zte-95b5ec6396a3b58bdced15f1",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.zte.com.cn/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

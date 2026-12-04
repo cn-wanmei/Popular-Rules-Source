@@ -21,32 +21,7 @@
       "value": "itunes.apple.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "470529b3a2c5835f7a1c8e52229eb7adc4d8f0dbec0d1b07661c9b4476df3d1c",
-  "created_at": "2026-09-27T01:41:18.920461+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "apps.apple.com",
-      "itunes.apple.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "apps.apple.com",
-    "itunes.apple.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "upstream",
@@ -67,36 +42,16 @@
   ],
   "evidence_digest": "ea7990795a72e0470eeeaec75bd6467dc89153cba91d7373010fbfe7b942f7b6",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 0,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "c52d9e06773b684801205c7d7700b70c16c484a804281e16408142c14487d128",
-  "previous_domain_count": 2,
   "release_digest": "d141bbc12b271c916f41990c2edd2cc5b0b36a8e9c3064311d9541c538cdfef9",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "2a82bef21e81350bf7385ee90cf2710c63c139ceaa8ac8f6874cf7fee9ca43c6",
+  "schema": "source_provenance_v3",
   "service_id": "appstore",
-  "snapshot_content_sha256": "470529b3a2c5835f7a1c8e52229eb7adc4d8f0dbec0d1b07661c9b4476df3d1c",
   "snapshot_id": "snap-appstore-d141bbc12b271c916f41990c",
-  "source_bindings": [
-    {
-      "adapter": "upstream_rule",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.list"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "upstream"
     ],
     "official_required": false
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

@@ -21,32 +21,7 @@
       "value": "www.supermicro.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "a8fc0e1f6f542ca7cf0d43d381dbb2be94acde1e6563ac130a9076e12bd1b898",
-  "created_at": "2026-09-27T10:03:15.018517+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [
-      "supermicro.com",
-      "www.supermicro.com"
-    ],
-    "added_count": 2,
-    "current_count": 2,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "supermicro.com",
-    "www.supermicro.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -67,36 +42,16 @@
   ],
   "evidence_digest": "39092aba2151e9f39cc308b03d9a082e910cd557a65f655bfe3f774cd9032a42",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "3fc41ef135e0e637d32e175c195feda017b174fc733dea75c69520872097754b",
-  "previous_domain_count": 0,
   "release_digest": "b18020358a7546e1a200288426fe7c530add6fb4a01b8ded7a6357a3f4cf4e31",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "7f95f7ba9249c4d26571bb19b2d35b310c0dd06d450e6ef4c0ea46a8b6b92bc0",
+  "schema": "source_provenance_v3",
   "service_id": "supermicro",
-  "snapshot_content_sha256": "a8fc0e1f6f542ca7cf0d43d381dbb2be94acde1e6563ac130a9076e12bd1b898",
   "snapshot_id": "snap-supermicro-b18020358a7546e1a2002884",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.supermicro.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

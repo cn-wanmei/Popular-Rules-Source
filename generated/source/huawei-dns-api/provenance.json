@@ -271,82 +271,7 @@
       "value": "dns.tr-west-1.myhuaweicloud.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "6c7b2015cab79b490f54daeaac6043167b2e4ce5299e630cfdf178fec71a337b",
-  "created_at": "2026-12-03T03:14:05.350792+00:00",
-  "domain_count": 27,
-  "domain_diff": {
-    "added": [
-      "dns.ae-ad-1.myhuaweicloud.com",
-      "dns.af-north-1.myhuaweicloud.com",
-      "dns.af-south-1.myhuaweicloud.com",
-      "dns.ap-southeast-1.myhuaweicloud.com",
-      "dns.ap-southeast-2.myhuaweicloud.com",
-      "dns.ap-southeast-3.myhuaweicloud.com",
-      "dns.ap-southeast-4.myhuaweicloud.com",
-      "dns.ap-southeast-5.myhuaweicloud.com",
-      "dns.cn-east-2.myhuaweicloud.com",
-      "dns.cn-east-3.myhuaweicloud.com",
-      "dns.cn-east-4.myhuaweicloud.com",
-      "dns.cn-east-5.myhuaweicloud.com",
-      "dns.cn-north-1.myhuaweicloud.com",
-      "dns.cn-north-2.myhuaweicloud.com",
-      "dns.cn-north-4.myhuaweicloud.com",
-      "dns.cn-north-9.myhuaweicloud.com",
-      "dns.cn-south-1.myhuaweicloud.com",
-      "dns.cn-south-2.myhuaweicloud.com",
-      "dns.cn-southwest-2.myhuaweicloud.com",
-      "dns.la-north-2.myhuaweicloud.com",
-      "dns.la-south-2.myhuaweicloud.com",
-      "dns.me-east-1.myhuaweicloud.com",
-      "dns.my-kualalumpur-1.myhuaweicloud.com",
-      "dns.na-mexico-1.myhuaweicloud.com",
-      "dns.ru-moscow-1.myhuaweicloud.com",
-      "dns.sa-brazil-1.myhuaweicloud.com",
-      "dns.tr-west-1.myhuaweicloud.com"
-    ],
-    "added_count": 27,
-    "current_count": 27,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "dns.ae-ad-1.myhuaweicloud.com",
-    "dns.af-north-1.myhuaweicloud.com",
-    "dns.af-south-1.myhuaweicloud.com",
-    "dns.ap-southeast-1.myhuaweicloud.com",
-    "dns.ap-southeast-2.myhuaweicloud.com",
-    "dns.ap-southeast-3.myhuaweicloud.com",
-    "dns.ap-southeast-4.myhuaweicloud.com",
-    "dns.ap-southeast-5.myhuaweicloud.com",
-    "dns.cn-east-2.myhuaweicloud.com",
-    "dns.cn-east-3.myhuaweicloud.com",
-    "dns.cn-east-4.myhuaweicloud.com",
-    "dns.cn-east-5.myhuaweicloud.com",
-    "dns.cn-north-1.myhuaweicloud.com",
-    "dns.cn-north-2.myhuaweicloud.com",
-    "dns.cn-north-4.myhuaweicloud.com",
-    "dns.cn-north-9.myhuaweicloud.com",
-    "dns.cn-south-1.myhuaweicloud.com",
-    "dns.cn-south-2.myhuaweicloud.com",
-    "dns.cn-southwest-2.myhuaweicloud.com",
-    "dns.la-north-2.myhuaweicloud.com",
-    "dns.la-south-2.myhuaweicloud.com",
-    "dns.me-east-1.myhuaweicloud.com",
-    "dns.my-kualalumpur-1.myhuaweicloud.com",
-    "dns.na-mexico-1.myhuaweicloud.com",
-    "dns.ru-moscow-1.myhuaweicloud.com",
-    "dns.sa-brazil-1.myhuaweicloud.com",
-    "dns.tr-west-1.myhuaweicloud.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -384,36 +309,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 27,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "e462906973e30b1802cb2506dc1fd4341ffb07ce10845b3fd07c0bd8092459cd",
-  "previous_domain_count": 0,
   "release_digest": "72734eb5e4448467f3adceb327605cf9f425c642e6eb069795874cf0ac5e021b",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "a8ae333e88cc1634794101bdd36765a353f74d95472aea5dc40c675471c5e37d",
+  "schema": "source_provenance_v3",
   "service_id": "huawei-dns-api",
-  "snapshot_content_sha256": "6c7b2015cab79b490f54daeaac6043167b2e4ce5299e630cfdf178fec71a337b",
   "snapshot_id": "snap-huawei-dns-api-72734eb5e4448467f3adceb3",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/services/dns/v2/region/region.go"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 27,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

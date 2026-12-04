@@ -341,96 +341,7 @@
       "value": "evs.tr-west-1.myhuaweicloud.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "6f0b7dee031c2e77ebff47537d77fa4e8e4580655b0411d7a10edb56438dd428",
-  "created_at": "2026-12-03T03:13:46.816231+00:00",
-  "domain_count": 34,
-  "domain_diff": {
-    "added": [
-      "evs.ae-ad-1.myhuaweicloud.com",
-      "evs.af-north-1.myhuaweicloud.com",
-      "evs.af-south-1.myhuaweicloud.com",
-      "evs.ap-southeast-1.myhuaweicloud.com",
-      "evs.ap-southeast-2.myhuaweicloud.com",
-      "evs.ap-southeast-3.myhuaweicloud.com",
-      "evs.ap-southeast-4.myhuaweicloud.com",
-      "evs.ap-southeast-5.myhuaweicloud.com",
-      "evs.cn-east-2.myhuaweicloud.com",
-      "evs.cn-east-3.myhuaweicloud.com",
-      "evs.cn-east-4.myhuaweicloud.com",
-      "evs.cn-east-5.myhuaweicloud.com",
-      "evs.cn-north-1.myhuaweicloud.com",
-      "evs.cn-north-11.myhuaweicloud.com",
-      "evs.cn-north-12.myhuaweicloud.com",
-      "evs.cn-north-2.myhuaweicloud.com",
-      "evs.cn-north-4.myhuaweicloud.com",
-      "evs.cn-north-9.myhuaweicloud.com",
-      "evs.cn-south-1.myhuaweicloud.com",
-      "evs.cn-south-2.myhuaweicloud.com",
-      "evs.cn-south-4.myhuaweicloud.com",
-      "evs.cn-southwest-2.myhuaweicloud.com",
-      "evs.cn-southwest-3.myhuaweicloud.com",
-      "evs.eu-west-0.myhuaweicloud.com",
-      "evs.eu-west-101.myhuaweicloud.com",
-      "evs.la-north-2.myhuaweicloud.com",
-      "evs.la-south-2.myhuaweicloud.com",
-      "evs.me-east-1.myhuaweicloud.com",
-      "evs.my-kualalumpur-1.myhuaweicloud.com",
-      "evs.na-mexico-1.myhuaweicloud.com",
-      "evs.ru-moscow-1.myhuaweicloud.com",
-      "evs.ru-northwest-2.myhuaweicloud.com",
-      "evs.sa-brazil-1.myhuaweicloud.com",
-      "evs.tr-west-1.myhuaweicloud.com"
-    ],
-    "added_count": 34,
-    "current_count": 34,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "evs.ae-ad-1.myhuaweicloud.com",
-    "evs.af-north-1.myhuaweicloud.com",
-    "evs.af-south-1.myhuaweicloud.com",
-    "evs.ap-southeast-1.myhuaweicloud.com",
-    "evs.ap-southeast-2.myhuaweicloud.com",
-    "evs.ap-southeast-3.myhuaweicloud.com",
-    "evs.ap-southeast-4.myhuaweicloud.com",
-    "evs.ap-southeast-5.myhuaweicloud.com",
-    "evs.cn-east-2.myhuaweicloud.com",
-    "evs.cn-east-3.myhuaweicloud.com",
-    "evs.cn-east-4.myhuaweicloud.com",
-    "evs.cn-east-5.myhuaweicloud.com",
-    "evs.cn-north-1.myhuaweicloud.com",
-    "evs.cn-north-11.myhuaweicloud.com",
-    "evs.cn-north-12.myhuaweicloud.com",
-    "evs.cn-north-2.myhuaweicloud.com",
-    "evs.cn-north-4.myhuaweicloud.com",
-    "evs.cn-north-9.myhuaweicloud.com",
-    "evs.cn-south-1.myhuaweicloud.com",
-    "evs.cn-south-2.myhuaweicloud.com",
-    "evs.cn-south-4.myhuaweicloud.com",
-    "evs.cn-southwest-2.myhuaweicloud.com",
-    "evs.cn-southwest-3.myhuaweicloud.com",
-    "evs.eu-west-0.myhuaweicloud.com",
-    "evs.eu-west-101.myhuaweicloud.com",
-    "evs.la-north-2.myhuaweicloud.com",
-    "evs.la-south-2.myhuaweicloud.com",
-    "evs.me-east-1.myhuaweicloud.com",
-    "evs.my-kualalumpur-1.myhuaweicloud.com",
-    "evs.na-mexico-1.myhuaweicloud.com",
-    "evs.ru-moscow-1.myhuaweicloud.com",
-    "evs.ru-northwest-2.myhuaweicloud.com",
-    "evs.sa-brazil-1.myhuaweicloud.com",
-    "evs.tr-west-1.myhuaweicloud.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -468,36 +379,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 34,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "621b82aa75f7e162e2a81814f799bb25c01336b0b9eb0f3322009ab87b4b1a72",
-  "previous_domain_count": 0,
   "release_digest": "d26c2f9129995da25e72345f9664dbd2637f3c25bea49d2f6fa9075728d996f2",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "c1f840e78b088072e4e4b187d68b912e3950f70159f18e01615cad269d444e21",
+  "schema": "source_provenance_v3",
   "service_id": "huawei-evs-api",
-  "snapshot_content_sha256": "6f0b7dee031c2e77ebff47537d77fa4e8e4580655b0411d7a10edb56438dd428",
   "snapshot_id": "snap-huawei-evs-api-d26c2f9129995da25e72345f",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/services/evs/v2/region/region.go"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 34,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

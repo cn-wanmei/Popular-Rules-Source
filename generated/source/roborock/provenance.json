@@ -21,32 +21,7 @@
       "value": "www.roborock.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "98ae5ff2b447ff334d364c7d9cd31a5eac4e0a0c6b33484a2dfa2bd3d6cc32c8",
-  "created_at": "2026-12-03T03:01:53.210968+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "roborock.com",
-      "www.roborock.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "roborock.com",
-    "www.roborock.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -84,36 +59,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "31ddf790ce987f4068566b255d27b150dc92e984ce400a2a8ad94dbc5d3c2f9f",
-  "previous_domain_count": 2,
   "release_digest": "58ca0d40d74e150bc4c2ed6a4deac647f86e7c529aacc45c58f7d09b2cf4b8f5",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "30f3455207e58e5a8a34917e2832edecc00812da4a64e4b8606f6214b4d0195d",
+  "schema": "source_provenance_v3",
   "service_id": "roborock",
-  "snapshot_content_sha256": "98ae5ff2b447ff334d364c7d9cd31a5eac4e0a0c6b33484a2dfa2bd3d6cc32c8",
   "snapshot_id": "snap-roborock-58ca0d40d74e150bc4c2ed6a",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.roborock.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

@@ -21,32 +21,7 @@
       "value": "www.paloaltonetworks.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "b21a54fd091a094b1651bd900d11a3061ff8efd71995208c035e563e23128d1b",
-  "created_at": "2026-12-03T03:01:51.999050+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "paloaltonetworks.com",
-      "www.paloaltonetworks.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "paloaltonetworks.com",
-    "www.paloaltonetworks.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -84,36 +59,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "b4b1a848996f2fe06c4fc41eea1db2caa73d885c231e1813269fc61f2a0ce019",
-  "previous_domain_count": 2,
   "release_digest": "d0523f74545bb2e0d783d570222276aff01a325a97122c37da71b3ce85fd1149",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "7635520e22ad7532a8b256ecc4388c2f1c1fa889aa4dfa450e9c389a5b6bc93b",
+  "schema": "source_provenance_v3",
   "service_id": "paloalto",
-  "snapshot_content_sha256": "b21a54fd091a094b1651bd900d11a3061ff8efd71995208c035e563e23128d1b",
   "snapshot_id": "snap-paloalto-d0523f74545bb2e0d783d570",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.paloaltonetworks.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

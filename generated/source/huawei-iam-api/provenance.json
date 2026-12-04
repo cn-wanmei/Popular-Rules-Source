@@ -292,86 +292,7 @@
       "value": "iam.tr-west-1.myhuaweicloud.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "44128755281d0fd182ac8e3233ef6ccf73ad905e0b3756a9891ae8fb53870344",
-  "created_at": "2026-12-03T03:13:30.487082+00:00",
-  "domain_count": 29,
-  "domain_diff": {
-    "added": [
-      "iam.ae-ad-1.myhuaweicloud.com",
-      "iam.af-south-1.myhuaweicloud.com",
-      "iam.ap-southeast-1.myhuaweicloud.com",
-      "iam.ap-southeast-2.myhuaweicloud.com",
-      "iam.ap-southeast-3.myhuaweicloud.com",
-      "iam.ap-southeast-4.myhuaweicloud.com",
-      "iam.cn-east-2.myhuaweicloud.com",
-      "iam.cn-east-3.myhuaweicloud.com",
-      "iam.cn-east-4.myhuaweicloud.com",
-      "iam.cn-east-5.myhuaweicloud.com",
-      "iam.cn-north-1.myhuaweicloud.com",
-      "iam.cn-north-12.myhuaweicloud.com",
-      "iam.cn-north-2.myhuaweicloud.com",
-      "iam.cn-north-4.myhuaweicloud.com",
-      "iam.cn-north-9.myhuaweicloud.com",
-      "iam.cn-south-1.myhuaweicloud.com",
-      "iam.cn-south-2.myhuaweicloud.com",
-      "iam.cn-southwest-2.myhuaweicloud.com",
-      "iam.eu-west-0.myhuaweicloud.com",
-      "iam.eu-west-101.myhuaweicloud.eu",
-      "iam.la-north-2.myhuaweicloud.com",
-      "iam.la-south-2.myhuaweicloud.com",
-      "iam.me-east-1.myhuaweicloud.com",
-      "iam.my-kualalumpur-1.myhuaweicloud.com",
-      "iam.myhuaweicloud.com",
-      "iam.na-mexico-1.myhuaweicloud.com",
-      "iam.ru-moscow-1.myhuaweicloud.com",
-      "iam.sa-brazil-1.myhuaweicloud.com",
-      "iam.tr-west-1.myhuaweicloud.com"
-    ],
-    "added_count": 29,
-    "current_count": 29,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "iam.ae-ad-1.myhuaweicloud.com",
-    "iam.af-south-1.myhuaweicloud.com",
-    "iam.ap-southeast-1.myhuaweicloud.com",
-    "iam.ap-southeast-2.myhuaweicloud.com",
-    "iam.ap-southeast-3.myhuaweicloud.com",
-    "iam.ap-southeast-4.myhuaweicloud.com",
-    "iam.cn-east-2.myhuaweicloud.com",
-    "iam.cn-east-3.myhuaweicloud.com",
-    "iam.cn-east-4.myhuaweicloud.com",
-    "iam.cn-east-5.myhuaweicloud.com",
-    "iam.cn-north-1.myhuaweicloud.com",
-    "iam.cn-north-12.myhuaweicloud.com",
-    "iam.cn-north-2.myhuaweicloud.com",
-    "iam.cn-north-4.myhuaweicloud.com",
-    "iam.cn-north-9.myhuaweicloud.com",
-    "iam.cn-south-1.myhuaweicloud.com",
-    "iam.cn-south-2.myhuaweicloud.com",
-    "iam.cn-southwest-2.myhuaweicloud.com",
-    "iam.eu-west-0.myhuaweicloud.com",
-    "iam.eu-west-101.myhuaweicloud.eu",
-    "iam.la-north-2.myhuaweicloud.com",
-    "iam.la-south-2.myhuaweicloud.com",
-    "iam.me-east-1.myhuaweicloud.com",
-    "iam.my-kualalumpur-1.myhuaweicloud.com",
-    "iam.myhuaweicloud.com",
-    "iam.na-mexico-1.myhuaweicloud.com",
-    "iam.ru-moscow-1.myhuaweicloud.com",
-    "iam.sa-brazil-1.myhuaweicloud.com",
-    "iam.tr-west-1.myhuaweicloud.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -425,40 +346,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 30,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "067bcce98a8dbf436fd21acc4f16116334d31c9c49ddbae9afa1b1d8699ecef1",
-  "previous_domain_count": 0,
   "release_digest": "2bd5cec1869d2340e9a723b526b7b7a85d5bed827713a46131d255f232fe52f1",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "0ebbffc75998fe80ca14a589e8f92800ef1ac3f61ca7f3ba9a1b8f74e6f64a5e",
+  "schema": "source_provenance_v3",
   "service_id": "huawei-iam-api",
-  "snapshot_content_sha256": "44128755281d0fd182ac8e3233ef6ccf73ad905e0b3756a9891ae8fb53870344",
   "snapshot_id": "snap-huawei-iam-api-2bd5cec1869d2340e9a723b5",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/core/auth/internal/iam_endpoint.go"
-    },
-    {
-      "adapter": null,
-      "url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-go-v3/3da3be180a23bcbf8f6e668606c6ef26e76e95af/README.md"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 30,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

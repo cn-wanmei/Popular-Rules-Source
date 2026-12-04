@@ -311,90 +311,7 @@
       "value": "obs.tr-west-1.myhuaweicloud.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "14ba7e146ff01f8a60f1b6ce938ed82dd17c9d52eb35c4d2b6e5c97c7b49bfc3",
-  "created_at": "2026-12-03T03:13:39.211386+00:00",
-  "domain_count": 31,
-  "domain_diff": {
-    "added": [
-      "obs.af-north-1.myhuaweicloud.com",
-      "obs.af-south-1.myhuaweicloud.com",
-      "obs.ap-southeast-1.myhuaweicloud.com",
-      "obs.ap-southeast-2.myhuaweicloud.com",
-      "obs.ap-southeast-3.myhuaweicloud.com",
-      "obs.ap-southeast-4.myhuaweicloud.com",
-      "obs.ap-southeast-5.myhuaweicloud.com",
-      "obs.cn-east-2.myhuaweicloud.com",
-      "obs.cn-east-3.myhuaweicloud.com",
-      "obs.cn-east-4.myhuaweicloud.com",
-      "obs.cn-east-5.myhuaweicloud.com",
-      "obs.cn-north-1.myhuaweicloud.com",
-      "obs.cn-north-11.myhuaweicloud.com",
-      "obs.cn-north-12.myhuaweicloud.com",
-      "obs.cn-north-2.myhuaweicloud.com",
-      "obs.cn-north-4.myhuaweicloud.com",
-      "obs.cn-north-9.myhuaweicloud.com",
-      "obs.cn-south-1.myhuaweicloud.com",
-      "obs.cn-south-2.myhuaweicloud.com",
-      "obs.cn-south-4.myhuaweicloud.com",
-      "obs.cn-southwest-2.myhuaweicloud.com",
-      "obs.cn-southwest-3.myhuaweicloud.com",
-      "obs.eu-west-101.myhuaweicloud.eu",
-      "obs.la-north-2.myhuaweicloud.com",
-      "obs.la-south-2.myhuaweicloud.com",
-      "obs.me-east-1.myhuaweicloud.com",
-      "obs.na-mexico-1.myhuaweicloud.com",
-      "obs.ru-northwest-2.myhuaweicloud.com",
-      "obs.sa-brazil-1.myhuaweicloud.com",
-      "obs.sa-peru-1.myhuaweicloud.com",
-      "obs.tr-west-1.myhuaweicloud.com"
-    ],
-    "added_count": 31,
-    "current_count": 31,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "obs.af-north-1.myhuaweicloud.com",
-    "obs.af-south-1.myhuaweicloud.com",
-    "obs.ap-southeast-1.myhuaweicloud.com",
-    "obs.ap-southeast-2.myhuaweicloud.com",
-    "obs.ap-southeast-3.myhuaweicloud.com",
-    "obs.ap-southeast-4.myhuaweicloud.com",
-    "obs.ap-southeast-5.myhuaweicloud.com",
-    "obs.cn-east-2.myhuaweicloud.com",
-    "obs.cn-east-3.myhuaweicloud.com",
-    "obs.cn-east-4.myhuaweicloud.com",
-    "obs.cn-east-5.myhuaweicloud.com",
-    "obs.cn-north-1.myhuaweicloud.com",
-    "obs.cn-north-11.myhuaweicloud.com",
-    "obs.cn-north-12.myhuaweicloud.com",
-    "obs.cn-north-2.myhuaweicloud.com",
-    "obs.cn-north-4.myhuaweicloud.com",
-    "obs.cn-north-9.myhuaweicloud.com",
-    "obs.cn-south-1.myhuaweicloud.com",
-    "obs.cn-south-2.myhuaweicloud.com",
-    "obs.cn-south-4.myhuaweicloud.com",
-    "obs.cn-southwest-2.myhuaweicloud.com",
-    "obs.cn-southwest-3.myhuaweicloud.com",
-    "obs.eu-west-101.myhuaweicloud.eu",
-    "obs.la-north-2.myhuaweicloud.com",
-    "obs.la-south-2.myhuaweicloud.com",
-    "obs.me-east-1.myhuaweicloud.com",
-    "obs.na-mexico-1.myhuaweicloud.com",
-    "obs.ru-northwest-2.myhuaweicloud.com",
-    "obs.sa-brazil-1.myhuaweicloud.com",
-    "obs.sa-peru-1.myhuaweicloud.com",
-    "obs.tr-west-1.myhuaweicloud.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -432,36 +349,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 31,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "3d0b11e2205e7516c8da4737bba28c7f73cbfdf4f04005f9c75688ed31775c17",
-  "previous_domain_count": 0,
   "release_digest": "3f7fbe730ce09c2e919c0e6a12d066875ba2e3bd5436608ccb9f77ded4b7b002",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "3b66586bc474b3d30ea4a4c5900059f688eda73722bd2a86b91c762999375e58",
+  "schema": "source_provenance_v3",
   "service_id": "huawei-obs-api",
-  "snapshot_content_sha256": "14ba7e146ff01f8a60f1b6ce938ed82dd17c9d52eb35c4d2b6e5c97c7b49bfc3",
   "snapshot_id": "snap-huawei-obs-api-3f7fbe730ce09c2e919c0e6a",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://raw.githubusercontent.com/huaweicloud/huaweicloud-sdk-python-v3/60782999e99a6fa10b9c67d080e4c9e8733a7320/huaweicloud-sdk-obs/huaweicloudsdkobs/v1/region/obs_region.py"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 31,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

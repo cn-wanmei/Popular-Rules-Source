@@ -21,32 +21,7 @@
       "value": "deepseeksvc.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "fe8a0928038519346854c53651fdad0b23a5ca2a59d456a89b955f7f31daee6c",
-  "created_at": "2026-09-27T01:40:13.426211+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "deepseek.com",
-      "deepseeksvc.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "deepseek.com",
-    "deepseeksvc.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "upstream",
@@ -67,36 +42,16 @@
   ],
   "evidence_digest": "8472fbd6aacb22687254c4a1c4588ede0a045e5fe982600f653052344507509b",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 0,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "679fa28e918bce1dbbf0edd360d7b1d5b8c676e04ea53b8ac72090fabc0a736e",
-  "previous_domain_count": 2,
   "release_digest": "0c14562b294e2ad50feadc74e069e7f36855a0518f6c129883e40eae0fb06911",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "d3a3e86155b7dad6e6eaa71fc2466c8cb66a5ad4ed5ac9a5d5f2c11b0b24e58c",
+  "schema": "source_provenance_v3",
   "service_id": "deepseek",
-  "snapshot_content_sha256": "fe8a0928038519346854c53651fdad0b23a5ca2a59d456a89b955f7f31daee6c",
   "snapshot_id": "snap-deepseek-0c14562b294e2ad50feadc74",
-  "source_bindings": [
-    {
-      "adapter": "upstream_rule",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/deepseek.list"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "upstream"
     ],
     "official_required": false
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

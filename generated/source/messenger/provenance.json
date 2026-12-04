@@ -51,38 +51,7 @@
       "value": "www.messenger.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "0eb30681c0a93f4348772629f04d22348115fcbbd4ac0a18664271ef31d0343d",
-  "created_at": "2026-12-03T02:05:26.817968+00:00",
-  "domain_count": 5,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 5,
-    "previous_count": 5,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "fbmessenger.com",
-      "m.me",
-      "messenger.com",
-      "nbabot.net",
-      "www.messenger.com"
-    ],
-    "unchanged_count": 5
-  },
-  "domains": [
-    "fbmessenger.com",
-    "m.me",
-    "messenger.com",
-    "nbabot.net",
-    "www.messenger.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -136,41 +105,17 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "d7b7ba2a4a2b53662747b88d1cfc4cd6d4468fc91eafede852f77d0bfaebf1d3",
-  "previous_domain_count": 5,
   "release_digest": "a4d93b7302af6fca97113e29e586cef23c484fb44cec1ef4d46bf1240171d379",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "559b978dc53a5a5bd7586441435345a2da2015177f2bbb929dd2df4636aae9be",
+  "schema": "source_provenance_v3",
   "service_id": "messenger",
-  "snapshot_content_sha256": "0eb30681c0a93f4348772629f04d22348115fcbbd4ac0a18664271ef31d0343d",
   "snapshot_id": "snap-messenger-a4d93b7302af6fca97113e29",
-  "source_bindings": [
-    {
-      "adapter": "self_built",
-      "url": "https://www.messenger.com/"
-    },
-    {
-      "adapter": "upstream_rule",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/messenger.list"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official",
       "upstream"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 5,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

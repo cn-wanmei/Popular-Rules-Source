@@ -21,32 +21,7 @@
       "value": "www.mediatek.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "89344102b1d63d159652c53456d429fbbac795e61724fa0b0b390fb0b39a38b8",
-  "created_at": "2026-12-03T03:04:47.717985+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "mediatek.com",
-      "www.mediatek.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "mediatek.com",
-    "www.mediatek.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -84,36 +59,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "fb67ca48f0aaf44a009dd341bcad7f7aa06589c0dedf7ff73c51ca1a1ab9ecc2",
-  "previous_domain_count": 2,
   "release_digest": "98d3f4141a284d44120f3dfc0f22e46252ada84cd6a16ce657b075be7543535c",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "d9a8884b7237349f01f6510351f7cbf4751ba93b0a8e898e75eca3613fb46920",
+  "schema": "source_provenance_v3",
   "service_id": "mediatek",
-  "snapshot_content_sha256": "89344102b1d63d159652c53456d429fbbac795e61724fa0b0b390fb0b39a38b8",
   "snapshot_id": "snap-mediatek-98d3f4141a284d44120f3dfc",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.mediatek.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

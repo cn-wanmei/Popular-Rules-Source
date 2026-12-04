@@ -48,36 +48,7 @@
       "value": "ssh.bitbucket.org"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "db6097fda1e8b288c4b2f252c9ce976f3bbeb05670c9c24514ea5ba35ab9676a",
-  "created_at": "2026-12-03T13:49:34.969595+00:00",
-  "domain_count": 4,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 4,
-    "previous_count": 4,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "altssh.bitbucket.org",
-      "api.bitbucket.org",
-      "bitbucket.org",
-      "ssh.bitbucket.org"
-    ],
-    "unchanged_count": 4
-  },
-  "domains": [
-    "altssh.bitbucket.org",
-    "api.bitbucket.org",
-    "bitbucket.org",
-    "ssh.bitbucket.org"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -163,48 +134,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 11,
-  "official_source_count": 4,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "500c1ba72c1711df13a9d52b3a5860e82715ce19ecc2858ff36ba6be04054551",
-  "previous_domain_count": 4,
   "release_digest": "f3d0b2749d0044a7e0f95111412c38932da77a66a974d0b492d87212bfd35706",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "452426cb61590fc508b5f4dfde37fed4c3ac18cf602f37b437bc12630da08c82",
+  "schema": "source_provenance_v3",
   "service_id": "bitbucket",
-  "snapshot_content_sha256": "db6097fda1e8b288c4b2f252c9ce976f3bbeb05670c9c24514ea5ba35ab9676a",
   "snapshot_id": "snap-bitbucket-f3d0b2749d0044a7e0f95111",
-  "source_bindings": [
-    {
-      "adapter": "official_web",
-      "url": "https://bitbucket.org/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://developer.atlassian.com/cloud/bitbucket/changelog/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://support.atlassian.com/bitbucket-cloud/docs/what-are-the-bitbucket-cloud-ip-addresses-i-should-use-to-configure-my-corporate-firewall/"
-    }
-  ],
-  "source_count": 4,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 11,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

@@ -21,32 +21,7 @@
       "value": "www.ea.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "f166ab43000ab70e2a5512a994aa313adce9e54ba08f5460d1b3124e99e4f792",
-  "created_at": "2026-09-27T11:31:40.356767+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [
-      "ea.com",
-      "www.ea.com"
-    ],
-    "added_count": 2,
-    "current_count": 2,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "ea.com",
-    "www.ea.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -67,36 +42,16 @@
   ],
   "evidence_digest": "fc7f99fcb1bca374f11fffcb8e05562b23f21589438843aa7b3926f30c7ae489",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "dfb4106687c27f25ae989d1a70cb9baf48e5cfb204e71f88cf5812cb4a407748",
-  "previous_domain_count": 0,
   "release_digest": "e0d2eb677f682743dd48cf3ddf744f21ad540e69007b37e89e9ba32d93ac4713",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "bb1db8991c49cb18af7b095058e69c70363a6735fa1102e26a1e2eb42f8f72bd",
+  "schema": "source_provenance_v3",
   "service_id": "ea",
-  "snapshot_content_sha256": "f166ab43000ab70e2a5512a994aa313adce9e54ba08f5460d1b3124e99e4f792",
   "snapshot_id": "snap-ea-e0d2eb677f682743dd48cf3d",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.ea.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

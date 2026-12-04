@@ -121,52 +121,7 @@
       "value": "status.alibabacloud.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "b35d38a44b2feef82aec6fe7b46ce7096ab380fab0bb3d94674ac54933192860",
-  "created_at": "2026-09-27T01:41:25.169419+00:00",
-  "domain_count": 12,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 12,
-    "previous_count": 12,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "account-cn.alibabacloud.com",
-      "alibabacloud.co.in",
-      "alibabacloud.com",
-      "alibabacloud.com.au",
-      "alibabacloud.com.hk",
-      "alibabacloud.com.my",
-      "alibabacloud.com.sg",
-      "alibabacloud.com.tw",
-      "alicloud.com",
-      "api.alibabacloud.com",
-      "cn.alibabacloud.com",
-      "status.alibabacloud.com"
-    ],
-    "unchanged_count": 12
-  },
-  "domains": [
-    "account-cn.alibabacloud.com",
-    "alibabacloud.co.in",
-    "alibabacloud.com",
-    "alibabacloud.com.au",
-    "alibabacloud.com.hk",
-    "alibabacloud.com.my",
-    "alibabacloud.com.sg",
-    "alibabacloud.com.tw",
-    "alicloud.com",
-    "api.alibabacloud.com",
-    "cn.alibabacloud.com",
-    "status.alibabacloud.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "upstream",
@@ -187,36 +142,16 @@
   ],
   "evidence_digest": "e83a1ac708e9ae0095ffb66e845c5310dd8ef5511495b378b5fbb5bed92d75ac",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 0,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "679fa28e918bce1dbbf0edd360d7b1d5b8c676e04ea53b8ac72090fabc0a736e",
-  "previous_domain_count": 12,
   "release_digest": "c121379a018839c4e2c1ad91f04b0815d732c5a90bacf7f0cd74ce026f466a37",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "4ae863ecc340d6e8871ed27937b89ef859fb64c8142a2425a6f4aa127f6bfff7",
+  "schema": "source_provenance_v3",
   "service_id": "alibabacloud",
-  "snapshot_content_sha256": "b35d38a44b2feef82aec6fe7b46ce7096ab380fab0bb3d94674ac54933192860",
   "snapshot_id": "snap-alibabacloud-c121379a018839c4e2c1ad91",
-  "source_bindings": [
-    {
-      "adapter": "upstream_rule",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibabacloud.list"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "upstream"
     ],
     "official_required": false
-  },
-  "trusted_extracted": 12,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

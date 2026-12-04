@@ -31,34 +31,7 @@
       "value": "www.npmjs.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "bf582bd490ec1422aa9b99e0c1ec38741578479746cb2c9a9cdb30ae97a20ad3",
-  "created_at": "2026-12-03T13:49:13.376918+00:00",
-  "domain_count": 3,
-  "domain_diff": {
-    "added": [
-      "npmjs.com",
-      "registry.npmjs.org",
-      "www.npmjs.com"
-    ],
-    "added_count": 3,
-    "current_count": 3,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "npmjs.com",
-    "registry.npmjs.org",
-    "www.npmjs.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -128,44 +101,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 3,
-  "official_source_count": 3,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "ddd5e7e1e99dcf9f985be6a36ab1eeccce13ccba4546b062b5877868ee3094c7",
-  "previous_domain_count": 0,
   "release_digest": "8701e29e750bfc0a71c8b00828f956f0d8e72b77166167636d10f3c5facfd981",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "4fe6dad36009148b97d94bc707616200c32d421857e562d2bff4990f7c8184f3",
+  "schema": "source_provenance_v3",
   "service_id": "npm",
-  "snapshot_content_sha256": "bf582bd490ec1422aa9b99e0c1ec38741578479746cb2c9a9cdb30ae97a20ad3",
   "snapshot_id": "snap-npm-8701e29e750bfc0a71c8b008",
-  "source_bindings": [
-    {
-      "adapter": "official_web",
-      "url": "https://docs.npmjs.com/about-npm/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://docs.npmjs.com/using-npm/registry.html/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://registry.npmjs.org/"
-    }
-  ],
-  "source_count": 3,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 3,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

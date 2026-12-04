@@ -171,62 +171,7 @@
       "value": "video.qq.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "ec349aad951edd0b3cca859f77991910491e694979104700b3ff20628ea87ab4",
-  "created_at": "2026-09-26T12:18:43.865162+00:00",
-  "domain_count": 17,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 17,
-    "previous_count": 17,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "00713915daab0be43def5c338c02c80b.dlied1.cdntips.net",
-      "17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net",
-      "apd-pcdnvodstat.teg.tencent-cloud.net",
-      "dldir1.qq.com",
-      "iacc.qq.com",
-      "ins-eeww7kom.ias.tencent-cloud.net",
-      "ios.video.mpush.qq.com",
-      "pgdt.gtimg.cn",
-      "rdelivery.qq.com",
-      "ts.qq.com",
-      "v.qq.com",
-      "v.smtcdns.com",
-      "v.streaming.qq.com",
-      "video-public-1258344701.shiply-cdn.qq.com",
-      "video-search-1258344701.shiply-cdn.qq.com",
-      "video-vip-1258344701.shiply-cdn.qq.com",
-      "video.qq.com"
-    ],
-    "unchanged_count": 17
-  },
-  "domains": [
-    "00713915daab0be43def5c338c02c80b.dlied1.cdntips.net",
-    "17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net",
-    "apd-pcdnvodstat.teg.tencent-cloud.net",
-    "dldir1.qq.com",
-    "iacc.qq.com",
-    "ins-eeww7kom.ias.tencent-cloud.net",
-    "ios.video.mpush.qq.com",
-    "pgdt.gtimg.cn",
-    "rdelivery.qq.com",
-    "ts.qq.com",
-    "v.qq.com",
-    "v.smtcdns.com",
-    "v.streaming.qq.com",
-    "video-public-1258344701.shiply-cdn.qq.com",
-    "video-search-1258344701.shiply-cdn.qq.com",
-    "video-vip-1258344701.shiply-cdn.qq.com",
-    "video.qq.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "upstream",
@@ -247,36 +192,16 @@
   ],
   "evidence_digest": "f0990d266636753f48fbeb43244d5ce53027de9001e69f902a6290103d13dceb",
   "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 0,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "679fa28e918bce1dbbf0edd360d7b1d5b8c676e04ea53b8ac72090fabc0a736e",
-  "previous_domain_count": 17,
   "release_digest": "0bbc97349dbece8ea2628b3f4816848736b78f76ec0d25a1941e649da17d2e4e",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "48ac502ee134de5f8e3bff4719010a9974cce1fed9366e01b5f0de4714b3f724",
+  "schema": "source_provenance_v3",
   "service_id": "tencentvideo",
-  "snapshot_content_sha256": "ec349aad951edd0b3cca859f77991910491e694979104700b3ff20628ea87ab4",
   "snapshot_id": "snap-tencentvideo-0bbc97349dbece8ea2628b3f",
-  "source_bindings": [
-    {
-      "adapter": "upstream_rule",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TencentVideo/TencentVideo.list"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "upstream"
     ],
     "official_required": false
-  },
-  "trusted_extracted": 19,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

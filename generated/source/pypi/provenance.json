@@ -41,34 +41,7 @@
       "value": "pypi.org"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "542480aa4213f3e47f55b0b9dbc3f59cd75bf15d83610961b5618a0df8d46b0b",
-  "created_at": "2026-12-03T13:48:55.375679+00:00",
-  "domain_count": 3,
-  "domain_diff": {
-    "added": [
-      "docs.pypi.org",
-      "files.pythonhosted.org",
-      "pypi.org"
-    ],
-    "added_count": 3,
-    "current_count": 3,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "docs.pypi.org",
-    "files.pythonhosted.org",
-    "pypi.org"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -170,52 +143,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 13,
-  "official_source_count": 5,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "bf97c22be6b6a7b26cd45c20eff93b74643c43a92188dc89dbffe97b074890f3",
-  "previous_domain_count": 0,
   "release_digest": "2af7ae662a45e35c3557057b7f8c79acd4d3b2e11a72408367b1a4be2c86b5cb",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "674dbe8ca7786b3d8c9c476de9487c339ff029b8039c4bfd8aaa23d6e1d93b66",
+  "schema": "source_provenance_v3",
   "service_id": "pypi",
-  "snapshot_content_sha256": "542480aa4213f3e47f55b0b9dbc3f59cd75bf15d83610961b5618a0df8d46b0b",
   "snapshot_id": "snap-pypi-2af7ae662a45e35c3557057b",
-  "source_bindings": [
-    {
-      "adapter": "official_web",
-      "url": "https://pypi.org/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://docs.pypi.org/api/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://docs.pypi.org/api/index-api/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://blog.pypi.org/posts/2026-09-08-file-hosting-errors/"
-    },
-    {
-      "adapter": "official_web",
-      "url": "https://blog.pypi.org/posts/2026-10-14-dev-docs-move-to-dev-pypi-org/"
-    }
-  ],
-  "source_count": 5,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 13,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }
