@@ -33,6 +33,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install -r requirements.lock
+      # The script bootstraps the repository root before importing source_engine.
       - name: Restore Collection-consumed views from exact Durable Release
         run: python scripts/materialize_durable_source_views.py
       - name: Generate Source lifecycle status
