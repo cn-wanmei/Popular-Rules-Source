@@ -177,7 +177,12 @@ def resolve_service_matrix(
             raise ValueError("explicit services input produced an empty service matrix")
         return explicit, "selective"
 
-    if event_name == "push" and before_sha and before_sha != ZERO_SHA:
+    if event_name == "push":
+        if not before_sha or before_sha == ZERO_SHA:
+            raise ValueError(
+                "push event is missing a valid before SHA; refusing to fall back "
+                "to the default processing batch"
+            )
         if previous_services is None:
             raise ValueError("previous P1/P2 service mapping is required for push-diff planning")
         changed_wave = changed_service_ids(previous_services, current_services)
@@ -195,8 +200,15 @@ def resolve_service_matrix(
             if changed_config:
                 return selected, "push_changed_service_config"
             return selected, "push_changed_p1_p2_services"
+        raise ValueError(
+            "push event contains no service-scoped P1/P2 or Source configuration change; "
+            "refusing to fall back to the default processing batch"
+        )
 
-    return default_services, "default_processing_batch"
+    if event_name == "workflow_dispatch":
+        return default_services, "default_processing_batch"
+
+    raise ValueError(f"unsupported Durable Source Bridge event: {event_name!r}")
 
 
 def _load_yaml_mapping(path: Path, *, key: str | None = None) -> dict[str, Any]:

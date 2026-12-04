@@ -49,6 +49,7 @@ def _sealed_fixture(root: Path) -> dict:
     _write_json(root / "releases" / service / snapshot_id / "release.json", release)
     item = {
         "status": "PERSISTED",
+        "source_ref": "a" * 40,
         "snapshot_id": snapshot_id,
         "release_path": f"releases/{service}/{snapshot_id}/release.json",
         "expected_sha256": domains_sha,
@@ -117,3 +118,14 @@ def test_durable_view_returns_none_for_unpersisted_service(tmp_path: Path) -> No
 
 def test_durable_view_returns_none_without_a_seal(tmp_path: Path) -> None:
     assert load_durable_snapshot_manifest("example", tmp_path) is None
+
+
+def test_durable_view_fails_closed_when_service_source_ref_drifts(tmp_path: Path) -> None:
+    _sealed_fixture(tmp_path)
+    path = tmp_path / "reports" / "durable-bridge" / "latest.json"
+    report = json.loads(path.read_text(encoding="utf-8"))
+    report["services"]["example"]["source_ref"] = "b" * 40
+    _write_json(path, report)
+
+    with pytest.raises(RuntimeError, match="source_ref differs from Durable Bridge persistence_commit"):
+        load_durable_snapshot_manifest("example", tmp_path)

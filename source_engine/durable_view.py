@@ -79,6 +79,8 @@ def load_durable_snapshot_manifest(
         return None
     if not isinstance(item, dict) or item.get("status") != "PERSISTED":
         return None
+    if str(item.get("source_ref") or "") != persistence_commit:
+        raise RuntimeError(f"{service_id}: service source_ref differs from Durable Bridge persistence_commit")
 
     snapshot_id = str(item.get("snapshot_id") or "")
     if not snapshot_id or PurePosixPath(snapshot_id).name != snapshot_id or snapshot_id in {".", ".."}:
