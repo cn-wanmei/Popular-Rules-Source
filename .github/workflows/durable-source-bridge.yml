@@ -18,6 +18,9 @@ on:
       - "tests/**"
       # Planner-only changes must not start a release run by themselves.
       - "source_engine/bridge_matrix.py"
+      # Status/ref-sealing utilities do not generate service snapshots.
+      - "scripts/durable_bridge_status_seal.py"
+      - "scripts/source_collection_registration.py"
   workflow_dispatch:
     inputs:
       services:
