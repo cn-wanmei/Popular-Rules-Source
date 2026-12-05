@@ -502,6 +502,11 @@ services:
     enabled: true
     reason: p1_p2_huawei_cloud_api_endpoint_discovery
     last_transition: '2026-11-13'
+  mi-account:
+    state: review
+    enabled: true
+    reason: p1_xiaomi_account_independent_service_discovery
+    last_transition: '2026-12-05'
   mi-cloud:
     state: review
     enabled: true
