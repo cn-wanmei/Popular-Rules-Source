@@ -11,30 +11,7 @@
       "value": "wenku.baidu.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "5710f9aa899f49d44ca2256a82722665f23c835d9635401f8ddbf879958ee627",
-  "created_at": "2026-12-04T03:15:56.920430+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "wenku.baidu.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "wenku.baidu.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -44,7 +21,7 @@
       "evidence_id": "EV-baiduwenku-001-b2445130981b",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "https://wenku.baidu.com/",
-      "retrieved_at": "1796354081977631745",
+      "retrieved_at": "1790508560984717177",
       "service_id": "baiduwenku",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -54,54 +31,17 @@
     }
   ],
   "evidence_digest": "aa39c90bc62745272f4819cf81782191fe5a7ed258fc49d5bcf1e7090551b2af",
-  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
-  "generator_inputs": {
-    "code_inputs": {
-      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
-      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
-      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
-      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
-      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
-      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
-      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
-      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
-      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
-      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
-    },
-    "config_inputs": {
-      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
-    }
-  },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
+  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
   "policy_digest": "ce3be5a9950ad6a52e7bb0b7c721da2adebfd21c7e9fd704dbcdb781b9de233e",
-  "previous_domain_count": 1,
-  "release_digest": "1892134d227e1b54d306af94cf33ab339a5f44526b4f6fccb02adb32e24cdab3",
+  "release_digest": "57c72c17e64bf2eacf87141de79125609051cbaeb91ea12d0c35d62ae4e2f30f",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "22048c85cc518df11f5cfc90b391077f8ce825ea846f348c546b02a957703681",
+  "schema": "source_provenance_v3",
   "service_id": "baiduwenku",
-  "snapshot_content_sha256": "5710f9aa899f49d44ca2256a82722665f23c835d9635401f8ddbf879958ee627",
-  "snapshot_id": "snap-baiduwenku-1892134d227e1b54d306af94",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://wenku.baidu.com/"
-    }
-  ],
-  "source_count": 1,
+  "snapshot_id": "snap-baiduwenku-57c72c17e64bf2eacf87141d",
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 1,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

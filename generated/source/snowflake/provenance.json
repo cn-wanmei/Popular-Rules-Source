@@ -21,32 +21,7 @@
       "value": "www.snowflake.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "d93b12855f0fa139e596f9c81ad671e02aeb2c026182595b8ff2fd51d15c5275",
-  "created_at": "2026-12-04T03:17:53.066119+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "snowflake.com",
-      "www.snowflake.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "snowflake.com",
-    "www.snowflake.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -56,7 +31,7 @@
       "evidence_id": "EV-snowflake-001-a742fa509d08",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "https://www.snowflake.com/",
-      "retrieved_at": "1796354081989631945",
+      "retrieved_at": "1790497170900459396",
       "service_id": "snowflake",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -66,54 +41,17 @@
     }
   ],
   "evidence_digest": "359989f2b77f3cf130dbb761efbfbe35b215747d35e1a7d3d2ef621875d7b332",
-  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
-  "generator_inputs": {
-    "code_inputs": {
-      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
-      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
-      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
-      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
-      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
-      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
-      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
-      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
-      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
-      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
-    },
-    "config_inputs": {
-      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
-    }
-  },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
+  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
   "policy_digest": "fbd6f91ffb2fe55d024ee8555ac116ca1ae42248efa8700810157a6daa262958",
-  "previous_domain_count": 2,
-  "release_digest": "1eb3500b0ae57473260841d9a774f0b4940c43d9419e225778eacf01b6973d50",
+  "release_digest": "5e58fc10ac5e533519bfa88cc59893e1c2a0cf385ad7bb12f9885c1ae7ad614c",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "25daa3fa20a68a55dcb069c70dbac6c23714726a96445343f8e0b8bb2f1586ad",
+  "schema": "source_provenance_v3",
   "service_id": "snowflake",
-  "snapshot_content_sha256": "d93b12855f0fa139e596f9c81ad671e02aeb2c026182595b8ff2fd51d15c5275",
-  "snapshot_id": "snap-snowflake-1eb3500b0ae57473260841d9",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.snowflake.com/"
-    }
-  ],
-  "source_count": 1,
+  "snapshot_id": "snap-snowflake-5e58fc10ac5e533519bfa88c",
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

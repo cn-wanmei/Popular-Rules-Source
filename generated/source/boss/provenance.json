@@ -21,32 +21,7 @@
       "value": "zhipin.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "179e0b65ff0eced3be78071cbba080216c3f8248a40781b18bb6ae0ad77eaff1",
-  "created_at": "2026-12-04T03:16:00.745104+00:00",
-  "domain_count": 2,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 2,
-    "previous_count": 2,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "www.zhipin.com",
-      "zhipin.com"
-    ],
-    "unchanged_count": 2
-  },
-  "domains": [
-    "www.zhipin.com",
-    "zhipin.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -56,7 +31,7 @@
       "evidence_id": "EV-boss-001-7ba5886d2c38",
       "parser_version": "self-built-rule-v1",
       "resolved_url": "self_built://self_built/boss/domains.list",
-      "retrieved_at": "1796354081978631761",
+      "retrieved_at": "1790503293158596484",
       "service_id": "boss",
       "source_method": "self_built",
       "source_type": "self_built",
@@ -66,54 +41,17 @@
     }
   ],
   "evidence_digest": "8e6ab71be2c29c7dad66303af3e54ecac26be3d9c32fd37432929e60a373b247",
-  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
-  "generator_inputs": {
-    "code_inputs": {
-      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
-      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
-      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
-      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
-      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
-      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
-      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
-      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
-      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
-      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
-    },
-    "config_inputs": {
-      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
-    }
-  },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
+  "generator_digest": "68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8",
   "policy_digest": "262230cbde0a9913b41f0dd7a371e2acd88aeb02a29aedde53f8a777fc759650",
-  "previous_domain_count": 2,
-  "release_digest": "9dac94676eb95dc319325d8b3f68dd9d13f94e2406a98f562f66ecbf5dd3cbc9",
+  "release_digest": "b8731077f1f1142b7d25a49dba64754602f5831d37a2fd864771be536b8875ec",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "fe8c465d9b1273e1c11f122906ef6076b99b9c6e40d48342a8f5f8e0631a9665",
+  "schema": "source_provenance_v3",
   "service_id": "boss",
-  "snapshot_content_sha256": "179e0b65ff0eced3be78071cbba080216c3f8248a40781b18bb6ae0ad77eaff1",
-  "snapshot_id": "snap-boss-9dac94676eb95dc319325d8b",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.zhipin.com/"
-    }
-  ],
-  "source_count": 1,
+  "snapshot_id": "snap-boss-b8731077f1f1142b7d25a49d",
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

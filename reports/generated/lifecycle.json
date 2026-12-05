@@ -1993,6 +1993,18 @@
       "snapshot_id": "snap-mgtv-ffd1b433e2f0ebb7e775204b",
       "state": "review"
     },
+    "mi-account": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "mi-cloud": {
       "content_digest": "97c89cbd54189c7127ddcf737025c954a890e239f99f58fedb11a6ec18d7a97d",
       "domain_count": 1,

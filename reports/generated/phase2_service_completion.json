@@ -1661,6 +1661,18 @@
       "snapshot_id": "snap-mgtv-ffd1b433e2f0ebb7e775204b",
       "verified": true
     },
+    "mi-account": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "mi-cloud": {
       "blockers": [],
       "declared_state": "review",

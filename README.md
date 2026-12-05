@@ -244,8 +244,8 @@ Popular-Rules-Icon
 <!-- SOURCE_STATUS:START -->
 ### Source lifecycle (summary)
 
-- **Services tracked:** 292
-- **By state:** CANARY=8, PRODUCTION=7, REVIEW=256, VERIFIED=21
+- **Services tracked:** 293
+- **By state:** CANARY=8, PRODUCTION=7, REVIEW=257, VERIFIED=21
 - **Release BLOCKED:** 0
 
 > Per-service rows: [`reports/generated/lifecycle.json`](reports/generated/lifecycle.json)  
