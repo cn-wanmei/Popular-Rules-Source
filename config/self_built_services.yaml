@@ -584,6 +584,20 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: self_built_official_wave
+  mi-account:
+    display_name: Mi Account
+    ecosystem: xiaomi
+    mode: official_web
+    official_sources:
+    - https://account.xiaomi.com/helpcenter/faq/en_US/01.guide/02.login/faq-1
+    - https://static.account.xiaomi.com/html/agreement/user/en_US.html
+    allowed_host_exact:
+    - account.xiaomi.com
+    - id.mi.com
+    - www.account.xiaomi.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: self_built_official_wave
   mi-cloud:
     display_name: Mi Cloud
     ecosystem: xiaomi
