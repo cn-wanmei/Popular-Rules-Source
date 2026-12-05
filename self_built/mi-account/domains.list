@@ -1,0 +1,13 @@
+# Self-built candidate rule asset
+# service_id: mi-account
+# provider: xiaomi
+# evidence_mode: official_web
+# status: CANDIDATE
+# Xiaomi's account manual identifies id.mi.com as the browser sign-in host.
+# Xiaomi's account agreement links www.account.xiaomi.com for account deletion.
+# Keep Mi Account distinct from Mi Cloud (i.mi.com) and Mi Home (home.mi.com).
+# No wildcard is allowed; only the exact official account hosts below are included.
+# Candidate only: lifecycle remains review; Collection Handoff is therefore ineligible.
+DOMAIN,account.xiaomi.com
+DOMAIN,id.mi.com
+DOMAIN,www.account.xiaomi.com
