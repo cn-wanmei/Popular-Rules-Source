@@ -34,7 +34,7 @@ def test_mi_account_is_an_independent_xiaomi_service() -> None:
     assert lifecycle["mi-account"]["enabled"] is True
     assert wave["mi-account"]["exact"] == EXPECTED_HOSTS
     assert wave["mi-account"]["phase"] == "P1"
-    assert "mi-account" in completion["priority_waves"]["p1"]
+    assert "mi-account" in completion["verified_priority_wave"]["p1"]
 
     # The service uses the default official_web adapter; do not edit the global
     # adapter map, which would trigger an unscoped bridge matrix.
