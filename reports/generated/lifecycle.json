@@ -1994,15 +1994,15 @@
       "state": "review"
     },
     "mi-account": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "88ac98010d92eb5a81ac9879c95b86030631206a8b34d25fe78e2d1f023c7909",
+      "domain_count": 3,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "f9a93e4d9b4b8cb5f26365c149439c3e1edb87e63e97cb142b1ee1ea339fe0ad",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "1117c35d89fcb0604649fa5e28f87eb37f516cb8cbf18dffd528153595b0c3e9",
+      "release_digest": "c917eb73d17784467a090458ae1e63056ec466a418fe2083f0bf1c62e03e6a73",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-mi-account-c917eb73d17784467a090458",
       "state": "review"
     },
     "mi-cloud": {

@@ -1662,16 +1662,14 @@
       "verified": true
     },
     "mi-account": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 3,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "c917eb73d17784467a090458ae1e63056ec466a418fe2083f0bf1c62e03e6a73",
+      "snapshot_id": "snap-mi-account-c917eb73d17784467a090458",
+      "verified": true
     },
     "mi-cloud": {
       "blockers": [],
