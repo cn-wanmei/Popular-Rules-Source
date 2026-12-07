@@ -4,7 +4,7 @@
       "asset_id": "sha256:73fd174fc3a53fc9e87e37328ea0ed08dc4bbfa7229e3187eba935d43ab92e34",
       "classification": "service",
       "evidence_ids": [
-        "EV-npm-001-f5a0464cf5a8"
+        "EV-npm-001-18aa58d1f60f"
       ],
       "service_id": "npm",
       "type": "domain",
@@ -24,24 +24,51 @@
       "asset_id": "sha256:ef10daa94b66482a34db8c7396be853af2c9ad994a9b1c2c10c72daf3e76d1b2",
       "classification": "service",
       "evidence_ids": [
-        "EV-npm-001-f5a0464cf5a8"
+        "EV-npm-001-18aa58d1f60f"
       ],
       "service_id": "npm",
       "type": "domain",
       "value": "www.npmjs.com"
     }
   ],
-  "content_digest": "bf582bd490ec1422aa9b99e0c1ec38741578479746cb2c9a9cdb30ae97a20ad3",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "86f498511d0e11e4f9cb5c16839556a2914e98577673a607d5c861f270aa6ece",
+  "created_at": "2026-12-07T11:40:54.835819+00:00",
+  "domain_count": 3,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 3,
+    "previous_count": 3,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "npmjs.com",
+      "registry.npmjs.org",
+      "www.npmjs.com"
+    ],
+    "unchanged_count": 3
+  },
+  "domains": [
+    "npmjs.com",
+    "registry.npmjs.org",
+    "www.npmjs.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "f5a0464cf5a8696c0d9b9437069ecb6e8cdec039f0010a344b135ff492fa6cd3",
+      "content_hash": "18aa58d1f60f5d273648cb52b9f5b02e48ca623b14e37a971ca43471e6566c32",
       "domains_extracted": 2,
-      "evidence_id": "EV-npm-001-f5a0464cf5a8",
+      "evidence_id": "EV-npm-001-18aa58d1f60f",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://docs.npmjs.com/about-npm/",
-      "retrieved_at": "2026-12-03T13:49:12.993216+00:00",
+      "retrieved_at": "2026-12-07T11:40:54.529228+00:00",
       "service_id": "npm",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -57,7 +84,7 @@
       "evidence_id": "EV-npm-002-878647164114",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://docs.npmjs.com/using-npm/registry.html/",
-      "retrieved_at": "2026-12-03T13:49:13.170313+00:00",
+      "retrieved_at": "2026-12-07T11:40:54.695034+00:00",
       "service_id": "npm",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -73,7 +100,7 @@
       "evidence_id": "EV-npm-003-44136fa355b3",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://registry.npmjs.org/",
-      "retrieved_at": "2026-12-03T13:49:13.292442+00:00",
+      "retrieved_at": "2026-12-07T11:40:54.786849+00:00",
       "service_id": "npm",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -82,7 +109,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "2eb15acdb98ec63821bac6c1e54f232d787ed494c1073ac057514545cc961163",
+  "evidence_digest": "67368fdd39c1c8d3cdb39b25ca57e254044aa4175762565aaa72fa28cdb21750",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -101,16 +128,44 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 3,
+  "official_source_count": 3,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "ddd5e7e1e99dcf9f985be6a36ab1eeccce13ccba4546b062b5877868ee3094c7",
-  "release_digest": "8701e29e750bfc0a71c8b00828f956f0d8e72b77166167636d10f3c5facfd981",
+  "previous_domain_count": 3,
+  "release_digest": "467d28593ac92a9c1af45f9f00fb4d8c01d57349e9e1665f58c91fdb590ecf2f",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "4fe6dad36009148b97d94bc707616200c32d421857e562d2bff4990f7c8184f3",
   "service_id": "npm",
-  "snapshot_id": "snap-npm-8701e29e750bfc0a71c8b008",
+  "snapshot_content_sha256": "86f498511d0e11e4f9cb5c16839556a2914e98577673a607d5c861f270aa6ece",
+  "snapshot_id": "snap-npm-467d28593ac92a9c1af45f9f",
+  "source_bindings": [
+    {
+      "adapter": "official_web",
+      "url": "https://docs.npmjs.com/about-npm/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://docs.npmjs.com/using-npm/registry.html/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://registry.npmjs.org/"
+    }
+  ],
+  "source_count": 3,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 3,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
