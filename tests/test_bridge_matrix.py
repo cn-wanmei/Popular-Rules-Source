@@ -74,10 +74,54 @@ def test_manual_selective_input_is_deduplicated_and_preserves_order() -> None:
         previous_services=None,
         current_services={},
         default_batch=DEFAULT_BATCH,
+        current_service_definitions={
+            "huawei-iam-api": {},
+            "huawei-ecs-api": {},
+            "existing-a": {},
+            "existing-b": {},
+        },
     )
 
     assert services == ["huawei-iam-api", "huawei-ecs-api"]
     assert mode == "selective"
+
+
+def test_manual_selective_input_rejects_unknown_service_ids() -> None:
+    with pytest.raises(ValueError, match="unknown service ids"):
+        resolve_service_matrix(
+            services_input="known-service,unknown-service",
+            event_name="workflow_dispatch",
+            before_sha="",
+            previous_services=None,
+            current_services={},
+            default_batch=DEFAULT_BATCH,
+            current_service_definitions={"known-service": {}},
+        )
+
+
+def test_manual_selective_input_requires_service_catalog_for_allowlist_validation() -> None:
+    with pytest.raises(ValueError, match="requires config/services.yaml"):
+        resolve_service_matrix(
+            services_input="known-service",
+            event_name="workflow_dispatch",
+            before_sha="",
+            previous_services=None,
+            current_services={},
+            default_batch=DEFAULT_BATCH,
+        )
+
+
+def test_default_batch_rejects_unknown_service_ids_when_catalog_is_available() -> None:
+    with pytest.raises(ValueError, match="default_processing_batch contains unknown service ids"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="workflow_dispatch",
+            before_sha="",
+            previous_services=None,
+            current_services={},
+            default_batch=["known-service", "unknown-service"],
+            current_service_definitions={"known-service": {}},
+        )
 
 
 @pytest.mark.parametrize("value", ["", "default", "batch", "all-batch", "all"])
