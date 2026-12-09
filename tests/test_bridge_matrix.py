@@ -146,10 +146,12 @@ def test_default_mode_keeps_existing_default_batch(value: str) -> None:
 def test_push_selects_only_changed_service_definitions() -> None:
     stable_wave = {"existing": {"exact": ["stable.example"]}}
     previous_registry = {
+        **{service_id: {"official_sources": []} for service_id in DEFAULT_BATCH},
         "unchanged": {"official_sources": ["https://unchanged.example/"]},
         "modified": {"official_sources": ["https://before.example/"]},
     }
     current_registry = {
+        **{service_id: {"official_sources": []} for service_id in DEFAULT_BATCH},
         "unchanged": {"official_sources": ["https://unchanged.example/"]},
         "modified": {"official_sources": ["https://after.example/"]},
         "bitbucket": {"official_sources": ["https://bitbucket.org/"]},
@@ -164,10 +166,7 @@ def test_push_selects_only_changed_service_definitions() -> None:
         default_batch=DEFAULT_BATCH,
         changed_paths=["config/services.yaml"],
         previous_service_definitions=previous_registry,
-        current_service_definitions={
-            **{service_id: {} for service_id in DEFAULT_BATCH},
-            **current_registry,
-        },
+        current_service_definitions=current_registry,
     )
 
     assert services == ["modified", "bitbucket"]
