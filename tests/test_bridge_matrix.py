@@ -74,10 +74,57 @@ def test_manual_selective_input_is_deduplicated_and_preserves_order() -> None:
         previous_services=None,
         current_services={},
         default_batch=DEFAULT_BATCH,
+        current_service_definitions={
+            "huawei-iam-api": {},
+            "huawei-ecs-api": {},
+            "existing-a": {},
+            "existing-b": {},
+        },
     )
 
     assert services == ["huawei-iam-api", "huawei-ecs-api"]
     assert mode == "selective"
+
+
+def test_manual_selective_input_rejects_unknown_service_ids() -> None:
+    with pytest.raises(ValueError, match="unknown service ids"):
+        resolve_service_matrix(
+            services_input="known-service,unknown-service",
+            event_name="workflow_dispatch",
+            before_sha="",
+            previous_services=None,
+            current_services={},
+            default_batch=DEFAULT_BATCH,
+            current_service_definitions={
+                **{service_id: {} for service_id in DEFAULT_BATCH},
+                "known-service": {},
+            },
+        )
+
+
+def test_manual_selective_input_requires_service_catalog_for_allowlist_validation() -> None:
+    with pytest.raises(ValueError, match="requires config/services.yaml"):
+        resolve_service_matrix(
+            services_input="known-service",
+            event_name="workflow_dispatch",
+            before_sha="",
+            previous_services=None,
+            current_services={},
+            default_batch=DEFAULT_BATCH,
+        )
+
+
+def test_default_batch_rejects_unknown_service_ids_when_catalog_is_available() -> None:
+    with pytest.raises(ValueError, match="default_processing_batch contains unknown service ids"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="workflow_dispatch",
+            before_sha="",
+            previous_services=None,
+            current_services={},
+            default_batch=["known-service", "unknown-service"],
+            current_service_definitions={"known-service": {}},
+        )
 
 
 @pytest.mark.parametrize("value", ["", "default", "batch", "all-batch", "all"])
@@ -99,10 +146,12 @@ def test_default_mode_keeps_existing_default_batch(value: str) -> None:
 def test_push_selects_only_changed_service_definitions() -> None:
     stable_wave = {"existing": {"exact": ["stable.example"]}}
     previous_registry = {
+        **{service_id: {"official_sources": []} for service_id in DEFAULT_BATCH},
         "unchanged": {"official_sources": ["https://unchanged.example/"]},
         "modified": {"official_sources": ["https://before.example/"]},
     }
     current_registry = {
+        **{service_id: {"official_sources": []} for service_id in DEFAULT_BATCH},
         "unchanged": {"official_sources": ["https://unchanged.example/"]},
         "modified": {"official_sources": ["https://after.example/"]},
         "bitbucket": {"official_sources": ["https://bitbucket.org/"]},
@@ -136,7 +185,11 @@ def test_push_selects_service_from_self_built_asset_path() -> None:
         current_services=stable_wave,
         default_batch=DEFAULT_BATCH,
         changed_paths=["self_built/npm/domains.list"],
-        current_service_definitions=current_registry,
+        current_service_definitions={
+            **{service_id: {} for service_id in DEFAULT_BATCH},
+            "existing": {},
+            **current_registry,
+        },
     )
 
     assert services == ["npm"]
@@ -171,7 +224,26 @@ def test_push_service_definition_removal_fails_closed() -> None:
             default_batch=DEFAULT_BATCH,
             changed_paths=["config/services.yaml"],
             previous_service_definitions={"retiring": {"official_sources": []}},
-            current_service_definitions={},
+            current_service_definitions={
+                service_id: {} for service_id in DEFAULT_BATCH
+            },
+        )
+
+
+def test_push_selected_wave_service_must_exist_in_service_catalog() -> None:
+    stable = {"stable": {"exact": ["stable.example"]}}
+    changed = {"new-wave-service": {"exact": ["new.example"]}}
+    service_catalog = {service_id: {} for service_id in DEFAULT_BATCH}
+
+    with pytest.raises(ValueError, match="push-selected-services contains unknown service ids"):
+        resolve_service_matrix(
+            services_input="",
+            event_name="push",
+            before_sha=BEFORE_SHA,
+            previous_services=stable,
+            current_services=changed,
+            default_batch=DEFAULT_BATCH,
+            current_service_definitions=service_catalog,
         )
 
 
