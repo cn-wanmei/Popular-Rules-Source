@@ -31,6 +31,22 @@ def _deduplicate(values: Sequence[str]) -> list[str]:
     return ordered
 
 
+def _validate_service_ids(
+    service_ids: Sequence[str],
+    service_definitions: Mapping[str, Any] | None,
+    *,
+    source: str,
+) -> None:
+    """Fail closed when a requested batch references unknown service IDs."""
+    if service_definitions is None:
+        raise ValueError(
+            f"{source} requires config/services.yaml for service allowlist validation"
+        )
+    unknown = sorted(set(service_ids) - set(service_definitions))
+    if unknown:
+        raise ValueError(f"{source} contains unknown service ids: {unknown}")
+
+
 def parse_wave_services(document_text: str, *, source: str = "P1/P2 wave") -> dict[str, Any]:
     document = yaml.safe_load(document_text) or {}
     services = document.get("services") if isinstance(document, dict) else None
@@ -167,6 +183,12 @@ def resolve_service_matrix(
     default_services = _deduplicate(default_batch)
     if not default_services:
         raise ValueError("default_processing_batch missing or empty in durable_release_policy.yaml")
+    if current_service_definitions is not None:
+        _validate_service_ids(
+            default_services,
+            current_service_definitions,
+            source="default_processing_batch",
+        )
 
     raw = (services_input or "").strip()
     if raw:
@@ -175,6 +197,11 @@ def resolve_service_matrix(
         explicit = _deduplicate(re.split(r"[,;\s]+", raw))
         if not explicit:
             raise ValueError("explicit services input produced an empty service matrix")
+        _validate_service_ids(
+            explicit,
+            current_service_definitions,
+            source="workflow_dispatch.services",
+        )
         return explicit, "selective"
 
     if event_name == "push":
@@ -194,6 +221,12 @@ def resolve_service_matrix(
             current_self_built_services=current_self_built_services,
         )
         selected = _deduplicate([*changed_wave, *changed_config])
+        if selected and current_service_definitions is not None:
+            _validate_service_ids(
+                selected,
+                current_service_definitions,
+                source="push-selected-services",
+            )
         if selected:
             if changed_wave and changed_config:
                 return selected, "push_changed_p1_p2_and_service_config"
