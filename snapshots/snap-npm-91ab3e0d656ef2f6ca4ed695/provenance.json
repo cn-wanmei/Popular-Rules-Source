@@ -1,0 +1,116 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:73fd174fc3a53fc9e87e37328ea0ed08dc4bbfa7229e3187eba935d43ab92e34",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-npm-001-b0cc5e82cfdd"
+      ],
+      "service_id": "npm",
+      "type": "domain",
+      "value": "npmjs.com"
+    },
+    {
+      "asset_id": "sha256:5044fed8c2e64f620dd1c3769dab53a57642d9d086269f366cfb6749216588e5",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-npm-003-44136fa355b3"
+      ],
+      "service_id": "npm",
+      "type": "domain",
+      "value": "registry.npmjs.org"
+    },
+    {
+      "asset_id": "sha256:ef10daa94b66482a34db8c7396be853af2c9ad994a9b1c2c10c72daf3e76d1b2",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-npm-001-b0cc5e82cfdd"
+      ],
+      "service_id": "npm",
+      "type": "domain",
+      "value": "www.npmjs.com"
+    }
+  ],
+  "content_digest": "f82c760f67f02068fcbe09e0abfef07db9c4d994f0438dcf5ea8267e5908221d",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "b0cc5e82cfdd819389aadfe5ff5de3b7359ee46899c0572bb95bd0fba38efb60",
+      "domains_extracted": 2,
+      "evidence_id": "EV-npm-001-b0cc5e82cfdd",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://docs.npmjs.com/about-npm/",
+      "retrieved_at": "2026-12-08T13:20:45.822170+00:00",
+      "service_id": "npm",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://docs.npmjs.com/about-npm/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "87864716411474a11892062c2b2def0446cc38583f4269b42fd7b3e099cd7ef0",
+      "domains_extracted": 0,
+      "evidence_id": "EV-npm-002-878647164114",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://docs.npmjs.com/using-npm/registry.html/",
+      "retrieved_at": "2026-12-08T13:20:46.003959+00:00",
+      "service_id": "npm",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://docs.npmjs.com/using-npm/registry.html/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "domains_extracted": 1,
+      "evidence_id": "EV-npm-003-44136fa355b3",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://registry.npmjs.org/",
+      "retrieved_at": "2026-12-08T13:20:46.091123+00:00",
+      "service_id": "npm",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://registry.npmjs.org/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "0b512dd3f22b76af2091162b62237c6cbcc0657d18623fea697dd83441f86163",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "ddd5e7e1e99dcf9f985be6a36ab1eeccce13ccba4546b062b5877868ee3094c7",
+  "release_digest": "91ab3e0d656ef2f6ca4ed695f36884b827d479dc1291ebc81cefaef3af329560",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "npm",
+  "snapshot_id": "snap-npm-91ab3e0d656ef2f6ca4ed695",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

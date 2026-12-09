@@ -4,7 +4,7 @@
       "asset_id": "sha256:279fbda702de2497d6dac7be4843c61b927efd0e8892d65b456c5533c101fe8a",
       "classification": "service",
       "evidence_ids": [
-        "EV-googlecloud-001-77fab6d9802b"
+        "EV-googlecloud-001-ddeadbec1832"
       ],
       "service_id": "googlecloud",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:6adcf5c334cb08749105849b99af4237fe6179f7e083fd648eb8fbfc01267018",
       "classification": "service",
       "evidence_ids": [
-        "EV-googlecloud-001-77fab6d9802b"
+        "EV-googlecloud-001-ddeadbec1832"
       ],
       "service_id": "googlecloud",
       "type": "domain",
@@ -24,7 +24,7 @@
       "asset_id": "sha256:57d2571fca0135cc25537faa2357fb7d7b9dd34059f0167e1aff2bd229e98928",
       "classification": "service",
       "evidence_ids": [
-        "EV-googlecloud-001-77fab6d9802b"
+        "EV-googlecloud-001-ddeadbec1832"
       ],
       "service_id": "googlecloud",
       "type": "domain",
@@ -34,7 +34,7 @@
       "asset_id": "sha256:7e81766e198765e6e154a7d3ab662448d84f0e58a2be2886e55154568522408a",
       "classification": "service",
       "evidence_ids": [
-        "EV-googlecloud-001-77fab6d9802b"
+        "EV-googlecloud-001-ddeadbec1832"
       ],
       "service_id": "googlecloud",
       "type": "domain",
@@ -44,7 +44,7 @@
       "asset_id": "sha256:eaeda10bb075c322277e18a7fc64e743903d4d64154a5fdfdd0032fba9833a09",
       "classification": "service",
       "evidence_ids": [
-        "EV-googlecloud-001-77fab6d9802b"
+        "EV-googlecloud-001-ddeadbec1832"
       ],
       "service_id": "googlecloud",
       "type": "domain",
@@ -56,8 +56,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "6217a6b23505bc9b376ba349cf99b71e6948b14733a9c888018353df7817c3a1",
-  "created_at": "2026-12-07T11:40:15.917947+00:00",
+  "content_digest": "eb4255c5e5a41cb569ecd73c54023884fd0f94531b3ef30063575bf4bcbb2d45",
+  "created_at": "2026-12-08T13:20:06.626483+00:00",
   "domain_count": 5,
   "domain_diff": {
     "added": [],
@@ -87,12 +87,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "77fab6d9802bc3c276d725e9e4f540ece44a1bbd18361df7d41835558a5b8e2f",
+      "content_hash": "ddeadbec1832318efa4672fd7b5a5bc24e3dabf13fb17be6ea41528a60a3573f",
       "domains_extracted": 5,
-      "evidence_id": "EV-googlecloud-001-77fab6d9802b",
+      "evidence_id": "EV-googlecloud-001-ddeadbec1832",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://cloud.google.com/",
-      "retrieved_at": "2026-12-07T11:40:15.746902+00:00",
+      "retrieved_at": "2026-12-08T13:20:06.452197+00:00",
       "service_id": "googlecloud",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -101,7 +101,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "aa23bac2c18091d17f4e1ab4bfa1000876d4ab0cccaa1770e4d42157887d44d0",
+  "evidence_digest": "86bf1531bc0ba45479795cb228ec55aa3ef6a76accf9c32c8fcbfac01ffd8435",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -127,15 +127,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "7596136202ec2861d0da515eecf34c9acc223b20cb22474878a84bc856021ce6",
   "previous_domain_count": 5,
-  "release_digest": "53dcacc52e62a8dea729b785ea3b0c6248212b3ce83846c423c69c8574297f7e",
+  "release_digest": "50bde1c71823b758fde0c8291743721563801d137607e641316d497deb1cfad7",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "f601c5f1163cf538d09044a9a2cdb040fabfca219e54465db81d1f055f5cf673",
   "service_id": "googlecloud",
-  "snapshot_content_sha256": "6217a6b23505bc9b376ba349cf99b71e6948b14733a9c888018353df7817c3a1",
-  "snapshot_id": "snap-googlecloud-53dcacc52e62a8dea729b785",
+  "snapshot_content_sha256": "eb4255c5e5a41cb569ecd73c54023884fd0f94531b3ef30063575bf4bcbb2d45",
+  "snapshot_id": "snap-googlecloud-50bde1c71823b758fde0c829",
   "source_bindings": [
     {
       "adapter": null,
