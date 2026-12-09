@@ -4,7 +4,7 @@
       "asset_id": "sha256:5e435303f3eacccb171f6c15d11cbee4d9ac6a64a83084385d63788747f2d59b",
       "classification": "service",
       "evidence_ids": [
-        "EV-tencentcloud-001-3136fe32d5d7"
+        "EV-tencentcloud-001-0b24ef0f3157"
       ],
       "service_id": "tencentcloud",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:f8b2105bbea1f97e120c09a64ff0077681234b99ee8491537ff99567948861ec",
       "classification": "service",
       "evidence_ids": [
-        "EV-tencentcloud-001-3136fe32d5d7"
+        "EV-tencentcloud-001-0b24ef0f3157"
       ],
       "service_id": "tencentcloud",
       "type": "domain",
@@ -24,7 +24,7 @@
       "asset_id": "sha256:6e2ac25a4905230806f3e67c0c5ae76ab8170f73840f2898684ae8f79ca93661",
       "classification": "service",
       "evidence_ids": [
-        "EV-tencentcloud-001-3136fe32d5d7"
+        "EV-tencentcloud-001-0b24ef0f3157"
       ],
       "service_id": "tencentcloud",
       "type": "domain",
@@ -36,8 +36,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "111ae608b00d23e19ff0518f7c50237101bfda0522ed7624a26157d9d992edb6",
-  "created_at": "2026-12-08T13:21:16.286377+00:00",
+  "content_digest": "fe4e49e5663a5e84c80639ab21d4c18029f7805de49ab82b6fb207225eb5afe5",
+  "created_at": "2026-12-09T15:00:37.913547+00:00",
   "domain_count": 3,
   "domain_diff": {
     "added": [],
@@ -63,12 +63,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "3136fe32d5d7dcfeb5f182452c8a5548d67e7ad1fcc316ca7dcc36cbf66bfe34",
+      "content_hash": "0b24ef0f31573bf3742811d8ea363de1cda2e090d1eab287a8773b853d5d01d1",
       "domains_extracted": 3,
-      "evidence_id": "EV-tencentcloud-001-3136fe32d5d7",
+      "evidence_id": "EV-tencentcloud-001-0b24ef0f3157",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://cloud.tencent.com/document/api",
-      "retrieved_at": "2026-12-08T13:21:16.056160+00:00",
+      "retrieved_at": "2026-12-09T15:00:37.530065+00:00",
       "service_id": "tencentcloud",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -77,7 +77,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "5e4100aaf61a64e505cc3a246e9fbafba6a3666de1ab8f6e004d760cacae2c95",
+  "evidence_digest": "98db10ddf1aff9b21ef8d789e14af2d5e43ac2920c0dad5b059a436c95c7bf00",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -103,15 +103,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "58510f5c59ea5fddf470ff6d169b6fa0444c14a843e0409cd341c80c486546a4",
   "previous_domain_count": 3,
-  "release_digest": "f1858252d5c2cb1be92e620e0b46b7fc70922e75614d7196b2ecccb7b2350756",
+  "release_digest": "2df2cceefa7b73f4f4eaf467182bd8279ad7061c6a735a504eea06a695f04150",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "03ca4ac7093884c42f7f5ad5859a4f18b9ae27d9054fd793eba5e5098200edd4",
   "service_id": "tencentcloud",
-  "snapshot_content_sha256": "111ae608b00d23e19ff0518f7c50237101bfda0522ed7624a26157d9d992edb6",
-  "snapshot_id": "snap-tencentcloud-f1858252d5c2cb1be92e620e",
+  "snapshot_content_sha256": "fe4e49e5663a5e84c80639ab21d4c18029f7805de49ab82b6fb207225eb5afe5",
+  "snapshot_id": "snap-tencentcloud-2df2cceefa7b73f4f4eaf467",
   "source_bindings": [
     {
       "adapter": null,
