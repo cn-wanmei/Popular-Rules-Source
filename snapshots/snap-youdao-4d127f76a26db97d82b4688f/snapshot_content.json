@@ -1,0 +1,27 @@
+{
+  "content_digest": "6c0ba3742915762c3b856136e65ad31d322c1b0ac9b9f4c2988dd340dda9a363",
+  "domains": [
+    "ai.youdao.com",
+    "baoku.youdao.com",
+    "c.youdao.com",
+    "dsp.youdao.com",
+    "f.youdao.com",
+    "hr.youdao.com",
+    "ir.youdao.com",
+    "ke.youdao.com",
+    "lobsterai.youdao.com",
+    "school.youdao.com",
+    "shared.youdao.com",
+    "smart.youdao.com",
+    "tongdao.youdao.com",
+    "www.youdao.com",
+    "zhihui.youdao.com",
+    "zy-llm.youdao.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "youdao",
+  "source_hashes": [
+    "b560300a1eedd6d50b706b220ae99415e9273c27c8144a02747d669968357b88"
+  ]
+}
