@@ -4,7 +4,7 @@
       "asset_id": "sha256:b87fc8669272d2845504755947f45d4b26ad396d35407f771508630903be0bcc",
       "classification": "service",
       "evidence_ids": [
-        "EV-wecom-001-a7c578765b72"
+        "EV-wecom-001-a3ebf4863f58"
       ],
       "service_id": "wecom",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:3e014e68b0a16fe652217fffee45433fdf9855c78738e7bf59d0ef694ccd25b1",
       "classification": "service",
       "evidence_ids": [
-        "EV-wecom-001-a7c578765b72"
+        "EV-wecom-001-a3ebf4863f58"
       ],
       "service_id": "wecom",
       "type": "domain",
@@ -24,7 +24,7 @@
       "asset_id": "sha256:d52ca5ea44d04688413f0597b0c85e7ea12d5701f9d2f2fa8f197145d34baf3b",
       "classification": "service",
       "evidence_ids": [
-        "EV-wecom-001-a7c578765b72"
+        "EV-wecom-001-a3ebf4863f58"
       ],
       "service_id": "wecom",
       "type": "domain",
@@ -36,8 +36,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "a77d38215fb13ae04bfa02e3bc5d2e2f7ef7c285f71187c3ad028ca6bfdf45ef",
-  "created_at": "2026-12-09T15:00:54.044877+00:00",
+  "content_digest": "063a70ad7dad24da133b1a5dd3a5f7fc2061386b569254f84fab7efa7a16d451",
+  "created_at": "2026-12-10T16:59:37.968406+00:00",
   "domain_count": 3,
   "domain_diff": {
     "added": [],
@@ -63,12 +63,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "a7c578765b728f1a5f230ce02638c0bd685f7a9a2f099cf01abe13207726313f",
+      "content_hash": "a3ebf4863f586db591e93e84ec6c4529a59bcb01cca5f44a9295001d10e6951c",
       "domains_extracted": 3,
-      "evidence_id": "EV-wecom-001-a7c578765b72",
+      "evidence_id": "EV-wecom-001-a3ebf4863f58",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://work.weixin.qq.com/",
-      "retrieved_at": "2026-12-09T15:00:53.961439+00:00",
+      "retrieved_at": "2026-12-10T16:59:37.880043+00:00",
       "service_id": "wecom",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -77,7 +77,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "5de226a85b639c2d395d1fb49719890427cc70b21f17898a49484295f6584b97",
+  "evidence_digest": "0966bf20077accbe6e6424cb564216a5503d281fdec89f9130a41c9d64554d73",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -103,15 +103,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "51a04f36f18976eba941cbb423e1a5cadab83d2e184e9a9ed0af3eb6f4daea45",
   "previous_domain_count": 3,
-  "release_digest": "d466b2fde17626b765cdb559158a75ab04b9cb3188d6e3361f96ba9883f23d06",
+  "release_digest": "47be3ade953e4ec031a54b74a493bb3e85fd8d0712992e28a40a5664d9286894",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "2df8ad4f9c476cf05ffa62dd1d3f55c01c02e39cc47e479d852fc5167486a2b2",
   "service_id": "wecom",
-  "snapshot_content_sha256": "a77d38215fb13ae04bfa02e3bc5d2e2f7ef7c285f71187c3ad028ca6bfdf45ef",
-  "snapshot_id": "snap-wecom-d466b2fde17626b765cdb559",
+  "snapshot_content_sha256": "063a70ad7dad24da133b1a5dd3a5f7fc2061386b569254f84fab7efa7a16d451",
+  "snapshot_id": "snap-wecom-47be3ade953e4ec031a54b74",
   "source_bindings": [
     {
       "adapter": null,
