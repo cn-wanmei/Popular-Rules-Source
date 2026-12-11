@@ -51,6 +51,44 @@ def load_manifest_domains(provenance: dict[str, Any], domains_path: Path) -> lis
     return file_domains
 
 
+def validate_snapshot_projection(
+    provenance: dict[str, Any],
+    snapshot_manifest: dict[str, Any],
+) -> None:
+    """Require source_provenance_v3 to match its source_snapshot_v2 manifest."""
+    if not isinstance(provenance, dict) or provenance.get("service_id") != "messenger":
+        raise ValueError("Messenger provenance has an invalid service identity")
+    if not isinstance(snapshot_manifest, dict) or snapshot_manifest.get("service_id") != "messenger":
+        raise ValueError("Messenger snapshot manifest has an invalid service identity")
+
+    shared_fields = (
+        "service_id",
+        "snapshot_id",
+        "content_digest",
+        "evidence_digest",
+        "policy_digest",
+        "generator_digest",
+        "release_digest",
+        "release_identity_version",
+    )
+    for field in shared_fields:
+        if provenance.get(field) != snapshot_manifest.get(field):
+            raise ValueError(f"Messenger provenance/snapshot manifest mismatch for {field}")
+
+    for field in ("assets", "evidence", "source_policy"):
+        if provenance.get(field) != snapshot_manifest.get(field):
+            raise ValueError(f"Messenger provenance/snapshot manifest mismatch for {field}")
+
+    projected_domains = _domain_assets(provenance)
+    manifest_domains = sorted({
+        str(value).strip().lower()
+        for value in (snapshot_manifest.get("domains") or [])
+        if str(value).strip()
+    })
+    if projected_domains != manifest_domains:
+        raise ValueError("Messenger provenance assets and snapshot manifest domains disagree")
+
+
 def load_previous_domains(repo_root: Path) -> list[str]:
     """Read domains.txt and require exact agreement with provenance assets."""
     directory = repo_root / "generated" / "source" / "messenger"
