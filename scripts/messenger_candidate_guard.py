@@ -61,6 +61,11 @@ def validate_snapshot_projection(
     if not isinstance(snapshot_manifest, dict) or snapshot_manifest.get("service_id") != "messenger":
         raise ValueError("Messenger snapshot manifest has an invalid service identity")
 
+    if provenance.get("schema") != "source_provenance_v3":
+        raise ValueError("Messenger provenance schema is not source_provenance_v3")
+    if snapshot_manifest.get("schema") != "source_snapshot_v2":
+        raise ValueError("Messenger snapshot manifest schema is not source_snapshot_v2")
+
     shared_fields = (
         "service_id",
         "snapshot_id",
