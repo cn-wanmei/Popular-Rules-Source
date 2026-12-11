@@ -1458,10 +1458,10 @@ services:
     reason: subtree_wave_2026-09-27
     last_transition: '2026-09-27'
   bitbucket:
-    state: review
+    state: verified
     enabled: true
-    reason: p0_independent_official_source_discovery_issue_203
-    last_transition: '2026-12-03'
+    reason: independent_official_evidence_qualification_2026-12-12
+    last_transition: '2026-12-12'
   npm:
     state: review
     enabled: true
