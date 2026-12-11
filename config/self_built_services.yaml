@@ -2601,15 +2601,3 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: p2_amazon_meta_service_tree
-  quest:
-    display_name: Meta Quest
-    ecosystem: meta
-    mode: official_web
-    official_sources:
-    - https://www.meta.com/technologies/
-    - https://www.meta.com/help/quest/
-    allowed_host_exact: []
-    upstream_binding: null
-    current_state: review
-    source_of_truth: p2_amazon_meta_service_tree
-    candidate_disposition: device_platform_no_independent_web_service_proven
