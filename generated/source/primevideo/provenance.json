@@ -12,30 +12,7 @@
       "value": "www.primevideo.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "74899679b417aacc964ef467b8a3b5e743b85fed3364735b0bd95e6701069ac6",
-  "created_at": "2026-12-11T21:04:22.318178+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "www.primevideo.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "www.primevideo.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -89,40 +66,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "a7ba61161964dc6d6b62339c5191a4110ed9e6a0c60b44c39ddb731d4eff63bf",
-  "previous_domain_count": 1,
   "release_digest": "4e7ec8d4c64378800d51422c7cc6e880d63b1e4bb46ac80bf76287687614eaba",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "310a813a6f296035f8a772ee5ad1ff464ef51e17d0e01fa66f87ad298245f84c",
+  "schema": "source_provenance_v3",
   "service_id": "primevideo",
-  "snapshot_content_sha256": "74899679b417aacc964ef467b8a3b5e743b85fed3364735b0bd95e6701069ac6",
   "snapshot_id": "snap-primevideo-4e7ec8d4c64378800d51422c",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.primevideo.com/"
-    },
-    {
-      "adapter": null,
-      "url": "https://www.primevideo.com/help/"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

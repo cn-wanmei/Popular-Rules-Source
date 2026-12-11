@@ -35,34 +35,7 @@
       "value": "www.twitch.tv"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "49b1c66cec060a14d2d8df4aa61eefbd7a38e5dcd4c962f70beedd599580e7ed",
-  "created_at": "2026-12-11T21:03:51.343913+00:00",
-  "domain_count": 3,
-  "domain_diff": {
-    "added": [
-      "help.twitch.tv",
-      "twitch.tv",
-      "www.twitch.tv"
-    ],
-    "added_count": 3,
-    "current_count": 3,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "help.twitch.tv",
-    "twitch.tv",
-    "www.twitch.tv"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -132,44 +105,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 7,
-  "official_source_count": 3,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "b0956c7876016e98993267005ad225a0c7a766632dc8699a004b298cdc20c389",
-  "previous_domain_count": 0,
   "release_digest": "fadb0acd43ad234247758dbf46b75f14ee4e78b7657c1755a7fd8f1a46dd5a1b",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "b4da82e0b3f02eb934c327150e1b37fbf0150f97a266654883b5eb7aeff0106d",
+  "schema": "source_provenance_v3",
   "service_id": "twitch",
-  "snapshot_content_sha256": "49b1c66cec060a14d2d8df4aa61eefbd7a38e5dcd4c962f70beedd599580e7ed",
   "snapshot_id": "snap-twitch-fadb0acd43ad234247758dbf",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.twitch.tv/p/en/about/"
-    },
-    {
-      "adapter": null,
-      "url": "https://www.twitch.tv/p/en/terms-of-service/"
-    },
-    {
-      "adapter": null,
-      "url": "https://help.twitch.tv/s/article/how-twitch-contacts-you?language=en_US"
-    }
-  ],
-  "source_count": 3,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 7,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

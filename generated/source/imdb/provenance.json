@@ -12,30 +12,7 @@
       "value": "www.imdb.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "1ff01ac3bc14001c6fb0c958fd6733c77bb1c351803fe2f07f09ff88bd7bc59c",
-  "created_at": "2026-12-11T21:04:17.266123+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "www.imdb.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "www.imdb.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -89,40 +66,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "fc4456842b50d641f4d1d5e68a7fea425115f2d73303dec6949f8f1a6e95294b",
-  "previous_domain_count": 1,
   "release_digest": "1515006e07935409aad781333bbd897936384a3b7a1a323496753f43ce1902ae",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "dadc3285ec6f9115ad2562a67e73458301d647d95ea7461d0c1432a404c387c1",
+  "schema": "source_provenance_v3",
   "service_id": "imdb",
-  "snapshot_content_sha256": "1ff01ac3bc14001c6fb0c958fd6733c77bb1c351803fe2f07f09ff88bd7bc59c",
   "snapshot_id": "snap-imdb-1515006e07935409aad78133",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.imdb.com/"
-    },
-    {
-      "adapter": null,
-      "url": "https://www.imdb.com/pressroom/about/"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

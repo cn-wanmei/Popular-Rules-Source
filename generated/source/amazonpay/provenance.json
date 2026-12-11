@@ -11,30 +11,7 @@
       "value": "pay.amazon.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "b1d57e734445f3ac96a92cb56aa22716255920e5819fc8452f691b7fd81a3fc7",
-  "created_at": "2026-12-11T21:03:57.094285+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [
-      "pay.amazon.com"
-    ],
-    "added_count": 1,
-    "current_count": 1,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "pay.amazon.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -72,36 +49,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "055814fa01db765f611f00f838dbb8eee8b589142f4ffd25e4dbecf02facd03a",
-  "previous_domain_count": 0,
   "release_digest": "cd2830d1e3ae7df0072ae07bb9e30958a7a4500a25d8f5868da5e80cbc4d3cac",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "72c5ec82f9568b7857f07e726cc92a158d9537bd6cc478e095da763bc98d13e4",
+  "schema": "source_provenance_v3",
   "service_id": "amazonpay",
-  "snapshot_content_sha256": "b1d57e734445f3ac96a92cb56aa22716255920e5819fc8452f691b7fd81a3fc7",
   "snapshot_id": "snap-amazonpay-cd2830d1e3ae7df0072ae07b",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://pay.amazon.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 1,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

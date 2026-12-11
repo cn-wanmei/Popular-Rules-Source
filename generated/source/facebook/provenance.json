@@ -12,30 +12,7 @@
       "value": "www.facebook.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "38bf57e89a546b53c643e43ef1cbf20d662871d7790717adfbbf555553552bb3",
-  "created_at": "2026-12-11T21:04:23.640919+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "www.facebook.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "www.facebook.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -89,40 +66,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "7e7e776c81d29b87c0afe26944407e01f738e2e333dbdc642db6c5b6cfc4a5c0",
-  "previous_domain_count": 1,
   "release_digest": "3177d1b9061c477d61538b8d4e38822d635ce4fd955bbd2ecb1f05983775c284",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "a0fadedfae8eef40bc29f0c0f41fe77a0124c37e74300edf9ecfd7b10f1cce00",
+  "schema": "source_provenance_v3",
   "service_id": "facebook",
-  "snapshot_content_sha256": "38bf57e89a546b53c643e43ef1cbf20d662871d7790717adfbbf555553552bb3",
   "snapshot_id": "snap-facebook-3177d1b9061c477d61538b8d",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.meta.com/facebook-app/"
-    },
-    {
-      "adapter": null,
-      "url": "https://www.facebook.com/"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

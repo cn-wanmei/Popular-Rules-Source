@@ -12,30 +12,7 @@
       "value": "horizon.meta.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "af02e0a527f9e1687c28bbb03795c2e1c3d7a8cc03838d2e0fc7be76be5c38a9",
-  "created_at": "2026-12-11T21:04:39.123435+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "horizon.meta.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "horizon.meta.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -89,40 +66,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 2,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "323dc695ce34dbb9f46123d221d64e6d449080eeb3aa819c1b586e91ca5cb1e6",
-  "previous_domain_count": 1,
   "release_digest": "1b9763881811209362fb95f23cc06406524827e4848e4f9d703cbcd68fd643b9",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "515c94c7436180ff7284052730015c5e4b40718a415896cf8cf7c37fcacf3827",
+  "schema": "source_provenance_v3",
   "service_id": "horizon",
-  "snapshot_content_sha256": "af02e0a527f9e1687c28bbb03795c2e1c3d7a8cc03838d2e0fc7be76be5c38a9",
   "snapshot_id": "snap-horizon-1b9763881811209362fb95f2",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://horizon.meta.com/"
-    },
-    {
-      "adapter": null,
-      "url": "https://www.meta.com/help/"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 2,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

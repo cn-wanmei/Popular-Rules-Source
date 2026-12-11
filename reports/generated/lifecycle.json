@@ -122,15 +122,15 @@
       "state": "review"
     },
     "amazonpay": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "b1d57e734445f3ac96a92cb56aa22716255920e5819fc8452f691b7fd81a3fc7",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "e472f62315ccbcbfd46b04466ee52eb8c6d9f480e29db4fa94cfe7bf86012465",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "055814fa01db765f611f00f838dbb8eee8b589142f4ffd25e4dbecf02facd03a",
+      "release_digest": "cd2830d1e3ae7df0072ae07bb9e30958a7a4500a25d8f5868da5e80cbc4d3cac",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-amazonpay-cd2830d1e3ae7df0072ae07b",
       "state": "review"
     },
     "amd": {
@@ -974,15 +974,15 @@
       "state": "review"
     },
     "facebook": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "38bf57e89a546b53c643e43ef1cbf20d662871d7790717adfbbf555553552bb3",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "3fa59e94297de8ba6ebb0efa1222b0a9692dd3a099a1e9ecf9945cae885c0ea6",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "7e7e776c81d29b87c0afe26944407e01f738e2e333dbdc642db6c5b6cfc4a5c0",
+      "release_digest": "3177d1b9061c477d61538b8d4e38822d635ce4fd955bbd2ecb1f05983775c284",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-facebook-3177d1b9061c477d61538b8d",
       "state": "review"
     },
     "feishu": {
@@ -1502,15 +1502,15 @@
       "state": "review"
     },
     "horizon": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "af02e0a527f9e1687c28bbb03795c2e1c3d7a8cc03838d2e0fc7be76be5c38a9",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "3d6777f0e565823820453edf30aa436fa91b2683b300765714e26fb1e6e05a81",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "323dc695ce34dbb9f46123d221d64e6d449080eeb3aa819c1b586e91ca5cb1e6",
+      "release_digest": "1b9763881811209362fb95f23cc06406524827e4848e4f9d703cbcd68fd643b9",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-horizon-1b9763881811209362fb95f2",
       "state": "review"
     },
     "hpe": {
@@ -1706,27 +1706,27 @@
       "state": "review"
     },
     "imdb": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "1ff01ac3bc14001c6fb0c958fd6733c77bb1c351803fe2f07f09ff88bd7bc59c",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "52739d5374f2e0b83a850bf38d5762418b1a4c10ce2eb992313dae1533be9ef5",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "fc4456842b50d641f4d1d5e68a7fea425115f2d73303dec6949f8f1a6e95294b",
+      "release_digest": "1515006e07935409aad781333bbd897936384a3b7a1a323496753f43ce1902ae",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-imdb-1515006e07935409aad78133",
       "state": "review"
     },
     "instagram": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "d255b24e95d8c0e38a8dea77e377ac264c1d5a8ff5a3ba18be0640b2ce64047a",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "b2725e6e33bdfa2cff4ddffc705294c0c8adf11f22673303ff6287cd8eb46bbc",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "09fa40bc5749b9e2d2e62660a8521dc8488172ed0d174a9821c9b89c2c0093e6",
+      "release_digest": "07173f8325ee090b3758e78b48837b9ff3f570fab1bae00415c6275d37b67741",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-instagram-07173f8325ee090b3758e78b",
       "state": "review"
     },
     "intel": {
@@ -1814,15 +1814,15 @@
       "state": "review"
     },
     "kindle": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "cc3619e7c70483027cf0739366065fc54de827f931084341cb580615654b0769",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "fb923d3514750f1f10e22ed7fb8c86f9870e406d266a249220ea309d2eaffbdc",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "b43453b73c9bf2b79a2e15ab6424ee948ea26ef0ddca2834b253feadf4b91413",
+      "release_digest": "a5f8aaab0a14f30ec2280c17572234cbdd7f22363eaf5e5aaeade827ddaea1bb",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-kindle-a5f8aaab0a14f30ec2280c17",
       "state": "review"
     },
     "kingdee": {
@@ -2054,15 +2054,15 @@
       "state": "review"
     },
     "meta-ai": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "717c5e40c2e2d796a94568cbc8a966b38318e31a3a055ee0b26035a1824afe1f",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "f8301f651c7bfaa301005bf9f5f8815c65e4bf43130d9454a0fb4c507d9ccfbe",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "0890e1e9236d28fae48e0b9233bb7b7594265818732d31e70977f0ffd1badabf",
+      "release_digest": "a6a3f80fe078257cd3f0fe8390a39885699b46ce5eb69587a41e65fe0cc26bb0",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-meta-ai-a6a3f80fe078257cd3f0fe83",
       "state": "review"
     },
     "mgtv": {
@@ -2534,15 +2534,15 @@
       "state": "review"
     },
     "primevideo": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "74899679b417aacc964ef467b8a3b5e743b85fed3364735b0bd95e6701069ac6",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "b9eded66e6562d530628e4f3bccb6bd30a47edd9370b8e944652985e68fde84b",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "a7ba61161964dc6d6b62339c5191a4110ed9e6a0c60b44c39ddb731d4eff63bf",
+      "release_digest": "4e7ec8d4c64378800d51422c7cc6e880d63b1e4bb46ac80bf76287687614eaba",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-primevideo-4e7ec8d4c64378800d51422c",
       "state": "review"
     },
     "pypi": {
@@ -3122,15 +3122,15 @@
       "state": "verified"
     },
     "threads": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "c0e1fbde7e5dd9f0b94e31f470fc70ab5eb8d141ba9f88ac6c38aa5643e10398",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "c56aadb863c3d1765cd0f6d9640d6fd0a9714f4245cc3aaf0221bff761643303",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "633b038387257dc86551d1741b6c0d3f20b6b45dc276e978f254f90cb20e0109",
+      "release_digest": "5a799fed720fe7e7aa4c3594bf8d6e2e2662f80417695320a370facdafc1c403",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-threads-5a799fed720fe7e7aa4c3594",
       "state": "review"
     },
     "ti": {
@@ -3254,15 +3254,15 @@
       "state": "review"
     },
     "twitch": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "49b1c66cec060a14d2d8df4aa61eefbd7a38e5dcd4c962f70beedd599580e7ed",
+      "domain_count": 3,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "569eed4a48b478959ad38f8ee23f651e30a6b0f6f9ca3d98b7ef28674006736f",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "b0956c7876016e98993267005ad225a0c7a766632dc8699a004b298cdc20c389",
+      "release_digest": "fadb0acd43ad234247758dbf46b75f14ee4e78b7657c1755a7fd8f1a46dd5a1b",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-twitch-fadb0acd43ad234247758dbf",
       "state": "review"
     },
     "umc": {
@@ -3398,15 +3398,15 @@
       "state": "review"
     },
     "whatsapp": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "b38686b747f1b159149301eb276a954472ad284dfecf5748445d9b6da7d6f50e",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "7a7f8b490c7d17b92f390ea14fe456a4a978473c215d4cf3dad78e417c7ca0dd",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "cdef814232093e7b19d6c012da1b6d0ccdc042edd0f6202979b239358c5373d8",
+      "release_digest": "8069882d286fb0e518b32b3dd3059c1b466b10a82229d909fdb9cb0eba9a7ea7",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-whatsapp-8069882d286fb0e518b32b3d",
       "state": "review"
     },
     "workday": {
