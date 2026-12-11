@@ -60,8 +60,10 @@ jobs:
           if not manifest_path.is_file():
               raise SystemExit("generated Messenger provenance is missing")
           manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          from scripts.messenger_candidate_guard import load_manifest_domains
+
           previous = set(json.loads(Path("messenger-previous-domains.json").read_text(encoding="utf-8")))
-          domains = set(manifest.get("domains") or [])
+          domains = set(load_manifest_domains(manifest, manifest_path.with_name("domains.txt")))
           added = sorted(domains - previous)
           removed = sorted(previous - domains)
 
