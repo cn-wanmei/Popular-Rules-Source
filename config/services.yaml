@@ -6808,6 +6808,9 @@ services:
     official_sources:
     - https://meta.ai/
     - https://ai.meta.com/meta-ai/assistant/
+    source_bindings:
+    - url: https://ai.meta.com/meta-ai/assistant/
+      adapter: official_web
     allowed_host_exact:
     - meta.ai
     allowed_host_suffixes: []
