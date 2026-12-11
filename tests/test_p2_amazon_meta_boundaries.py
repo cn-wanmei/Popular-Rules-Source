@@ -3,9 +3,9 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-SERVICE_IDS = {
+ROUTABLE_IDS = {
     "primevideo", "twitch", "kindle", "amazonpay", "imdb",
-    "facebook", "instagram", "whatsapp", "threads", "meta-ai", "horizon", "quest",
+    "facebook", "instagram", "whatsapp", "threads", "meta-ai", "horizon",
 }
 EXPECTED_HOSTS = {
     "primevideo": {"www.primevideo.com"},
@@ -26,14 +26,14 @@ def _yaml(path):
     return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
 
 
-def test_p2_amazon_meta_service_tree_uses_exact_official_hosts_and_review_lifecycle():
+def test_p2_amazon_meta_service_tree_uses_exact_hosts_and_review_lifecycle():
     services = _yaml(ROOT / "config/services.yaml")["services"]
     self_built = _yaml(ROOT / "config/self_built_services.yaml")["services"]
     lifecycle = _yaml(ROOT / "config/source_canary_state.yaml")["services"]
 
-    assert SERVICE_IDS <= set(services)
-    assert SERVICE_IDS <= set(self_built)
-    assert SERVICE_IDS <= set(lifecycle)
+    assert ROUTABLE_IDS <= set(services)
+    assert ROUTABLE_IDS <= set(self_built)
+    assert ROUTABLE_IDS <= set(lifecycle)
 
     for service_id, expected in EXPECTED_HOSTS.items():
         service = services[service_id]
@@ -47,16 +47,18 @@ def test_p2_amazon_meta_service_tree_uses_exact_official_hosts_and_review_lifecy
         assert lifecycle[service_id]["state"] == "review"
         assert lifecycle[service_id]["enabled"] is True
 
-    quest = services["quest"]
+    non_routable = _yaml(ROOT / "config/non_routable_candidates.yaml")["candidates"]
+    assert "quest" not in services
+    assert "quest" not in self_built
+    assert "quest" not in lifecycle
+    quest = non_routable["quest"]
+    assert quest["status"] == "review"
     assert quest["allowed_host_exact"] == []
-    assert quest.get("allowed_host_suffixes", []) == []
-    assert quest["candidate_disposition"] == "device_platform_no_independent_web_service_proven"
-    assert self_built["quest"]["candidate_disposition"] == quest["candidate_disposition"]
-    assert lifecycle["quest"]["state"] == "review"
+    assert quest["disposition"] == "device_platform_no_independent_web_service_proven"
 
     all_hosts = {
         host
-        for service_id in SERVICE_IDS
+        for service_id in ROUTABLE_IDS
         for host in services[service_id].get("allowed_host_exact", [])
     }
     assert not ({"amazonaws.com", "awsglobalaccelerator.com", "cloudfront.net", "threads.net"} & all_hosts)
