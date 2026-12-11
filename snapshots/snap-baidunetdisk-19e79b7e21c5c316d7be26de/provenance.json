@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:26812c96b6e9be05939fb5c2ed43a975ab781f53b56993fff9fc3fe627e7cf1b",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-baidunetdisk-001-77cd0a839ee7"
+      ],
+      "service_id": "baidunetdisk",
+      "type": "domain",
+      "value": "pan.baidu.com"
+    },
+    {
+      "asset_id": "sha256:42ab3bf9435073dc181f23a3b5a556b763b939160398c88642419ed15a5635cf",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-baidunetdisk-001-77cd0a839ee7"
+      ],
+      "service_id": "baidunetdisk",
+      "type": "domain",
+      "value": "webpush.pan.baidu.com"
+    }
+  ],
+  "content_digest": "ded81eadb409d272942e2c5280d7420734d0ff1c2b14bb9709c9321c21bf3c98",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "77cd0a839ee7c2522aa728c1ccb091dbae76f04081dd122f86853159d2a63d88",
+      "domains_extracted": 2,
+      "evidence_id": "EV-baidunetdisk-001-77cd0a839ee7",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://pan.baidu.com/",
+      "retrieved_at": "2026-12-11T18:17:31.495886+00:00",
+      "service_id": "baidunetdisk",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://pan.baidu.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "ba1b5af5835dc26e0966cb57547ba5259915ab32666dbf52c085df0e30f4796b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "21cda7c04409602f4f1efdbd49f8e2cb5dc825c1bda82352c5e7ae624dd86a1f",
+  "release_digest": "19e79b7e21c5c316d7be26de14d001ab0e61bb92ce7a3c8ec09114799c9e1e45",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "baidunetdisk",
+  "snapshot_id": "snap-baidunetdisk-19e79b7e21c5c316d7be26de",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

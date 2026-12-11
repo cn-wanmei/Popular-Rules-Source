@@ -1,0 +1,16 @@
+{
+  "content_digest": "b986ea2bb448ce73714a2ce7d56835e738df4b1642a2cfc47205dd76bc802ead",
+  "domains": [
+    "cloud.google.com",
+    "console.cloud.google.com",
+    "docs.cloud.google.com",
+    "partners.cloud.google.com",
+    "status.cloud.google.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "googlecloud",
+  "source_hashes": [
+    "b65f04da4c67b0fc20fc8e6d28befc4bc641f6578ba7dddab92a95ed262f6da4"
+  ]
+}
