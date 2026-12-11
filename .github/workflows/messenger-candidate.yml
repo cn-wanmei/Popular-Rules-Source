@@ -116,6 +116,9 @@ jobs:
           if removed:
               raise SystemExit(f"Messenger candidate unexpectedly removed existing domains: {removed}")
 
+          for name in ("domains.txt", "provenance.json", "manifest.json", "checksums.json"):
+              if not (snapshot / name).is_file():
+                  raise SystemExit(f"snapshot artifact missing: {snapshot / name}")
           snapshot_domains = {
               line.strip().lower()
               for line in (snapshot / "domains.txt").read_text(encoding="utf-8").splitlines()
@@ -123,9 +126,6 @@ jobs:
           }
           if snapshot_domains != domains:
               raise SystemExit("snapshot domains.txt and generated Messenger domains differ")
-          for name in ("domains.txt", "provenance.json", "manifest.json", "checksums.json"):
-              if not (snapshot / name).is_file():
-                  raise SystemExit(f"snapshot artifact missing: {snapshot / name}")
 
           summary = {
               "service_id": "messenger",
