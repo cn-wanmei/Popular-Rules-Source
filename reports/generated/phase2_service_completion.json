@@ -101,6 +101,18 @@
       "snapshot_id": "snap-amazonmusic-8f36e1717aca94afda1ee0d0",
       "verified": true
     },
+    "amazonpay": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "amd": {
       "blockers": [],
       "declared_state": "review",
@@ -801,6 +813,18 @@
       "snapshot_id": "snap-ericsson-75e2c108606fe72e56369e2a",
       "verified": true
     },
+    "facebook": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "feishu": {
       "blockers": [],
       "declared_state": "verified",
@@ -1231,6 +1255,18 @@
       "snapshot_id": "snap-honorofkings_global-9271ce0b7c8d6b9d6d1836fa",
       "verified": true
     },
+    "horizon": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "hpe": {
       "blockers": [],
       "declared_state": "review",
@@ -1391,6 +1427,30 @@
       "snapshot_id": "snap-iflytek-4efe816c7539950150d3efde",
       "verified": true
     },
+    "imdb": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
+    "instagram": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "intel": {
       "blockers": [],
       "declared_state": "review",
@@ -1460,6 +1520,18 @@
       "release_digest": "6653968a2323e837dd09ce60c1ad740a547c0cec72afe1f7f365ac901e0f675b",
       "snapshot_id": "snap-kakao-6653968a2323e837dd09ce60",
       "verified": true
+    },
+    "kindle": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "kingdee": {
       "blockers": [],
@@ -1650,6 +1722,18 @@
       "release_digest": "a4d93b7302af6fca97113e29e586cef23c484fb44cec1ef4d46bf1240171d379",
       "snapshot_id": "snap-messenger-a4d93b7302af6fca97113e29",
       "verified": true
+    },
+    "meta-ai": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "mgtv": {
       "blockers": [],
@@ -2040,6 +2124,18 @@
       "release_digest": "4a7b12792a8bd819db4df2853f5a8a76c446e31f7c9af3686caf2a2730a1734f",
       "snapshot_id": "snap-powerbi-4a7b12792a8bd819db4df285",
       "verified": true
+    },
+    "primevideo": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "pypi": {
       "blockers": [],
@@ -2525,6 +2621,18 @@
       "snapshot_id": "snap-testflight-922accff387fa39f172c3c41",
       "verified": true
     },
+    "threads": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "ti": {
       "blockers": [],
       "declared_state": "review",
@@ -2624,6 +2732,18 @@
       "release_digest": "f7887186eddfb1d28d9fd50bd0c677a6203a05e268413adbbec05ea68f80ae88",
       "snapshot_id": "snap-twilio-f7887186eddfb1d28d9fd50b",
       "verified": true
+    },
+    "twitch": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "umc": {
       "blockers": [],
@@ -2734,6 +2854,18 @@
       "release_digest": "46ca72cdff558797584c76c6a4f447c699ff5a6f436402763e7b3a5ec524c658",
       "snapshot_id": "snap-wetv-46ca72cdff558797584c76c6",
       "verified": true
+    },
+    "whatsapp": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "workday": {
       "blockers": [],

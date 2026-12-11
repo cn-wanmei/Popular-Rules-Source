@@ -121,6 +121,18 @@
       "snapshot_id": "snap-amazonmusic-8f36e1717aca94afda1ee0d0",
       "state": "review"
     },
+    "amazonpay": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "amd": {
       "content_digest": "b93b3dc065448185f4e839e85cd033c96f1a3a5f89bfc31578b694dcf91419d5",
       "domain_count": 2,
@@ -961,6 +973,18 @@
       "snapshot_id": "snap-ericsson-75e2c108606fe72e56369e2a",
       "state": "review"
     },
+    "facebook": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "feishu": {
       "content_digest": "b5691f9763d1c0cfdf10727bde56aec2f0ca0b7036b0f7eabef5a43f0ad572aa",
       "domain_count": 43,
@@ -1477,6 +1501,18 @@
       "snapshot_id": "snap-honorofkings_global-9271ce0b7c8d6b9d6d1836fa",
       "state": "review"
     },
+    "horizon": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "hpe": {
       "content_digest": "62920042e7a3e8a9f12a605f40e11ebd046655a6f6ec7a814da79c00509cf7be",
       "domain_count": 2,
@@ -1669,6 +1705,30 @@
       "snapshot_id": "snap-iflytek-4efe816c7539950150d3efde",
       "state": "review"
     },
+    "imdb": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
+    "instagram": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "intel": {
       "content_digest": "c4dbbb10fe82cfba4445eea6ebb6c4ccdadb6b75a1387a5ae7131beb4962284f",
       "domain_count": 2,
@@ -1751,6 +1811,18 @@
       "release_digest": "6653968a2323e837dd09ce60c1ad740a547c0cec72afe1f7f365ac901e0f675b",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-kakao-6653968a2323e837dd09ce60",
+      "state": "review"
+    },
+    "kindle": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "kingdee": {
@@ -1979,6 +2051,18 @@
       "release_digest": "a4d93b7302af6fca97113e29e586cef23c484fb44cec1ef4d46bf1240171d379",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-messenger-a4d93b7302af6fca97113e29",
+      "state": "review"
+    },
+    "meta-ai": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "mgtv": {
@@ -2447,6 +2531,18 @@
       "release_digest": "4a7b12792a8bd819db4df2853f5a8a76c446e31f7c9af3686caf2a2730a1734f",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-powerbi-4a7b12792a8bd819db4df285",
+      "state": "review"
+    },
+    "primevideo": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "pypi": {
@@ -3025,6 +3121,18 @@
       "snapshot_id": "snap-testflight-922accff387fa39f172c3c41",
       "state": "verified"
     },
+    "threads": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "ti": {
       "content_digest": "9c5991e28b6075c416542dea0f9081e2e149479bfc6a953a564501681f564691",
       "domain_count": 2,
@@ -3143,6 +3251,18 @@
       "release_digest": "f7887186eddfb1d28d9fd50bd0c677a6203a05e268413adbbec05ea68f80ae88",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-twilio-f7887186eddfb1d28d9fd50b",
+      "state": "review"
+    },
+    "twitch": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "umc": {
@@ -3275,6 +3395,18 @@
       "release_digest": "46ca72cdff558797584c76c6a4f447c699ff5a6f436402763e7b3a5ec524c658",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-wetv-46ca72cdff558797584c76c6",
+      "state": "review"
+    },
+    "whatsapp": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "workday": {
