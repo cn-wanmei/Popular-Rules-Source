@@ -6617,3 +6617,231 @@ services:
       shared_infrastructure_allowed: false
       mode: configured
     batch_tag: p0-independent-official-source
+  primevideo:
+    display_name: Prime Video
+    ecosystem: amazon
+    official_sources:
+    - https://www.primevideo.com/
+    - https://www.primevideo.com/help/
+    allowed_host_exact:
+    - www.primevideo.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  twitch:
+    display_name: Twitch
+    ecosystem: amazon
+    official_sources:
+    - https://www.twitch.tv/p/en/about/
+    - https://www.twitch.tv/p/en/terms-of-service/
+    - https://help.twitch.tv/s/article/how-twitch-contacts-you?language=en_US
+    allowed_host_exact:
+    - twitch.tv
+    - www.twitch.tv
+    - auth.twitch.tv
+    - dashboard.twitch.tv
+    - help.twitch.tv
+    - appeals.twitch.tv
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  kindle:
+    display_name: Kindle
+    ecosystem: amazon
+    official_sources:
+    - https://read.amazon.com/
+    - https://digprjsurvey.amazon.com/csad/help/node/GCQEMKHLBENNKWU2
+    allowed_host_exact:
+    - read.amazon.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  amazonpay:
+    display_name: Amazon Pay
+    ecosystem: amazon
+    official_sources:
+    - https://pay.amazon.com/
+    allowed_host_exact:
+    - pay.amazon.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  imdb:
+    display_name: IMDb
+    ecosystem: amazon
+    official_sources:
+    - https://www.imdb.com/
+    - https://www.imdb.com/pressroom/about/
+    allowed_host_exact:
+    - www.imdb.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  facebook:
+    display_name: Facebook
+    ecosystem: meta
+    official_sources:
+    - https://www.meta.com/facebook-app/
+    - https://www.facebook.com/
+    allowed_host_exact:
+    - www.facebook.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  instagram:
+    display_name: Instagram
+    ecosystem: meta
+    official_sources:
+    - https://www.meta.com/instagram/
+    - https://www.instagram.com/
+    allowed_host_exact:
+    - www.instagram.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  whatsapp:
+    display_name: WhatsApp
+    ecosystem: meta
+    official_sources:
+    - https://www.meta.com/whatsapp/
+    - https://www.whatsapp.com/
+    allowed_host_exact:
+    - www.whatsapp.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  threads:
+    display_name: Threads
+    ecosystem: meta
+    official_sources:
+    - https://www.threads.com/
+    - https://about.fb.com/news/2025/04/new-features-threads-web-experience/
+    allowed_host_exact:
+    - www.threads.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  meta-ai:
+    display_name: Meta AI
+    ecosystem: meta
+    official_sources:
+    - https://meta.ai/
+    - https://ai.meta.com/meta-ai/assistant/
+    source_bindings:
+    - url: https://ai.meta.com/meta-ai/assistant/
+      adapter: official_web
+    allowed_host_exact:
+    - meta.ai
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  horizon:
+    display_name: Meta Horizon
+    ecosystem: meta
+    official_sources:
+    - https://horizon.meta.com/
+    - https://www.meta.com/help/
+    allowed_host_exact:
+    - horizon.meta.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false

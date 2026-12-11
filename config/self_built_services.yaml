@@ -2464,3 +2464,140 @@ services:
     - jdcloud.com
     upstream_binding: null
     current_state: review
+  primevideo:
+    display_name: Prime Video
+    ecosystem: amazon
+    mode: official_web
+    official_sources:
+    - https://www.primevideo.com/
+    - https://www.primevideo.com/help/
+    allowed_host_exact:
+    - www.primevideo.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  twitch:
+    display_name: Twitch
+    ecosystem: amazon
+    mode: official_web
+    official_sources:
+    - https://www.twitch.tv/p/en/about/
+    - https://www.twitch.tv/p/en/terms-of-service/
+    - https://help.twitch.tv/s/article/how-twitch-contacts-you?language=en_US
+    allowed_host_exact:
+    - twitch.tv
+    - www.twitch.tv
+    - auth.twitch.tv
+    - dashboard.twitch.tv
+    - help.twitch.tv
+    - appeals.twitch.tv
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  kindle:
+    display_name: Kindle
+    ecosystem: amazon
+    mode: official_web
+    official_sources:
+    - https://read.amazon.com/
+    - https://digprjsurvey.amazon.com/csad/help/node/GCQEMKHLBENNKWU2
+    allowed_host_exact:
+    - read.amazon.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  amazonpay:
+    display_name: Amazon Pay
+    ecosystem: amazon
+    mode: official_web
+    official_sources:
+    - https://pay.amazon.com/
+    allowed_host_exact:
+    - pay.amazon.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  imdb:
+    display_name: IMDb
+    ecosystem: amazon
+    mode: official_web
+    official_sources:
+    - https://www.imdb.com/
+    - https://www.imdb.com/pressroom/about/
+    allowed_host_exact:
+    - www.imdb.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  facebook:
+    display_name: Facebook
+    ecosystem: meta
+    mode: official_web
+    official_sources:
+    - https://www.meta.com/facebook-app/
+    - https://www.facebook.com/
+    allowed_host_exact:
+    - www.facebook.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  instagram:
+    display_name: Instagram
+    ecosystem: meta
+    mode: official_web
+    official_sources:
+    - https://www.meta.com/instagram/
+    - https://www.instagram.com/
+    allowed_host_exact:
+    - www.instagram.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  whatsapp:
+    display_name: WhatsApp
+    ecosystem: meta
+    mode: official_web
+    official_sources:
+    - https://www.meta.com/whatsapp/
+    - https://www.whatsapp.com/
+    allowed_host_exact:
+    - www.whatsapp.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  threads:
+    display_name: Threads
+    ecosystem: meta
+    mode: official_web
+    official_sources:
+    - https://www.threads.com/
+    - https://about.fb.com/news/2025/04/new-features-threads-web-experience/
+    allowed_host_exact:
+    - www.threads.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  meta-ai:
+    display_name: Meta AI
+    ecosystem: meta
+    mode: official_web
+    official_sources:
+    - https://meta.ai/
+    - https://ai.meta.com/meta-ai/assistant/
+    allowed_host_exact:
+    - meta.ai
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree
+  horizon:
+    display_name: Meta Horizon
+    ecosystem: meta
+    mode: official_web
+    official_sources:
+    - https://horizon.meta.com/
+    - https://www.meta.com/help/
+    allowed_host_exact:
+    - horizon.meta.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_amazon_meta_service_tree

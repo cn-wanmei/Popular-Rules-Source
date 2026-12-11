@@ -1472,3 +1472,58 @@ services:
     enabled: true
     reason: p0_independent_official_source_discovery_issue_203
     last_transition: '2026-12-03'
+  primevideo:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  twitch:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  kindle:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  amazonpay:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  imdb:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  facebook:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  instagram:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  whatsapp:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  threads:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  meta-ai:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
+  horizon:
+    state: review
+    enabled: true
+    reason: p2_amazon_meta_service_tree_discovery
+    last_transition: '2026-12-12'
