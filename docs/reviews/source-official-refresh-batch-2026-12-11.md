@@ -16,17 +16,19 @@ For all 13 refreshed snapshots, the manifest records official authority evidence
 - Twelve services remain `CANDIDATE`: 1688, baidunetdisk, bitbucket, cainiao, doubao, firebase, googlecloud, pypi, tencentcloud, tencentmeeting, tmall, and wecom.
 - Taobao remains `REVIEW`. Its refreshed snapshot contains only `open.taobao.com`, down from 14 previously materialized hosts. Thirteen removals are recorded and `change_assessment.status=REVIEW_REMOVAL` with a 0.928571 removal ratio. This is an intentional hold for explicit human review; it must not advance lifecycle state or replace any Collection binding or Last Known Good pointer as a side effect of this refresh.
 
-## Blocking discrepancy: Tencent Cloud domain-diff baseline
+## Tencent Cloud baseline and materialized projection
 
 The refreshed Tencent Cloud snapshot `snap-tencentcloud-261899f02aa48865d233e50d` contains:
 - `buy.cloud.tencent.com`
 - `cloud.tencent.com`
 - `market.cloud.tencent.com`
 
-Its manifest reports `previous_domain_count=3` and an empty `domain_diff.added`. However, the current Source main at `c969b8fe6f52ebf638c89477ef673a23e3cbde19` has only `cloud.tencent.com` in `generated/source/tencentcloud/domains.txt` and in its prior immutable snapshot `snap-tencentcloud-e55bc8c508e839813ae20cd0`.
+The generator's `latest_domains(service_id)` function selects the newest `source_snapshot_v2` manifest in state `CANDIDATE` or `PUBLISHED`, then computes the delta from that snapshot. On the current Source main, the latest existing eligible Tencent Cloud snapshot is `snap-tencentcloud-2df2cceefa7b73f4f4eaf467`, created 2026-12-09, and it already contains the same three domains. An earlier 2026-12-07 snapshot `snap-tencentcloud-a9a1e30812a66fea813fe0b1` also contains the same three domains. Therefore the refreshed snapshot's `previous_domain_count=3` and empty `domain_diff` are consistent with the actual latest-candidate baseline; this is not a new-domain addition.
 
-Therefore, relative to the actual current mainline materialization, the refresh adds two hosts while its snapshot metadata claims no additions. Although the newly captured official source evidence is high-confidence and the new snapshot is `CANDIDATE`, this baseline mismatch means this batch must not merge until Tencent Cloud is regenerated or its comparison metadata is corrected and all immutable digests/checksums are rebuilt consistently.
+There is a separate materialized projection lag: current main's `generated/source/tencentcloud/domains.txt` still contains only `cloud.tencent.com`, while the latest eligible immutable candidate contains all three hosts. The refresh updates the generated projection to match the latest immutable candidate. The refreshed Tencent Cloud manifest has official authority evidence, `errors=[]`, zero unverified candidates, and release state `CANDIDATE`.
 
+This finding is recorded as projection reconciliation, not a blocking domain-diff error. It does not authorize promotion to Canary or Production.
+ 
 ## Bitbucket dependency
 
 The refreshed Bitbucket snapshot is `snap-bitbucket-75303c128c947a7942cf044b`, with release digest `75303c128c947a7942cf044baa2bfbc48001887a2f39e6d213dcadc8a859cb18`. It retains exactly the same four hosts as the prior snapshot, with no domain additions/removals, but has refreshed official evidence and a new immutable identity. Any Bitbucket lifecycle qualification must be based on this refreshed snapshot and its exact persisted Source ref, not the superseded snapshot `snap-bitbucket-f3d0b2749d0044a7e0f95111`.
