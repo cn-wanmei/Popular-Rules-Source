@@ -30,6 +30,8 @@ on:
       # Status/ref-sealing utilities do not generate service snapshots.
       - "scripts/durable_bridge_status_seal.py"
       - "scripts/source_collection_registration.py"
+      # Candidate guard helpers do not change service definitions or durable inputs.
+      - "scripts/messenger_candidate_guard.py"
   workflow_dispatch:
     inputs:
       services:

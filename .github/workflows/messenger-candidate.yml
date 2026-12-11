@@ -59,28 +59,40 @@ jobs:
           manifest_path = Path("generated/source/messenger/provenance.json")
           if not manifest_path.is_file():
               raise SystemExit("generated Messenger provenance is missing")
-          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-          from scripts.messenger_candidate_guard import load_manifest_domains
+          provenance = json.loads(manifest_path.read_text(encoding="utf-8"))
+          from scripts.messenger_candidate_guard import load_manifest_domains, validate_snapshot_projection
 
           previous = set(json.loads(Path("messenger-previous-domains.json").read_text(encoding="utf-8")))
-          domains = set(load_manifest_domains(manifest, manifest_path.with_name("domains.txt")))
+          domains = set(load_manifest_domains(provenance, manifest_path.with_name("domains.txt")))
           added = sorted(domains - previous)
           removed = sorted(previous - domains)
 
-          if manifest.get("service_id") != "messenger":
+          if provenance.get("service_id") != "messenger":
               raise SystemExit("generated service_id mismatch")
-          if manifest.get("release_state") != "CANDIDATE":
-              raise SystemExit(f"Messenger must remain candidate-only, got {manifest.get('release_state')}")
-          policy = manifest.get("source_policy") or {}
+          snapshot_id = str(provenance.get("snapshot_id") or "")
+          if not snapshot_id:
+              raise SystemExit("snapshot_id missing")
+          snapshot = Path("snapshots") / snapshot_id
+          snapshot_manifest_path = snapshot / "manifest.json"
+          if not snapshot_manifest_path.is_file():
+              raise SystemExit(f"snapshot manifest missing: {snapshot_manifest_path}")
+          snapshot_manifest = json.loads(snapshot_manifest_path.read_text(encoding="utf-8"))
+          validate_snapshot_projection(provenance, snapshot_manifest)
+
+          if snapshot_manifest.get("release_state") != "CANDIDATE":
+              raise SystemExit(
+                  f"Messenger must remain candidate-only, got {snapshot_manifest.get('release_state')}"
+              )
+          policy = provenance.get("source_policy") or {}
           if policy.get("official_required") is not True:
               raise SystemExit("Messenger official_required must remain true")
           if "official" not in (policy.get("allowed_authorities") or []):
               raise SystemExit("Messenger official authority is not allowed")
-          if int(manifest.get("official_extracted") or 0) < 1:
+          if int(snapshot_manifest.get("official_extracted") or 0) < 1:
               raise SystemExit("Messenger official extraction count is zero")
 
           official = [
-              item for item in (manifest.get("evidence") or [])
+              item for item in (provenance.get("evidence") or [])
               if item.get("authority") == "official"
               and item.get("status") == "verified"
               and item.get("source_url") == "https://www.messenger.com/"
@@ -90,7 +102,7 @@ jobs:
               raise SystemExit("no verified official www.messenger.com evidence record")
           assets = {
               item.get("value"): item
-              for item in (manifest.get("assets") or [])
+              for item in (provenance.get("assets") or [])
               if item.get("type") == "domain"
           }
           official_ids = {item.get("evidence_id") for item in official}
@@ -104,22 +116,23 @@ jobs:
           if removed:
               raise SystemExit(f"Messenger candidate unexpectedly removed existing domains: {removed}")
 
-          snapshot_id = str(manifest.get("snapshot_id") or "")
-          if not snapshot_id:
-              raise SystemExit("snapshot_id missing")
-          snapshot = Path("snapshots") / snapshot_id
           for name in ("domains.txt", "provenance.json", "manifest.json", "checksums.json"):
               if not (snapshot / name).is_file():
                   raise SystemExit(f"snapshot artifact missing: {snapshot / name}")
-          if json.loads((snapshot / "manifest.json").read_text(encoding="utf-8")) != manifest:
-              raise SystemExit("snapshot manifest and generated provenance differ")
+          snapshot_domains = {
+              line.strip().lower()
+              for line in (snapshot / "domains.txt").read_text(encoding="utf-8").splitlines()
+              if line.strip()
+          }
+          if snapshot_domains != domains:
+              raise SystemExit("snapshot domains.txt and generated Messenger domains differ")
 
           summary = {
               "service_id": "messenger",
               "snapshot_id": snapshot_id,
-              "release_state": manifest.get("release_state"),
-              "official_extracted": manifest.get("official_extracted"),
-              "official_source_count": manifest.get("official_source_count"),
+              "release_state": snapshot_manifest.get("release_state"),
+              "official_extracted": snapshot_manifest.get("official_extracted"),
+              "official_source_count": snapshot_manifest.get("official_source_count"),
               "domain_count": len(domains),
               "added": added,
               "removed": removed,
