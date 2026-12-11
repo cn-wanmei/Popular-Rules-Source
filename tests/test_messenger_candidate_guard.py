@@ -111,6 +111,7 @@ def test_validate_snapshot_projection_accepts_matching_provenance_and_manifest()
     evidence = [{"evidence_id": "EV-messenger-001", "authority": "official"}]
     source_policy = {"official_required": True, "allowed_authorities": ["official"]}
     provenance = {
+        "schema": "source_provenance_v3",
         "service_id": "messenger",
         "snapshot_id": "snap-messenger-test",
         "content_digest": "c" * 64,
@@ -182,4 +183,31 @@ def test_validate_snapshot_projection_fails_on_domain_asset_mismatch():
         "domains": ["messenger.com", "www.messenger.com"],
     }
     with pytest.raises(ValueError, match="domains disagree"):
+        validate_snapshot_projection(provenance, manifest)
+
+
+def test_validate_snapshot_projection_rejects_wrong_projection_schemas():
+    from scripts.messenger_candidate_guard import validate_snapshot_projection
+
+    provenance = {
+        "schema": "source_provenance_v3",
+        "service_id": "messenger",
+        "snapshot_id": "snap-messenger-test",
+        "content_digest": "c" * 64,
+        "evidence_digest": "e" * 64,
+        "policy_digest": "p" * 64,
+        "generator_digest": "g" * 64,
+        "release_digest": "r" * 64,
+        "release_identity_version": "2",
+        "assets": [],
+        "evidence": [],
+        "source_policy": {},
+    }
+    manifest = {
+        **provenance,
+        "schema": "source_snapshot_v2",
+        "domains": [],
+    }
+    manifest["schema"] = "wrong_schema"
+    with pytest.raises(ValueError, match="not source_snapshot_v2"):
         validate_snapshot_projection(provenance, manifest)
