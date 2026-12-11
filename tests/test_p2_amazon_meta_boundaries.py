@@ -35,6 +35,10 @@ def test_p2_amazon_meta_service_tree_uses_exact_hosts_and_review_lifecycle():
     assert ROUTABLE_IDS <= set(self_built)
     assert ROUTABLE_IDS <= set(lifecycle)
 
+    assert services["meta-ai"]["source_bindings"] == [
+        {"url": "https://ai.meta.com/meta-ai/assistant/", "adapter": "official_web"}
+    ]
+
     for service_id, expected in EXPECTED_HOSTS.items():
         service = services[service_id]
         catalog = self_built[service_id]
