@@ -15,7 +15,7 @@ This is a **candidate registration**, not a verification or Production promotion
 | Instagram | https://www.meta.com/instagram/ ; https://www.instagram.com/ | `www.instagram.com` | Product link is confirmed by Meta; shared Meta account and cross-app infrastructure excluded. |
 | WhatsApp | https://www.meta.com/whatsapp/ ; https://www.whatsapp.com/ | `www.whatsapp.com` | Consumer web surface only; Business/API hosts require independent service-specific evidence. |
 | Threads | https://www.threads.com/ ; https://about.fb.com/news/2025/04/new-features-threads-web-experience/ | `www.threads.com` | Current web experience; historical `threads.net` is deliberately excluded. |
-| Meta AI | https://meta.ai/ ; https://ai.meta.com/meta-ai/assistant/ | `meta.ai` | Standalone web assistant only. AI embedded in Facebook, Instagram, WhatsApp or Messenger does not create duplicate service host ownership. |
+| Meta AI | https://meta.ai/ (direct entry returns an automated 403 challenge in Source CI); https://ai.meta.com/meta-ai/assistant/ (bound evidence input) | `meta.ai` | Standalone web assistant only. AI embedded in Facebook, Instagram, WhatsApp or Messenger does not create duplicate service host ownership. |
 | Meta Horizon | https://horizon.meta.com/ ; https://www.meta.com/help/ | `horizon.meta.com` | Independent Horizon web entry; Meta Quest store/device/account surfaces excluded. |
 | Meta Quest | https://www.meta.com/technologies/ ; https://www.meta.com/help/quest/ | *(none)* | Device candidate only. No independent routable web-service host has been established; retained separately in `config/non_routable_candidates.yaml`, not registered as a Source service. |
 
@@ -25,6 +25,7 @@ This is a **candidate registration**, not a verification or Production promotion
 - The exact host lists are intentionally narrow. No wildcard suffix, root-wide Meta/Amazon account host, CDN, ASN, customer bucket, tenant hostname, or guessed endpoint is included.
 - The eleven routable entries are registered in `config/services.yaml` and `config/self_built_services.yaml`; the same eleven have enabled `review` entries in `config/source_canary_state.yaml`.
 - Quest is deliberately not a routable Source service and therefore has no lifecycle row; its non-routable disposition is recorded separately.
+- Meta AI's direct `https://meta.ai/` entry returned an automated HTTP 403 challenge during Source CI, so it remains documented as an official entry but is excluded from automated `source_bindings`; the accessible official Meta AI assistant page is the active fetch input.
 - Source-generated content hashes and retrieval timestamps are intentionally **not asserted in this document**. They must come from the actual Source fetcher and immutable snapshot manifest, not from copied search snippets or hand-authored placeholders.
 - No candidate in this wave is added to Collection bindings, LKG pointers, Durable Bridge defaults, Canary, or Production by this change.
 
