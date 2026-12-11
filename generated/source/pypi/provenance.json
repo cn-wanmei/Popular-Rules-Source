@@ -4,11 +4,11 @@
       "asset_id": "sha256:91d6c395638a1b9632628947b1e132f30e93f80cbc529beb68e46dd5eefb919e",
       "classification": "service",
       "evidence_ids": [
-        "EV-pypi-001-6628a67c4b22",
-        "EV-pypi-002-bdf76e68cb47",
-        "EV-pypi-003-2616f8d55ac0",
-        "EV-pypi-004-de0d1d4a03f4",
-        "EV-pypi-005-cf9130b3229c"
+        "EV-pypi-001-7fb3d9b21b74",
+        "EV-pypi-002-bb9e30af9fec",
+        "EV-pypi-003-4a92dbadf0de",
+        "EV-pypi-004-dd94b0ede314",
+        "EV-pypi-005-c331531eb6c5"
       ],
       "service_id": "pypi",
       "type": "domain",
@@ -18,9 +18,9 @@
       "asset_id": "sha256:b8097b741723b250262ea9b856a207c6f498b22801d6b40824f7eb9204b0f3ae",
       "classification": "service",
       "evidence_ids": [
-        "EV-pypi-002-bdf76e68cb47",
-        "EV-pypi-003-2616f8d55ac0",
-        "EV-pypi-004-de0d1d4a03f4"
+        "EV-pypi-002-bb9e30af9fec",
+        "EV-pypi-003-4a92dbadf0de",
+        "EV-pypi-004-dd94b0ede314"
       ],
       "service_id": "pypi",
       "type": "domain",
@@ -30,28 +30,55 @@
       "asset_id": "sha256:efcadd1e4faba5cff46a8342d7cc4d12e8a0f1612965d5fdfa44f91feba8351d",
       "classification": "service",
       "evidence_ids": [
-        "EV-pypi-001-6628a67c4b22",
-        "EV-pypi-002-bdf76e68cb47",
-        "EV-pypi-003-2616f8d55ac0",
-        "EV-pypi-004-de0d1d4a03f4",
-        "EV-pypi-005-cf9130b3229c"
+        "EV-pypi-001-7fb3d9b21b74",
+        "EV-pypi-002-bb9e30af9fec",
+        "EV-pypi-003-4a92dbadf0de",
+        "EV-pypi-004-dd94b0ede314",
+        "EV-pypi-005-c331531eb6c5"
       ],
       "service_id": "pypi",
       "type": "domain",
       "value": "pypi.org"
     }
   ],
-  "content_digest": "542480aa4213f3e47f55b0b9dbc3f59cd75bf15d83610961b5618a0df8d46b0b",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "d2ba639158c47729dbbb8a4b10518121a60742efbb1ac4b8b472b2d94a23cc18",
+  "created_at": "2026-12-11T18:19:57.884960+00:00",
+  "domain_count": 3,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 3,
+    "previous_count": 3,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "docs.pypi.org",
+      "files.pythonhosted.org",
+      "pypi.org"
+    ],
+    "unchanged_count": 3
+  },
+  "domains": [
+    "docs.pypi.org",
+    "files.pythonhosted.org",
+    "pypi.org"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "6628a67c4b22d2a887de8d1baaa855d550a7644ce20782f898832f5a96b4c8ac",
+      "content_hash": "7fb3d9b21b74cf0b7bc5480e588582f362711abc22c48a3da9aedb987cfc801f",
       "domains_extracted": 2,
-      "evidence_id": "EV-pypi-001-6628a67c4b22",
+      "evidence_id": "EV-pypi-001-7fb3d9b21b74",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://pypi.org/",
-      "retrieved_at": "2026-12-03T13:48:54.471022+00:00",
+      "retrieved_at": "2026-12-11T18:19:56.833470+00:00",
       "service_id": "pypi",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -62,12 +89,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "bdf76e68cb4715e5dae00f151e48a35f78493471d143defe56316e0c3893d9b7",
+      "content_hash": "bb9e30af9fec4b2cdd6a05f6b211c434561ee80ba33c1f0d1ab51c562db1735e",
       "domains_extracted": 3,
-      "evidence_id": "EV-pypi-002-bdf76e68cb47",
+      "evidence_id": "EV-pypi-002-bb9e30af9fec",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://docs.pypi.org/api/",
-      "retrieved_at": "2026-12-03T13:48:54.670006+00:00",
+      "retrieved_at": "2026-12-11T18:19:57.064343+00:00",
       "service_id": "pypi",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -78,12 +105,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "2616f8d55ac0b18939660ebb0943318c6cbaf50ca9e6ec8f4ddbb73bc4040dff",
+      "content_hash": "4a92dbadf0de5acbd9c11fafc8d16af87a823d364b8bf3343b551255fb6602bf",
       "domains_extracted": 3,
-      "evidence_id": "EV-pypi-003-2616f8d55ac0",
+      "evidence_id": "EV-pypi-003-4a92dbadf0de",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://docs.pypi.org/api/index-api/",
-      "retrieved_at": "2026-12-03T13:48:54.855380+00:00",
+      "retrieved_at": "2026-12-11T18:19:57.265000+00:00",
       "service_id": "pypi",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -94,12 +121,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "de0d1d4a03f4afed0832fec37a62c728e424fd6ee5345002022d97566ef74474",
+      "content_hash": "dd94b0ede314153349567360568b8cbc4ad2cb83eaf9a3ef31ea77e973bd2355",
       "domains_extracted": 3,
-      "evidence_id": "EV-pypi-004-de0d1d4a03f4",
+      "evidence_id": "EV-pypi-004-dd94b0ede314",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://blog.pypi.org/posts/2026-09-08-file-hosting-errors/",
-      "retrieved_at": "2026-12-03T13:48:55.073306+00:00",
+      "retrieved_at": "2026-12-11T18:19:57.522243+00:00",
       "service_id": "pypi",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -110,12 +137,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "cf9130b3229c01c2759f78c2bde7882acdd6c0882d09897b706af5e9e3d8e063",
+      "content_hash": "c331531eb6c5b0965369c767d5c3e55c590d6b9de464a656722299c8aa19b2c6",
       "domains_extracted": 2,
-      "evidence_id": "EV-pypi-005-cf9130b3229c",
+      "evidence_id": "EV-pypi-005-c331531eb6c5",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://blog.pypi.org/posts/2026-10-14-dev-docs-move-to-dev-pypi-org/",
-      "retrieved_at": "2026-12-03T13:48:55.314425+00:00",
+      "retrieved_at": "2026-12-11T18:19:57.778642+00:00",
       "service_id": "pypi",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -124,7 +151,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "d518f58fe2b808fcbbcee1a22de86ea9b033cc6c2b05cf2d91754d0cda7572c8",
+  "evidence_digest": "6f3e2acfe5d8ea216f6c596f43fabdb1a2f04c514354817e4cc87b574078261b",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -143,16 +170,52 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 13,
+  "official_source_count": 5,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "bf97c22be6b6a7b26cd45c20eff93b74643c43a92188dc89dbffe97b074890f3",
-  "release_digest": "2af7ae662a45e35c3557057b7f8c79acd4d3b2e11a72408367b1a4be2c86b5cb",
+  "previous_domain_count": 3,
+  "release_digest": "8efe2dc024d54dbbd473e35a2eb8136a600a15d6f341ac8da03be4a62f4b5c66",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "674dbe8ca7786b3d8c9c476de9487c339ff029b8039c4bfd8aaa23d6e1d93b66",
   "service_id": "pypi",
-  "snapshot_id": "snap-pypi-2af7ae662a45e35c3557057b",
+  "snapshot_content_sha256": "d2ba639158c47729dbbb8a4b10518121a60742efbb1ac4b8b472b2d94a23cc18",
+  "snapshot_id": "snap-pypi-8efe2dc024d54dbbd473e35a",
+  "source_bindings": [
+    {
+      "adapter": "official_web",
+      "url": "https://pypi.org/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://docs.pypi.org/api/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://docs.pypi.org/api/index-api/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://blog.pypi.org/posts/2026-09-08-file-hosting-errors/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://blog.pypi.org/posts/2026-10-14-dev-docs-move-to-dev-pypi-org/"
+    }
+  ],
+  "source_count": 5,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 13,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
