@@ -12,6 +12,11 @@ from source_engine.normalize import host_allowed
 
 ROOT = Path(__file__).resolve().parents[1]
 SERVICE_IDS = ("bitbucket", "npm", "pypi")
+EXPECTED_LIFECYCLE_STATES = {
+    "bitbucket": "verified",
+    "npm": "review",
+    "pypi": "review",
+}
 
 
 def _yaml(path: str):
@@ -44,8 +49,15 @@ def test_p0_services_have_explicit_official_bindings_and_exact_boundaries():
         }
         assert cfg["boundary"]["shared_infrastructure_allowed"] is False
         assert cfg["boundary"]["mode"] == "configured"
-        assert lifecycle[service_id]["state"] == "review"
+        assert lifecycle[service_id]["state"] == EXPECTED_LIFECYCLE_STATES[service_id]
         assert lifecycle[service_id]["enabled"] is True
+        assert lifecycle[service_id]["state"] != "production"
+
+    # This one-service verified transition is backed by the dated review record.
+    # npm and PyPI intentionally remain in review; this is not a bulk promotion.
+    assert lifecycle["bitbucket"]["reason"] == (
+        "independent_official_evidence_qualification_2026-12-12"
+    )
 
 
 def test_p0_services_are_not_added_to_the_default_durable_batch():
