@@ -63,3 +63,41 @@ def test_load_previous_domains_rejects_wrong_service_identity(tmp_path: Path):
     path.write_text(json.dumps(data), encoding="utf-8")
     with pytest.raises(ValueError, match="invalid service identity"):
         load_previous_domains(tmp_path)
+
+
+def test_load_manifest_domains_reads_domains_file_and_matches_assets(tmp_path: Path):
+    from scripts.messenger_candidate_guard import load_manifest_domains
+
+    domains = ["messenger.com", "www.messenger.com"]
+    manifest = {
+        "service_id": "messenger",
+        "assets": [{"type": "domain", "value": value} for value in domains],
+    }
+    domains_path = tmp_path / "domains.txt"
+    domains_path.write_text("\n".join(domains) + "\n", encoding="utf-8")
+    assert load_manifest_domains(manifest, domains_path) == domains
+
+
+def test_load_manifest_domains_fails_closed_on_asset_mismatch(tmp_path: Path):
+    from scripts.messenger_candidate_guard import load_manifest_domains
+
+    manifest = {
+        "service_id": "messenger",
+        "assets": [{"type": "domain", "value": "messenger.com"}],
+    }
+    domains_path = tmp_path / "domains.txt"
+    domains_path.write_text("messenger.com\nwww.messenger.com\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="disagree"):
+        load_manifest_domains(manifest, domains_path)
+
+
+def test_load_manifest_domains_rejects_wrong_service_identity(tmp_path: Path):
+    from scripts.messenger_candidate_guard import load_manifest_domains
+
+    domains_path = tmp_path / "domains.txt"
+    domains_path.write_text("messenger.com\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="invalid service identity"):
+        load_manifest_domains(
+            {"service_id": "threads", "assets": [{"type": "domain", "value": "messenger.com"}]},
+            domains_path,
+        )
