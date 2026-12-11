@@ -22,6 +22,35 @@ def _domain_assets(provenance: dict[str, Any]) -> list[str]:
     })
 
 
+def load_manifest_domains(provenance: dict[str, Any], domains_path: Path) -> list[str]:
+    """Read a generated domains.txt and require exact agreement with provenance assets."""
+    if not isinstance(provenance, dict) or provenance.get("service_id") != "messenger":
+        raise ValueError("generated Messenger provenance has an invalid service identity")
+    if not domains_path.is_file():
+        raise ValueError("generated Messenger domains.txt is missing")
+
+    file_domains = sorted({
+        line.strip().lower()
+        for line in domains_path.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    })
+    asset_domains = _domain_assets(provenance)
+
+    if not file_domains:
+        raise ValueError("generated Messenger domain boundary is empty")
+    if not asset_domains:
+        raise ValueError("generated Messenger provenance has no domain assets")
+    if file_domains != asset_domains:
+        missing_from_file = sorted(set(asset_domains) - set(file_domains))
+        missing_from_provenance = sorted(set(file_domains) - set(asset_domains))
+        raise ValueError(
+            "generated Messenger domains.txt and provenance assets disagree: "
+            f"missing_from_file={missing_from_file}, "
+            f"missing_from_provenance={missing_from_provenance}"
+        )
+    return file_domains
+
+
 def load_previous_domains(repo_root: Path) -> list[str]:
     """Read domains.txt and require exact agreement with provenance assets."""
     directory = repo_root / "generated" / "source" / "messenger"
