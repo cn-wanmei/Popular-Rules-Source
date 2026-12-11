@@ -1,0 +1,21 @@
+version: 1
+schema: source_non_routable_candidate_registry_v1
+candidates:
+  quest:
+    display_name: Meta Quest
+    ecosystem: meta
+    status: review
+    disposition: device_platform_no_independent_web_service_proven
+    official_sources:
+    - https://www.meta.com/technologies/
+    - https://www.meta.com/help/quest/
+    allowed_host_exact: []
+    allowed_host_suffixes: []
+    rationale: >-
+      Meta's official technology catalogue classifies Quest under Devices, while
+      its Apps and Services entries identify the independently hosted products.
+      No distinct routable Quest web-service hostname is established by these
+      references. Do not infer ownership of meta.com, developers.meta.com,
+      account, CDN, telemetry, or shared platform endpoints from the device
+      listing.
+    next_action: require_service_specific_official_runtime_endpoint_before_registration
