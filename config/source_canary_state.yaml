@@ -1527,8 +1527,3 @@ services:
     enabled: true
     reason: p2_amazon_meta_service_tree_discovery
     last_transition: '2026-12-12'
-  quest:
-    state: review
-    enabled: true
-    reason: p2_meta_quest_no_independent_web_service
-    last_transition: '2026-12-12'
