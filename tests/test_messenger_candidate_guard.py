@@ -138,6 +138,7 @@ def test_validate_snapshot_projection_fails_on_digest_mismatch():
     from scripts.messenger_candidate_guard import validate_snapshot_projection
 
     provenance = {
+        "schema": "source_provenance_v3",
         "service_id": "messenger",
         "snapshot_id": "snap-messenger-test",
         "content_digest": "c" * 64,
@@ -165,6 +166,7 @@ def test_validate_snapshot_projection_fails_on_domain_asset_mismatch():
 
     domains = ["messenger.com"]
     provenance = {
+        "schema": "source_provenance_v3",
         "service_id": "messenger",
         "snapshot_id": "snap-messenger-test",
         "content_digest": "c" * 64,
