@@ -61,8 +61,9 @@ def validate_snapshot_projection(
     if not isinstance(snapshot_manifest, dict) or snapshot_manifest.get("service_id") != "messenger":
         raise ValueError("Messenger snapshot manifest has an invalid service identity")
 
-    if provenance.get("schema") != "source_provenance_v3":
-        raise ValueError("Messenger provenance schema is not source_provenance_v3")
+    provenance_schema = provenance.get("schema")
+    if provenance_schema not in {"source_provenance_v3", "source_snapshot_v2"}:
+        raise ValueError("Messenger provenance schema is not a supported Source schema")
     if snapshot_manifest.get("schema") != "source_snapshot_v2":
         raise ValueError("Messenger snapshot manifest schema is not source_snapshot_v2")
 
@@ -92,6 +93,36 @@ def validate_snapshot_projection(
     })
     if projected_domains != manifest_domains:
         raise ValueError("Messenger provenance assets and snapshot manifest domains disagree")
+
+    # Depending on whether the generated view reuses an existing immutable
+    # snapshot or materializes a new identity, the generated provenance path
+    # can contain either the compact v3 projection or the full v2 manifest.
+    if provenance_schema == "source_snapshot_v2":
+        full_fields = (
+            "created_at",
+            "parser_version",
+            "generator_version",
+            "service_config_digest",
+            "source_count",
+            "official_source_count",
+            "domain_count",
+            "official_extracted",
+            "trusted_extracted",
+            "unverified_candidate_count",
+            "unverified_candidate_domains",
+            "domains",
+            "source_bindings",
+            "previous_domain_count",
+            "change_assessment",
+            "domain_diff",
+            "errors",
+            "release_state",
+            "release_reasons",
+            "last_known_good",
+        )
+        for field in full_fields:
+            if provenance.get(field) != snapshot_manifest.get(field):
+                raise ValueError(f"Messenger generated snapshot and persisted snapshot mismatch for {field}")
 
 
 def load_previous_domains(repo_root: Path) -> list[str]:
