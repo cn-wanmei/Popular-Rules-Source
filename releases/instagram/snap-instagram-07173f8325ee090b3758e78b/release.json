@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "87ae885e014ea10fcb4d14ee2d48e64b99d79d15020d717eae7de3bcb94d9a9a",
+    "manifest.json": "ab02358e7ad6e7cb46cc8671839c3d221a62392e3f01b9e12aa4f8f1e8137309",
+    "provenance.json": "06747c2f3dba23ad4e8b64fb6f7dc161e9bdfd8ed9a9256642987a92655540eb",
+    "snapshot_content.json": "e93a5983468f521bf9430e0456df5f17ceb4c44d3296bf6f73924604d70a71e3"
+  },
+  "content_digest": "d255b24e95d8c0e38a8dea77e377ac264c1d5a8ff5a3ba18be0640b2ce64047a",
+  "created_at": "2026-12-11T21:04:20.479071+00:00",
+  "evidence_digest": "b2725e6e33bdfa2cff4ddffc705294c0c8adf11f22673303ff6287cd8eb46bbc",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "09fa40bc5749b9e2d2e62660a8521dc8488172ed0d174a9821c9b89c2c0093e6",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "07173f8325ee090b3758e78b48837b9ff3f570fab1bae00415c6275d37b67741",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "instagram",
+  "snapshot_id": "snap-instagram-07173f8325ee090b3758e78b",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "d5a3ba3affb559780d9e4d43c392f97c1b62272e999c47d8d78b9f786e3d3fb2",
+    "manifest.json": "f6c198c975673300fcefd22ea82ccd262473ff4d65c1c7039e73d0125a5b70cc",
+    "provenance.json": "ac290960e159ac707d5a36387912a8f8f51fc4697c4b18e61e939593a814d148",
+    "snapshot_content.json": "e3384aceb2feb7449133777f77adbc3093a57c3d3c70225f65970bbde90a359e"
+  },
+  "content_digest": "b38686b747f1b159149301eb276a954472ad284dfecf5748445d9b6da7d6f50e",
+  "created_at": "2026-12-11T21:04:17.314895+00:00",
+  "evidence_digest": "7a7f8b490c7d17b92f390ea14fe456a4a978473c215d4cf3dad78e417c7ca0dd",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "cdef814232093e7b19d6c012da1b6d0ccdc042edd0f6202979b239358c5373d8",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "8069882d286fb0e518b32b3dd3059c1b466b10a82229d909fdb9cb0eba9a7ea7",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "whatsapp",
+  "snapshot_id": "snap-whatsapp-8069882d286fb0e518b32b3d",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

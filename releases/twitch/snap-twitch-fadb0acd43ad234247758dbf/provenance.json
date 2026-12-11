@@ -1,0 +1,120 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:cd7ad7aa1266557d27e44cb560e3d0338e50b270077aad1380b9df88a4de5f94",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitch-001-a2996c8fc1ff",
+        "EV-twitch-003-b9d69c586f61"
+      ],
+      "service_id": "twitch",
+      "type": "domain",
+      "value": "help.twitch.tv"
+    },
+    {
+      "asset_id": "sha256:494fce13e46d86c2754e1478ded9267cf90e72e37cbd9c83e4c42638dd4bb724",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitch-001-a2996c8fc1ff",
+        "EV-twitch-002-fd4d9ecd8489"
+      ],
+      "service_id": "twitch",
+      "type": "domain",
+      "value": "twitch.tv"
+    },
+    {
+      "asset_id": "sha256:70c841448af498dcccca3079d81b53c8605f241ca81d393918654dc8d78e9d71",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitch-001-a2996c8fc1ff",
+        "EV-twitch-002-fd4d9ecd8489",
+        "EV-twitch-003-b9d69c586f61"
+      ],
+      "service_id": "twitch",
+      "type": "domain",
+      "value": "www.twitch.tv"
+    }
+  ],
+  "content_digest": "49b1c66cec060a14d2d8df4aa61eefbd7a38e5dcd4c962f70beedd599580e7ed",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "a2996c8fc1fff6223d5414c9ea6fda333e82f4e7ce131f664e1d4dee813f1d5a",
+      "domains_extracted": 3,
+      "evidence_id": "EV-twitch-001-a2996c8fc1ff",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.twitch.tv/p/en/about/",
+      "retrieved_at": "2026-12-11T21:03:50.685139+00:00",
+      "service_id": "twitch",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.twitch.tv/p/en/about/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "fd4d9ecd8489f399394882bf46c3a2f5977134fed96b8b8013d4f0cabd3989c7",
+      "domains_extracted": 2,
+      "evidence_id": "EV-twitch-002-fd4d9ecd8489",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.twitch.tv/p/en/terms-of-service/",
+      "retrieved_at": "2026-12-11T21:03:50.874145+00:00",
+      "service_id": "twitch",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.twitch.tv/p/en/terms-of-service/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "b9d69c586f611870c3d8d2acc2b61df249c0d038bc303313db12d95025a093a0",
+      "domains_extracted": 2,
+      "evidence_id": "EV-twitch-003-b9d69c586f61",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://help.twitch.tv/s/article/how-twitch-contacts-you?language=en_US",
+      "retrieved_at": "2026-12-11T21:03:51.285109+00:00",
+      "service_id": "twitch",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://help.twitch.tv/s/article/how-twitch-contacts-you?language=en_US",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "569eed4a48b478959ad38f8ee23f651e30a6b0f6f9ca3d98b7ef28674006736f",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "b0956c7876016e98993267005ad225a0c7a766632dc8699a004b298cdc20c389",
+  "release_digest": "fadb0acd43ad234247758dbf46b75f14ee4e78b7657c1755a7fd8f1a46dd5a1b",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "twitch",
+  "snapshot_id": "snap-twitch-fadb0acd43ad234247758dbf",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

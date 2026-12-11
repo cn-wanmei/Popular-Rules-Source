@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:806e133279610ba174e995c773cb63b6ddd95cbae5a34354e1c93129c84c2b61",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-facebook-001-844aedb8cf89",
+        "EV-facebook-002-be58ea8aafad"
+      ],
+      "service_id": "facebook",
+      "type": "domain",
+      "value": "www.facebook.com"
+    }
+  ],
+  "content_digest": "38bf57e89a546b53c643e43ef1cbf20d662871d7790717adfbbf555553552bb3",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "844aedb8cf898b777f2d943151ce042cb51e5c837102b9e79b985fa32ff0b630",
+      "domains_extracted": 1,
+      "evidence_id": "EV-facebook-001-844aedb8cf89",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.meta.com/facebook-app/",
+      "retrieved_at": "2026-12-11T21:04:22.837180+00:00",
+      "service_id": "facebook",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.meta.com/facebook-app/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "be58ea8aafad939a3a1c7e9633c5cb1861132ee4fbdd0ae5caa9a9415f57613b",
+      "domains_extracted": 1,
+      "evidence_id": "EV-facebook-002-be58ea8aafad",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.facebook.com/",
+      "retrieved_at": "2026-12-11T21:04:23.564627+00:00",
+      "service_id": "facebook",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.facebook.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "3fa59e94297de8ba6ebb0efa1222b0a9692dd3a099a1e9ecf9945cae885c0ea6",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "7e7e776c81d29b87c0afe26944407e01f738e2e333dbdc642db6c5b6cfc4a5c0",
+  "release_digest": "3177d1b9061c477d61538b8d4e38822d635ce4fd955bbd2ecb1f05983775c284",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "facebook",
+  "snapshot_id": "snap-facebook-3177d1b9061c477d61538b8d",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

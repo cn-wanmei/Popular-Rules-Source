@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "4bb579fd6590393afc7ce9099012a79156ab11a31168e3f4c620eaa15bc078a5",
+    "manifest.json": "ed86fd0c1ad50e3ad7805ff615fdb11716d29de10b2674d4f40416966d9be86e",
+    "provenance.json": "03f1492291b790d18c866eca9e8de10afa6aed7d85a56fea9a5d4d4333260b3b",
+    "snapshot_content.json": "adf6c758ae5127d908f5c114cc2876f34de68e3e02ac1f5a92227230d83bf7b5"
+  },
+  "content_digest": "74899679b417aacc964ef467b8a3b5e743b85fed3364735b0bd95e6701069ac6",
+  "created_at": "2026-12-11T21:04:22.320400+00:00",
+  "evidence_digest": "b9eded66e6562d530628e4f3bccb6bd30a47edd9370b8e944652985e68fde84b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "a7ba61161964dc6d6b62339c5191a4110ed9e6a0c60b44c39ddb731d4eff63bf",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "4e7ec8d4c64378800d51422c7cc6e880d63b1e4bb46ac80bf76287687614eaba",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "primevideo",
+  "snapshot_id": "snap-primevideo-4e7ec8d4c64378800d51422c",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

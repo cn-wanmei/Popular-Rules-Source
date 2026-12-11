@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:89dfefabc575df879cb8c3c8364bc25e332c3de60e08f5fa0141948a521f5fa6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-amazonpay-001-ab575dc47b9c"
+      ],
+      "service_id": "amazonpay",
+      "type": "domain",
+      "value": "pay.amazon.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 0.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "b1d57e734445f3ac96a92cb56aa22716255920e5819fc8452f691b7fd81a3fc7",
+  "created_at": "2026-12-11T21:03:57.094285+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [
+      "pay.amazon.com"
+    ],
+    "added_count": 1,
+    "current_count": 1,
+    "previous_count": 0,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [],
+    "unchanged_count": 0
+  },
+  "domains": [
+    "pay.amazon.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "ab575dc47b9c3d221e38975c434e19a45cba08b0bc9a8924f066c90262dbfb97",
+      "domains_extracted": 1,
+      "evidence_id": "EV-amazonpay-001-ab575dc47b9c",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://pay.amazon.com/",
+      "retrieved_at": "2026-12-11T21:03:56.983257+00:00",
+      "service_id": "amazonpay",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://pay.amazon.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "e472f62315ccbcbfd46b04466ee52eb8c6d9f480e29db4fa94cfe7bf86012465",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "055814fa01db765f611f00f838dbb8eee8b589142f4ffd25e4dbecf02facd03a",
+  "previous_domain_count": 0,
+  "release_digest": "cd2830d1e3ae7df0072ae07bb9e30958a7a4500a25d8f5868da5e80cbc4d3cac",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "72c5ec82f9568b7857f07e726cc92a158d9537bd6cc478e095da763bc98d13e4",
+  "service_id": "amazonpay",
+  "snapshot_content_sha256": "b1d57e734445f3ac96a92cb56aa22716255920e5819fc8452f691b7fd81a3fc7",
+  "snapshot_id": "snap-amazonpay-cd2830d1e3ae7df0072ae07b",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://pay.amazon.com/"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

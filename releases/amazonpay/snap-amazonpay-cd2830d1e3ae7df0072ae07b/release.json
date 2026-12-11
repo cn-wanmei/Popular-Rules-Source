@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "6efa6ac3cbf619b64db347d2291ddd8055ef6df56600c519fcfe2e39cd4799f7",
+    "manifest.json": "a41a383d974dd7b0d65fd0c1b3efb0dcae098ff4d09fa014bcc842520d39d829",
+    "provenance.json": "b2b0452af6bc2e0e08c6acccf24996f87adef56f4afe1e18abd034eae38d5348",
+    "snapshot_content.json": "797a735623993ed9f6c69be17897b5431b96213c6e7fa6b4f893bbd385221b50"
+  },
+  "content_digest": "b1d57e734445f3ac96a92cb56aa22716255920e5819fc8452f691b7fd81a3fc7",
+  "created_at": "2026-12-11T21:04:38.741515+00:00",
+  "evidence_digest": "e472f62315ccbcbfd46b04466ee52eb8c6d9f480e29db4fa94cfe7bf86012465",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "055814fa01db765f611f00f838dbb8eee8b589142f4ffd25e4dbecf02facd03a",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "cd2830d1e3ae7df0072ae07bb9e30958a7a4500a25d8f5868da5e80cbc4d3cac",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "amazonpay",
+  "snapshot_id": "snap-amazonpay-cd2830d1e3ae7df0072ae07b",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

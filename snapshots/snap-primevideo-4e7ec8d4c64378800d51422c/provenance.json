@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:6120792dc1c677b51f547a30e85620100979a8b7951f1f10c80206c02d37bc50",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-primevideo-001-4c24eaf75874",
+        "EV-primevideo-002-f429215fb0e0"
+      ],
+      "service_id": "primevideo",
+      "type": "domain",
+      "value": "www.primevideo.com"
+    }
+  ],
+  "content_digest": "74899679b417aacc964ef467b8a3b5e743b85fed3364735b0bd95e6701069ac6",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "4c24eaf758742dae193d101d3b92d6d65e2b57ed359c74d78fc911534e341909",
+      "domains_extracted": 1,
+      "evidence_id": "EV-primevideo-001-4c24eaf75874",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.primevideo.com/",
+      "retrieved_at": "2026-12-11T21:04:21.702985+00:00",
+      "service_id": "primevideo",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.primevideo.com/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "f429215fb0e0c9829013f08e0b07fef782c4328d3968206fa65f695556a54cfd",
+      "domains_extracted": 1,
+      "evidence_id": "EV-primevideo-002-f429215fb0e0",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.primevideo.com/help/",
+      "retrieved_at": "2026-12-11T21:04:22.225028+00:00",
+      "service_id": "primevideo",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.primevideo.com/help/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "b9eded66e6562d530628e4f3bccb6bd30a47edd9370b8e944652985e68fde84b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "a7ba61161964dc6d6b62339c5191a4110ed9e6a0c60b44c39ddb731d4eff63bf",
+  "release_digest": "4e7ec8d4c64378800d51422c7cc6e880d63b1e4bb46ac80bf76287687614eaba",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "primevideo",
+  "snapshot_id": "snap-primevideo-4e7ec8d4c64378800d51422c",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
