@@ -6842,23 +6842,3 @@ services:
       min_confidence: high
     boundary:
       shared_infrastructure_allowed: false
-  quest:
-    display_name: Meta Quest
-    ecosystem: meta
-    official_sources:
-    - https://www.meta.com/technologies/
-    - https://www.meta.com/help/quest/
-    allowed_host_exact: []
-    allowed_host_suffixes: []
-    coverage:
-      domain: review
-      ip: unknown
-      cidr: none
-    source_policy:
-      official_required: true
-      allowed_authorities:
-      - official
-      min_confidence: high
-    boundary:
-      shared_infrastructure_allowed: false
-    candidate_disposition: device_platform_no_independent_web_service_proven
