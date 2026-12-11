@@ -39,23 +39,10 @@ jobs:
         run: python -m source_engine validate
 
       - name: Preserve prior Messenger boundary
-        run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
-
-          path = Path("generated/source/messenger/provenance.json")
-          if not path.is_file():
-              raise SystemExit("existing Messenger provenance is required for a bounded candidate refresh")
-          previous = json.loads(path.read_text(encoding="utf-8"))
-          domains = sorted(set(previous.get("domains") or []))
-          if not domains:
-              raise SystemExit("existing Messenger domain boundary is empty; stop for manual review")
-          Path("messenger-previous-domains.json").write_text(
-              json.dumps(domains, ensure_ascii=False, indent=2) + "\n",
-              encoding="utf-8",
-          )
-          PY
+        run: >-
+          python scripts/messenger_candidate_guard.py
+          --repo-root .
+          --output messenger-previous-domains.json
 
       - name: Generate Messenger candidate only
         run: python -m source_engine generate --service messenger --allow-blocked > messenger-generation.log
