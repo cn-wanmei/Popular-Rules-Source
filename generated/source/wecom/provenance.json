@@ -31,34 +31,7 @@
       "value": "work.weixin.qq.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "685a63597505dbf0b4902872f8de91bb0000444128e0fadffbb56cfb633b0010",
-  "created_at": "2026-12-12T21:53:57.897915+00:00",
-  "domain_count": 3,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 3,
-    "previous_count": 3,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "developer.work.weixin.qq.com",
-      "open.work.weixin.qq.com",
-      "work.weixin.qq.com"
-    ],
-    "unchanged_count": 3
-  },
-  "domains": [
-    "developer.work.weixin.qq.com",
-    "open.work.weixin.qq.com",
-    "work.weixin.qq.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -96,36 +69,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 3,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "51a04f36f18976eba941cbb423e1a5cadab83d2e184e9a9ed0af3eb6f4daea45",
-  "previous_domain_count": 3,
   "release_digest": "ba6414858ce7ed4e47fbdea97d11438941e28c77e1a912ff089cc1edaf8f8d96",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "2df8ad4f9c476cf05ffa62dd1d3f55c01c02e39cc47e479d852fc5167486a2b2",
+  "schema": "source_provenance_v3",
   "service_id": "wecom",
-  "snapshot_content_sha256": "685a63597505dbf0b4902872f8de91bb0000444128e0fadffbb56cfb633b0010",
   "snapshot_id": "snap-wecom-ba6414858ce7ed4e47fbdea9",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://work.weixin.qq.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 3,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

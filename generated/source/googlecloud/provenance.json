@@ -51,38 +51,7 @@
       "value": "status.cloud.google.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "aadfffd95ca0b304147f35cf32f946f15b8ba7c67f40247c7371035c8882a0e0",
-  "created_at": "2026-12-12T21:51:54.170785+00:00",
-  "domain_count": 5,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 5,
-    "previous_count": 5,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "cloud.google.com",
-      "console.cloud.google.com",
-      "docs.cloud.google.com",
-      "partners.cloud.google.com",
-      "status.cloud.google.com"
-    ],
-    "unchanged_count": 5
-  },
-  "domains": [
-    "cloud.google.com",
-    "console.cloud.google.com",
-    "docs.cloud.google.com",
-    "partners.cloud.google.com",
-    "status.cloud.google.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -120,36 +89,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 5,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "7596136202ec2861d0da515eecf34c9acc223b20cb22474878a84bc856021ce6",
-  "previous_domain_count": 5,
   "release_digest": "dfb35c23f457c97c1bea1bdc41a3756b820f5f063a0268cb1e26cd1f1c8058cc",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "f601c5f1163cf538d09044a9a2cdb040fabfca219e54465db81d1f055f5cf673",
+  "schema": "source_provenance_v3",
   "service_id": "googlecloud",
-  "snapshot_content_sha256": "aadfffd95ca0b304147f35cf32f946f15b8ba7c67f40247c7371035c8882a0e0",
   "snapshot_id": "snap-googlecloud-dfb35c23f457c97c1bea1bdc",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://cloud.google.com/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 5,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

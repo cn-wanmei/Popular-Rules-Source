@@ -11,30 +11,7 @@
       "value": "read.amazon.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "d7ebef74796269420b6e58b5a7a0d4b7d6424384388962e5a49c1d02964fb12d",
-  "created_at": "2026-12-12T21:53:33.740478+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "read.amazon.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "read.amazon.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -88,40 +65,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "b43453b73c9bf2b79a2e15ab6424ee948ea26ef0ddca2834b253feadf4b91413",
-  "previous_domain_count": 1,
   "release_digest": "4289c23516d2e24190a85c65cda42e7cf9bfcbb78f9bd6bd800a71a983cd81ad",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "2b83727d865d4838eca5c854ff23a06122680c0168fa307b79ae5f4657cbd750",
+  "schema": "source_provenance_v3",
   "service_id": "kindle",
-  "snapshot_content_sha256": "d7ebef74796269420b6e58b5a7a0d4b7d6424384388962e5a49c1d02964fb12d",
   "snapshot_id": "snap-kindle-4289c23516d2e24190a85c65",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://read.amazon.com/"
-    },
-    {
-      "adapter": null,
-      "url": "https://digprjsurvey.amazon.com/csad/help/node/GCQEMKHLBENNKWU2"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 1,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }
