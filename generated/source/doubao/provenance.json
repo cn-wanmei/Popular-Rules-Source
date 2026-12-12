@@ -4,7 +4,7 @@
       "asset_id": "sha256:40832766eb8c0a6ffb66df98ae4447821dfab465ef319df454f53a60e65a8019",
       "classification": "service",
       "evidence_ids": [
-        "EV-doubao-001-5c58752916d5"
+        "EV-doubao-001-3cceb9b944b2"
       ],
       "service_id": "doubao",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:daaee758e23791751595712fe8c1fbe2208a7297415d2376e7e1aa719650f01c",
       "classification": "service",
       "evidence_ids": [
-        "EV-doubao-001-5c58752916d5"
+        "EV-doubao-001-3cceb9b944b2"
       ],
       "service_id": "doubao",
       "type": "domain",
@@ -24,7 +24,7 @@
       "asset_id": "sha256:2412e65d68ea96f25e1c0fbf1e63a71558c6cd19ad79e34f758833bfc3915915",
       "classification": "service",
       "evidence_ids": [
-        "EV-doubao-001-5c58752916d5"
+        "EV-doubao-001-3cceb9b944b2"
       ],
       "service_id": "doubao",
       "type": "domain",
@@ -34,7 +34,7 @@
       "asset_id": "sha256:f90c6f5b093a5e8741216821b5095ed8ce45f29ac28c16c0c31f9749fd8e4747",
       "classification": "service",
       "evidence_ids": [
-        "EV-doubao-001-5c58752916d5"
+        "EV-doubao-001-3cceb9b944b2"
       ],
       "service_id": "doubao",
       "type": "domain",
@@ -46,8 +46,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "6bfec8dd44b0f869163b12a8c2d28e4954224069a362008c99451f8b8e0945b0",
-  "created_at": "2026-12-12T16:58:49.132727+00:00",
+  "content_digest": "a4b8b5992ca7ddb15caa7249aea71874d4c862ad6f233730b057a7ada888661b",
+  "created_at": "2026-12-12T21:51:31.399117+00:00",
   "domain_count": 4,
   "domain_diff": {
     "added": [],
@@ -75,12 +75,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "5c58752916d5de96d51a62402ab38e3cb80de9b6f28be1138be239bd3b2178a4",
+      "content_hash": "3cceb9b944b2a33b0c4169dcf35f3d3dfb05ca780a7badf4ba19d7641145e63f",
       "domains_extracted": 4,
-      "evidence_id": "EV-doubao-001-5c58752916d5",
+      "evidence_id": "EV-doubao-001-3cceb9b944b2",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.doubao.com/chat/",
-      "retrieved_at": "2026-12-12T16:58:49.007334+00:00",
+      "retrieved_at": "2026-12-12T21:51:31.305513+00:00",
       "service_id": "doubao",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -89,7 +89,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "383cad82d6cdfb3e7c024ce51bf0da8b043f4d2c1a26e432898aecd3d06ea711",
+  "evidence_digest": "80adc99c7261ff62e64377ea34f48a34b413f4c4b8ba1c96cc178f4b48e8355a",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -115,15 +115,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "d0a03d558d8760c1eab7a78de59a4fb5662ff0ba0ef4efa4c8f100cd7013ad98",
   "previous_domain_count": 4,
-  "release_digest": "1e0e4e148054117123cc172aa00524ce3c6b2e64b479f5caddf3370d701f6aec",
+  "release_digest": "a66217d43859370bd5da5d6a8954205a1925d87217105c7162d4e41cc94a7440",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "7782653f06a99a1c505f07b45fc0845b2af8bc13a5411b240b39c1c92a7552b3",
   "service_id": "doubao",
-  "snapshot_content_sha256": "6bfec8dd44b0f869163b12a8c2d28e4954224069a362008c99451f8b8e0945b0",
-  "snapshot_id": "snap-doubao-1e0e4e148054117123cc172a",
+  "snapshot_content_sha256": "a4b8b5992ca7ddb15caa7249aea71874d4c862ad6f233730b057a7ada888661b",
+  "snapshot_id": "snap-doubao-a66217d43859370bd5da5d6a",
   "source_bindings": [
     {
       "adapter": null,

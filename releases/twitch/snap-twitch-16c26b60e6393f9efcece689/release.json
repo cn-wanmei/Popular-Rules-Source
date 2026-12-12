@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "15f4b5fc4b327188dad727f7016e6fb2ddb40a993de2df512e25497722df51e7",
+    "manifest.json": "2004e18c55fb4591a52ca746406b526ae8f517aaa9a0e57a3877b2aa9d52bcd6",
+    "provenance.json": "a4c99ced8d1a232b15f611575162c8f035842a0bcc5c331f2519a9e8f9275bce",
+    "snapshot_content.json": "5a0f85ba61d0942f51d8474c7ec6279b0a3e582431fbc83cb968e7929815ba1d"
+  },
+  "content_digest": "2f205694ce18911bf21092f57979206742ea342ad9d5b086bdf68c98d54f0642",
+  "created_at": "2026-12-12T21:51:53.461422+00:00",
+  "evidence_digest": "3a4591513530f9182040d81c6dd32a6d0f2304d3145a36d86ede018cc359c88a",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "b0956c7876016e98993267005ad225a0c7a766632dc8699a004b298cdc20c389",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "16c26b60e6393f9efcece68972315c6dfd19a386aae0ac2dc07516aa2a41a17f",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "twitch",
+  "snapshot_id": "snap-twitch-16c26b60e6393f9efcece689",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

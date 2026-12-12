@@ -4,7 +4,7 @@
       "asset_id": "sha256:8a0f5ead1a3a47aee397d3d529e25fa0fb45ab250700f465d0b451cfe8a1e3b8",
       "classification": "service",
       "evidence_ids": [
-        "EV-threads-001-9e2d73d5c706",
+        "EV-threads-001-7033f954911f",
         "EV-threads-002-8d277ad1eda5"
       ],
       "service_id": "threads",
@@ -17,8 +17,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "a7d4155d5e6e104d56f95be98a943ed3c9388424afd4392aad67821da5e29ab7",
-  "created_at": "2026-12-12T17:01:05.743831+00:00",
+  "content_digest": "5a167e5a726d95adfb62d6b980409f7c698af98487a66ab074616dfab5ab763f",
+  "created_at": "2026-12-12T21:53:16.333126+00:00",
   "domain_count": 1,
   "domain_diff": {
     "added": [],
@@ -40,12 +40,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "9e2d73d5c706caca3325dbacedac9681de604fc2a5ef1ddbfe9ac015d29f8c16",
+      "content_hash": "7033f954911f65f6d8c64413fdebe8784dc403b0425ae9c37546bff7298ee26c",
       "domains_extracted": 1,
-      "evidence_id": "EV-threads-001-9e2d73d5c706",
+      "evidence_id": "EV-threads-001-7033f954911f",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.threads.com/",
-      "retrieved_at": "2026-12-12T17:01:04.096435+00:00",
+      "retrieved_at": "2026-12-12T21:53:15.044849+00:00",
       "service_id": "threads",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -61,7 +61,7 @@
       "evidence_id": "EV-threads-002-8d277ad1eda5",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://about.fb.com/news/2025/04/new-features-threads-web-experience/",
-      "retrieved_at": "2026-12-12T17:01:05.627189+00:00",
+      "retrieved_at": "2026-12-12T21:53:16.248124+00:00",
       "service_id": "threads",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -70,7 +70,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "34bab19461dc2d3f7760fbd5bb5fbb229b040e0c19b3d3c821299315599f6007",
+  "evidence_digest": "8f7419fa8eaff84753b1793bccb870e54a95835a56a5f3fe930212f6e8cb5b40",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -96,15 +96,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "633b038387257dc86551d1741b6c0d3f20b6b45dc276e978f254f90cb20e0109",
   "previous_domain_count": 1,
-  "release_digest": "a9bca76ee03bb2dddaa8d31bab094b9a0e3f127ba8ad15b10e5f198098c784f7",
+  "release_digest": "f609d5d06a42c5e37636b1417db3f8fd53687ef3dc24a8a998c7817eb0d999f4",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "c3c52288b86ec327c84121be1c2189b05487ca3f87cc360f6f8327bba0ecd061",
   "service_id": "threads",
-  "snapshot_content_sha256": "a7d4155d5e6e104d56f95be98a943ed3c9388424afd4392aad67821da5e29ab7",
-  "snapshot_id": "snap-threads-a9bca76ee03bb2dddaa8d31b",
+  "snapshot_content_sha256": "5a167e5a726d95adfb62d6b980409f7c698af98487a66ab074616dfab5ab763f",
+  "snapshot_id": "snap-threads-f609d5d06a42c5e37636b141",
   "source_bindings": [
     {
       "adapter": null,

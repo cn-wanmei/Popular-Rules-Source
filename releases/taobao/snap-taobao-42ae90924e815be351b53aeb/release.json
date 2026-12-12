@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "818ce8e07ffdc768387f91f4b1c5e03a75fe4a039c649aaad7d491dc264640a6",
+    "manifest.json": "c1d05bce4112f9601d8488d4469998711977ffe2dad16b4e23a29990f6b18247",
+    "provenance.json": "f3f0d561a974df90e805eace2d13157bb100c30f7c13413674755763e5848052",
+    "snapshot_content.json": "6cb5e12eebea339ea2a3b5e9bedd99ad3769dd032a467bb9623bd84eea011749"
+  },
+  "content_digest": "dbe0d99dbf0ba83e41246555af2dda9129c5c88b2d95422a5011e8eb4d32e394",
+  "created_at": "2026-12-12T21:51:53.790442+00:00",
+  "evidence_digest": "071cadf4fdbafc1cf70ab36324db62745865fd6eef6d4f804532e9e7639af881",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "9e38c8ab8072e03dc76b9f462b72c893730db1977cd0bb401988aa2f4e427038",
+  "reconciliation": {
+    "status": "AUDIT_ARCHIVE_ONLY"
+  },
+  "release_digest": "42ae90924e815be351b53aebe4fab40ee6dc23e58e0f5a575a6e7a275d2ccb12",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "taobao",
+  "snapshot_id": "snap-taobao-42ae90924e815be351b53aeb",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.07142857142857142,
+      "removal_ratio": 0.9285714285714286,
+      "status": "REVIEW_REMOVAL"
+    },
+    "errors": [],
+    "handoff_eligible": false,
+    "release_state": "REVIEW"
+  },
+  "version": "0.5.0"
+}

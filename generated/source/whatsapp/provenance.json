@@ -4,7 +4,7 @@
       "asset_id": "sha256:12b028546329961ef8de9df49afa0866e8648d3d5ec6e71193805e0864b1b386",
       "classification": "service",
       "evidence_ids": [
-        "EV-whatsapp-002-d0dcff5b5b37"
+        "EV-whatsapp-002-5f8dea58b82c"
       ],
       "service_id": "whatsapp",
       "type": "domain",
@@ -16,8 +16,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "eb82e968613d1c8d15ceefc135f844243f83d849cc6229b1ff5dcde684be254f",
-  "created_at": "2026-12-12T17:01:22.466799+00:00",
+  "content_digest": "5c3aad39c9f40f0616c7129dda3532a172f2555a360efa7312f98f8b8f90e6b3",
+  "created_at": "2026-12-12T21:51:48.464984+00:00",
   "domain_count": 1,
   "domain_diff": {
     "added": [],
@@ -39,12 +39,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "f71d4b2976501e1fa1bbf6e767061629e238d0191e6675d8d8112a9a8ad296bd",
+      "content_hash": "7c7c02abda486d703c476102662cf3f121d63f4711904ff67b87965432ae25e6",
       "domains_extracted": 0,
-      "evidence_id": "EV-whatsapp-001-f71d4b297650",
+      "evidence_id": "EV-whatsapp-001-7c7c02abda48",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.meta.com/whatsapp/",
-      "retrieved_at": "2026-12-12T17:01:21.926633+00:00",
+      "retrieved_at": "2026-12-12T21:51:48.025347+00:00",
       "service_id": "whatsapp",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -55,12 +55,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "d0dcff5b5b3795856a667cc0623fb1bf6a42049220b5e75a29cabcf80a6de9cd",
+      "content_hash": "5f8dea58b82c522366e5e24c96e3cfc224b514137cdc53cabfb6260f0bdf4cd8",
       "domains_extracted": 1,
-      "evidence_id": "EV-whatsapp-002-d0dcff5b5b37",
+      "evidence_id": "EV-whatsapp-002-5f8dea58b82c",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.whatsapp.com/",
-      "retrieved_at": "2026-12-12T17:01:22.365553+00:00",
+      "retrieved_at": "2026-12-12T21:51:48.380987+00:00",
       "service_id": "whatsapp",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -69,7 +69,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "ba40c3794fefb405b2b57b2e84ede228fc65128c8b3dd455d13df059ec677325",
+  "evidence_digest": "835fd82953a2071393b1213b6bc4a438638bcdfe08491abc233d52964d8c14c6",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -95,15 +95,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "cdef814232093e7b19d6c012da1b6d0ccdc042edd0f6202979b239358c5373d8",
   "previous_domain_count": 1,
-  "release_digest": "41fa39f9703af029f5b2746a606e9fbb8264f26bd4e82ebe4c59828848cfe871",
+  "release_digest": "db165f7f51e2c821283ce606f4a3fe27b7cd2649920e07822fd7190d252f8564",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "323c98220fd8970d796b126515a96973e8b924bd96dc5c0bf1bf3277d3263905",
   "service_id": "whatsapp",
-  "snapshot_content_sha256": "eb82e968613d1c8d15ceefc135f844243f83d849cc6229b1ff5dcde684be254f",
-  "snapshot_id": "snap-whatsapp-41fa39f9703af029f5b2746a",
+  "snapshot_content_sha256": "5c3aad39c9f40f0616c7129dda3532a172f2555a360efa7312f98f8b8f90e6b3",
+  "snapshot_id": "snap-whatsapp-db165f7f51e2c821283ce606",
   "source_bindings": [
     {
       "adapter": null,

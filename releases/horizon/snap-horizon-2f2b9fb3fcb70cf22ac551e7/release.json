@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "b83b95edfa3a6c4cf657169531587017acdefa5d0802394970812a830e0aa90a",
+    "manifest.json": "059e7789de24336edb6b7ab6c6b8f8a46b821f10dc350c0a0e17c7ea87ca63e2",
+    "provenance.json": "aee78c1d15a0a78e78474d4c08ea581d716272522591e986c3d216a71ca25318",
+    "snapshot_content.json": "602300189a947f4513125d76bc911c817b56aa6bd682615b2265d5fd4b55e35e"
+  },
+  "content_digest": "cf1eb7a1c1bc030ccf327e91b9e173c03477b8098359b7cc2025665197939f66",
+  "created_at": "2026-12-12T21:51:56.636411+00:00",
+  "evidence_digest": "49950e5a1fd144d0a2fec1077ed01eeac9a7cec531d735a69a56cd45d7abdc50",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "323dc695ce34dbb9f46123d221d64e6d449080eeb3aa819c1b586e91ca5cb1e6",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "2f2b9fb3fcb70cf22ac551e7a2087d2f96ce53162b8357dd264b38a8abd21e51",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "horizon",
+  "snapshot_id": "snap-horizon-2f2b9fb3fcb70cf22ac551e7",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

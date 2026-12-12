@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "a6bdcb4829ce0d3b4033230c0531409f84ca22768ebb3644e434e4310550aac5",
+    "manifest.json": "7babd885f1d34362590bd8a7de02fd28cbb4019f16bf6e9a30f7e17fcfdd5d15",
+    "provenance.json": "bc734d8ffb09e32974f864d643af2e02609c2f0a67acf61d2169524dd5395c9b",
+    "snapshot_content.json": "4a01b81d93043fcd9d00fab88bfdc911ecfa7a73c2e9c22bd4a1ae216e6f438c"
+  },
+  "content_digest": "9ea1e67c498f4ade36ab622b553d43f31cf893ae76fb4f0348258351e268abaa",
+  "created_at": "2026-12-12T21:52:00.773409+00:00",
+  "evidence_digest": "46d1cebf607587152ad3822beb810c57c669a93c80d84169271b3dbdf5aafab7",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "3007582d5d95028c4fc41eaaa7a0e1f42565b05285b580293711f683217c0a1d",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "ab1b13f83897ee3aaa97f1cc7b92b465341ac5c2b39fcc5dda80a25bda361999",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "tencentmeeting",
+  "snapshot_id": "snap-tencentmeeting-ab1b13f83897ee3aaa97f1cc",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

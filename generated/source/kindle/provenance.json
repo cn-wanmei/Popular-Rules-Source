@@ -4,7 +4,7 @@
       "asset_id": "sha256:cc31c48069684cf17349d777072c9722cf418ccca550160a92c0b0fa4255e8c8",
       "classification": "service",
       "evidence_ids": [
-        "EV-kindle-001-d946ed4668d1"
+        "EV-kindle-001-db4433323879"
       ],
       "service_id": "kindle",
       "type": "domain",
@@ -16,8 +16,8 @@
     "removal_ratio": 0.0,
     "status": "OK"
   },
-  "content_digest": "dd0ca6ff16897b236f70a6cf2dfdeba0e529aa9362aa56535acfb892fa655d9c",
-  "created_at": "2026-12-12T16:59:41.794743+00:00",
+  "content_digest": "d7ebef74796269420b6e58b5a7a0d4b7d6424384388962e5a49c1d02964fb12d",
+  "created_at": "2026-12-12T21:53:33.740478+00:00",
   "domain_count": 1,
   "domain_diff": {
     "added": [],
@@ -39,12 +39,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "d946ed4668d172306a4d61a63a8a9d79013f96ff09c958eabbd5963d880a06f3",
+      "content_hash": "db443332387938f929a21e149efac00bbf99761df18cb15fad0000baf21d6cc7",
       "domains_extracted": 1,
-      "evidence_id": "EV-kindle-001-d946ed4668d1",
+      "evidence_id": "EV-kindle-001-db4433323879",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://read.amazon.com/landing",
-      "retrieved_at": "2026-12-12T16:59:41.154205+00:00",
+      "retrieved_at": "2026-12-12T21:53:33.327976+00:00",
       "service_id": "kindle",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -55,12 +55,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "533463595d825fdc7bc1de48474d2837914afd25805c6adb887cad47c915c209",
+      "content_hash": "af5243da084dd3b02de15cd2b966abf5ac85b9c5c6282ca33ebb13fb463bc277",
       "domains_extracted": 0,
-      "evidence_id": "EV-kindle-002-533463595d82",
+      "evidence_id": "EV-kindle-002-af5243da084d",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://digprjsurvey.amazon.com/csad/help/node/GCQEMKHLBENNKWU2",
-      "retrieved_at": "2026-12-12T16:59:41.698073+00:00",
+      "retrieved_at": "2026-12-12T21:53:33.625044+00:00",
       "service_id": "kindle",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -69,7 +69,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "16b350d08f4126d513032b6a9affcd62af5cdc0023ba0ec04f744f8e0b3b1280",
+  "evidence_digest": "a43d450ce38de324cd2429158af279bfdb570353978e32d71e5fd17535fca8b1",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -95,15 +95,15 @@
   "parser_version": "domain-extractor-v4",
   "policy_digest": "b43453b73c9bf2b79a2e15ab6424ee948ea26ef0ddca2834b253feadf4b91413",
   "previous_domain_count": 1,
-  "release_digest": "b18910c25b8bb9af9d1974defd4f62223713705eb32da5be232cf0b29cca19e1",
+  "release_digest": "4289c23516d2e24190a85c65cda42e7cf9bfcbb78f9bd6bd800a71a983cd81ad",
   "release_identity_version": "2",
   "release_reasons": [],
   "release_state": "CANDIDATE",
   "schema": "source_snapshot_v2",
   "service_config_digest": "2b83727d865d4838eca5c854ff23a06122680c0168fa307b79ae5f4657cbd750",
   "service_id": "kindle",
-  "snapshot_content_sha256": "dd0ca6ff16897b236f70a6cf2dfdeba0e529aa9362aa56535acfb892fa655d9c",
-  "snapshot_id": "snap-kindle-b18910c25b8bb9af9d1974de",
+  "snapshot_content_sha256": "d7ebef74796269420b6e58b5a7a0d4b7d6424384388962e5a49c1d02964fb12d",
+  "snapshot_id": "snap-kindle-4289c23516d2e24190a85c65",
   "source_bindings": [
     {
       "adapter": null,

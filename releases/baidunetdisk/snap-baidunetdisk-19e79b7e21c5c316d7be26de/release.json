@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "0242e7b4831a05e52ee1e94cec1d03d52a7d03c2bea8122d71111fca4e4d4504",
+    "manifest.json": "5e16fa406d19833857b60a52f571334c722026485a0f3f74db9b176aad2bdbfb",
+    "provenance.json": "a9e970eebcec653fbd4348966e1e819abe201ea1b64a7b1b4149b5f7aacdf82d",
+    "snapshot_content.json": "0f758bc93d021f0bf1e5e090b45ef5b78408173966b91078cf736fb0645bf05d"
+  },
+  "content_digest": "ded81eadb409d272942e2c5280d7420734d0ff1c2b14bb9709c9321c21bf3c98",
+  "created_at": "2026-12-12T21:52:37.391267+00:00",
+  "evidence_digest": "ba1b5af5835dc26e0966cb57547ba5259915ab32666dbf52c085df0e30f4796b",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "21cda7c04409602f4f1efdbd49f8e2cb5dc825c1bda82352c5e7ae624dd86a1f",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "19e79b7e21c5c316d7be26de14d001ab0e61bb92ce7a3c8ec09114799c9e1e45",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "baidunetdisk",
+  "snapshot_id": "snap-baidunetdisk-19e79b7e21c5c316d7be26de",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}
