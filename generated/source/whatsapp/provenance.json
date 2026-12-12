@@ -4,24 +4,47 @@
       "asset_id": "sha256:12b028546329961ef8de9df49afa0866e8648d3d5ec6e71193805e0864b1b386",
       "classification": "service",
       "evidence_ids": [
-        "EV-whatsapp-002-c7fc57125146"
+        "EV-whatsapp-002-d0dcff5b5b37"
       ],
       "service_id": "whatsapp",
       "type": "domain",
       "value": "www.whatsapp.com"
     }
   ],
-  "content_digest": "b38686b747f1b159149301eb276a954472ad284dfecf5748445d9b6da7d6f50e",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "eb82e968613d1c8d15ceefc135f844243f83d849cc6229b1ff5dcde684be254f",
+  "created_at": "2026-12-12T17:01:22.466799+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.whatsapp.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.whatsapp.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "f7b5cb0438c27aa1cf305e0e73b5257973e870c12fc2f12ee8f1064f4d096c06",
+      "content_hash": "f71d4b2976501e1fa1bbf6e767061629e238d0191e6675d8d8112a9a8ad296bd",
       "domains_extracted": 0,
-      "evidence_id": "EV-whatsapp-001-f7b5cb0438c2",
+      "evidence_id": "EV-whatsapp-001-f71d4b297650",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.meta.com/whatsapp/",
-      "retrieved_at": "2026-12-11T21:04:16.947545+00:00",
+      "retrieved_at": "2026-12-12T17:01:21.926633+00:00",
       "service_id": "whatsapp",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -32,12 +55,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "c7fc5712514655e95f5568c1f624969097912b40e092fbf07ce4b689de2c8a9b",
+      "content_hash": "d0dcff5b5b3795856a667cc0623fb1bf6a42049220b5e75a29cabcf80a6de9cd",
       "domains_extracted": 1,
-      "evidence_id": "EV-whatsapp-002-c7fc57125146",
+      "evidence_id": "EV-whatsapp-002-d0dcff5b5b37",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.whatsapp.com/",
-      "retrieved_at": "2026-12-11T21:04:17.239656+00:00",
+      "retrieved_at": "2026-12-12T17:01:22.365553+00:00",
       "service_id": "whatsapp",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -46,7 +69,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "7a7f8b490c7d17b92f390ea14fe456a4a978473c215d4cf3dad78e417c7ca0dd",
+  "evidence_digest": "ba40c3794fefb405b2b57b2e84ede228fc65128c8b3dd455d13df059ec677325",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -65,16 +88,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "cdef814232093e7b19d6c012da1b6d0ccdc042edd0f6202979b239358c5373d8",
-  "release_digest": "8069882d286fb0e518b32b3dd3059c1b466b10a82229d909fdb9cb0eba9a7ea7",
+  "previous_domain_count": 1,
+  "release_digest": "41fa39f9703af029f5b2746a606e9fbb8264f26bd4e82ebe4c59828848cfe871",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "323c98220fd8970d796b126515a96973e8b924bd96dc5c0bf1bf3277d3263905",
   "service_id": "whatsapp",
-  "snapshot_id": "snap-whatsapp-8069882d286fb0e518b32b3d",
+  "snapshot_content_sha256": "eb82e968613d1c8d15ceefc135f844243f83d849cc6229b1ff5dcde684be254f",
+  "snapshot_id": "snap-whatsapp-41fa39f9703af029f5b2746a",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.meta.com/whatsapp/"
+    },
+    {
+      "adapter": null,
+      "url": "https://www.whatsapp.com/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
