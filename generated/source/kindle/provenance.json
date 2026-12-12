@@ -4,24 +4,47 @@
       "asset_id": "sha256:cc31c48069684cf17349d777072c9722cf418ccca550160a92c0b0fa4255e8c8",
       "classification": "service",
       "evidence_ids": [
-        "EV-kindle-001-60833ec6fa1c"
+        "EV-kindle-001-d946ed4668d1"
       ],
       "service_id": "kindle",
       "type": "domain",
       "value": "read.amazon.com"
     }
   ],
-  "content_digest": "cc3619e7c70483027cf0739366065fc54de827f931084341cb580615654b0769",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "dd0ca6ff16897b236f70a6cf2dfdeba0e529aa9362aa56535acfb892fa655d9c",
+  "created_at": "2026-12-12T16:59:41.794743+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "read.amazon.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "read.amazon.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "60833ec6fa1c48e5ce54b9c744b7c55358ea039133c481238f87545c921f1388",
+      "content_hash": "d946ed4668d172306a4d61a63a8a9d79013f96ff09c958eabbd5963d880a06f3",
       "domains_extracted": 1,
-      "evidence_id": "EV-kindle-001-60833ec6fa1c",
+      "evidence_id": "EV-kindle-001-d946ed4668d1",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://read.amazon.com/landing",
-      "retrieved_at": "2026-12-11T21:03:57.301134+00:00",
+      "retrieved_at": "2026-12-12T16:59:41.154205+00:00",
       "service_id": "kindle",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -32,12 +55,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "0d10e0da0a021d0e4df2e573b9af227609ccaaaa632ed41f5e4383a00afb3365",
+      "content_hash": "533463595d825fdc7bc1de48474d2837914afd25805c6adb887cad47c915c209",
       "domains_extracted": 0,
-      "evidence_id": "EV-kindle-002-0d10e0da0a02",
+      "evidence_id": "EV-kindle-002-533463595d82",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://digprjsurvey.amazon.com/csad/help/node/GCQEMKHLBENNKWU2",
-      "retrieved_at": "2026-12-11T21:03:57.568194+00:00",
+      "retrieved_at": "2026-12-12T16:59:41.698073+00:00",
       "service_id": "kindle",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -46,7 +69,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "fb923d3514750f1f10e22ed7fb8c86f9870e406d266a249220ea309d2eaffbdc",
+  "evidence_digest": "16b350d08f4126d513032b6a9affcd62af5cdc0023ba0ec04f744f8e0b3b1280",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -65,16 +88,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "b43453b73c9bf2b79a2e15ab6424ee948ea26ef0ddca2834b253feadf4b91413",
-  "release_digest": "a5f8aaab0a14f30ec2280c17572234cbdd7f22363eaf5e5aaeade827ddaea1bb",
+  "previous_domain_count": 1,
+  "release_digest": "b18910c25b8bb9af9d1974defd4f62223713705eb32da5be232cf0b29cca19e1",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "2b83727d865d4838eca5c854ff23a06122680c0168fa307b79ae5f4657cbd750",
   "service_id": "kindle",
-  "snapshot_id": "snap-kindle-a5f8aaab0a14f30ec2280c17",
+  "snapshot_content_sha256": "dd0ca6ff16897b236f70a6cf2dfdeba0e529aa9362aa56535acfb892fa655d9c",
+  "snapshot_id": "snap-kindle-b18910c25b8bb9af9d1974de",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://read.amazon.com/"
+    },
+    {
+      "adapter": null,
+      "url": "https://digprjsurvey.amazon.com/csad/help/node/GCQEMKHLBENNKWU2"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
