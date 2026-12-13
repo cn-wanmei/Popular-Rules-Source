@@ -1,7 +1,7 @@
-# P2 Salesforce child service candidate; exact hosts supported by Slack's official network guidance.
+# P2 Salesforce child service candidate; exact hosts and the official workspace URL suffix.
 DOMAIN,app.slack.com
 DOMAIN,my.slack.com
-DOMAIN,slack.com
+DOMAIN-SUFFIX,slack.com
 DOMAIN,wss-backup.slack.com
 DOMAIN,wss-mobile.slack.com
 DOMAIN,wss-primary.slack.com
