@@ -4,11 +4,15 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 
+EXPECTED_SUFFIXES = {
+    "slack": {"slack.com"},
+    "heroku": set(),
+}
+
 EXPECTED_HOSTS = {
     "slack": {
         "app.slack.com",
         "my.slack.com",
-        "slack.com",
         "wss-backup.slack.com",
         "wss-mobile.slack.com",
         "wss-primary.slack.com",
@@ -26,13 +30,20 @@ def _yaml(path: str) -> dict:
     return yaml.safe_load((ROOT / path).read_text(encoding="utf-8")) or {}
 
 
-def _asset_hosts(service_id: str) -> set[str]:
+def _asset_entries(service_id: str) -> tuple[set[str], set[str]]:
     lines = (ROOT / "self_built" / service_id / "domains.list").read_text(encoding="utf-8").splitlines()
-    return {
-        line.split(",", 1)[1].strip()
-        for line in lines
-        if line.strip().upper().startswith("DOMAIN,")
-    }
+    exact = set()
+    suffixes = set()
+    for raw in lines:
+        line = raw.strip()
+        prefix, separator, value = line.partition(",")
+        if not separator:
+            continue
+        if prefix.upper() == "DOMAIN":
+            exact.add(value.strip())
+        elif prefix.upper() == "DOMAIN-SUFFIX":
+            suffixes.add(value.strip())
+    return exact, suffixes
 
 
 def test_salesforce_p2_children_are_independent_review_services_with_exact_hosts():
@@ -56,7 +67,7 @@ def test_salesforce_p2_children_are_independent_review_services_with_exact_hosts
         state = lifecycle[service_id]
         assert service["ecosystem"] == "salesforce"
         assert set(service["allowed_host_exact"]) == expected_hosts
-        assert service.get("allowed_host_suffixes", []) == []
+        assert set(service.get("allowed_host_suffixes", [])) == EXPECTED_SUFFIXES[service_id]
         assert service["source_policy"]["official_required"] is True
         assert service["source_policy"]["allowed_authorities"] == ["official"]
         assert service["boundary"]["shared_infrastructure_allowed"] is False
@@ -67,6 +78,7 @@ def test_salesforce_p2_children_are_independent_review_services_with_exact_hosts
         assert candidate["mode"] == "official_web"
         assert candidate["current_state"] == "review"
         assert candidate["allowed_host_exact"] == service["allowed_host_exact"]
+        assert set(candidate.get("allowed_host_suffixes", [])) == EXPECTED_SUFFIXES[service_id]
         assert state == {
             "state": "review",
             "enabled": True,
@@ -77,7 +89,8 @@ def test_salesforce_p2_children_are_independent_review_services_with_exact_hosts
         assert wave[service_id]["provider"] == "salesforce"
         assert wave[service_id]["phase"] == "P2"
         assert set(wave[service_id]["exact"]) == expected_hosts
-        assert _asset_hosts(service_id) == expected_hosts
+        assert set(wave[service_id].get("suffix", [])) == EXPECTED_SUFFIXES[service_id]
+        assert _asset_entries(service_id) == (expected_hosts, EXPECTED_SUFFIXES[service_id])
 
         # Explicit service bindings select self_built without a global adapter-map change.
         assert service_id not in adapters
