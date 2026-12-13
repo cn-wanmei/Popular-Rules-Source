@@ -1,0 +1,15 @@
+{
+  "content_digest": "70e236841dc1b127c2d6592e3b7870ec24fccde013c4f6a5e3bfcf84df7214a2",
+  "domains": [
+    "api.heroku.com",
+    "dashboard.heroku.com",
+    "devcenter.heroku.com",
+    "www.heroku.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "heroku",
+  "source_hashes": [
+    "b50837cac7b8c89ab07b591e7efe23f29d8f27a901258e4d36c3de34fc45806f"
+  ]
+}

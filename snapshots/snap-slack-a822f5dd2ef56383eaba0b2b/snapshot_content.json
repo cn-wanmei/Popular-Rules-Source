@@ -1,0 +1,17 @@
+{
+  "content_digest": "e659975afdd522de017674bcdcae14460d9a3c11a3b2d44f072976ff938e1578",
+  "domains": [
+    "app.slack.com",
+    "my.slack.com",
+    "slack.com",
+    "wss-backup.slack.com",
+    "wss-mobile.slack.com",
+    "wss-primary.slack.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "slack",
+  "source_hashes": [
+    "2a30bc67a4cf72b2fd404a9397ce8a6f1178bc2bd48ce21fc1dfdbccc0e9b769"
+  ]
+}

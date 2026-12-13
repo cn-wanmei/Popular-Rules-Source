@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "7fd2c2501244763bc9b104ab5c6a38e1bf04d32166b7aa3c5316ccb9d14989f7",
+    "manifest.json": "1125d721725e1e123d1a1c9a135a9c11e7463888ab05d566cbf7b318eb44ffea",
+    "provenance.json": "c9bbfa30147c4be6f973588932adeafe095ba686285632700bc531967f71fd9a",
+    "snapshot_content.json": "473f221873271a1e1df24a82c9ea960cf2cd809715b3fc9594946e79ebdc1692"
+  },
+  "content_digest": "e659975afdd522de017674bcdcae14460d9a3c11a3b2d44f072976ff938e1578",
+  "created_at": "2026-12-13T01:16:32.379101+00:00",
+  "evidence_digest": "fbfa6d469f5a5fd032fd9ee80c0ba860f6463ce4a9d08608d87521b6ae33859d",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "a6dcff2e9cb5c83d1d9a27b36a4ea04d483e632990411728e6913b8fab988710",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "a822f5dd2ef56383eaba0b2bd5df200bccca3cc62bbc373efce5dcd2611a824c",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "slack",
+  "snapshot_id": "snap-slack-a822f5dd2ef56383eaba0b2b",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}
