@@ -3508,11 +3508,10 @@ services:
     - app.slack.com
     - my.slack.com
     - wss-backup.slack.com
-    allowed_host_suffixes:
-    - slack.com
     - wss-mobile.slack.com
     - wss-primary.slack.com
-    allowed_host_suffixes: []
+    allowed_host_suffixes:
+    - slack.com
     coverage:
       domain: review
       ip: unknown
