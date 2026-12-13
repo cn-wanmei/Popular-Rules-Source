@@ -127,7 +127,8 @@ def test_p2_amazon_meta_candidate_snapshots_have_auditable_official_evidence_and
 
         assert snapshot_content["schema"] == "source_snapshot_content_v2"
         assert snapshot_content["service_id"] == service_id
-        assert snapshot_content["snapshot_id"] == snapshot_id
+        # snapshot_content_v2 identifies the snapshot through its immutable directory
+        # and content digest; snapshot_id is carried by manifest/provenance, not this schema.
         assert snapshot_content["content_digest"] == manifest["content_digest"]
         assert set(snapshot_content["source_hashes"]) == evidence_hashes
 
