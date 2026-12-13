@@ -742,6 +742,16 @@ services:
     enabled: true
     reason: p1_p2_wave_2026-09-27
     last_transition: '2026-09-27'
+  slack:
+    state: review
+    enabled: true
+    reason: p2_salesforce_independent_service_candidate_2026-12-13
+    last_transition: '2026-12-13'
+  heroku:
+    state: review
+    enabled: true
+    reason: p2_salesforce_independent_service_candidate_2026-12-13
+    last_transition: '2026-12-13'
   cloudflare:
     state: verified
     enabled: true

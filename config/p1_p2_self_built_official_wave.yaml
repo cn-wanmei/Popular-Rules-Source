@@ -37,3 +37,5 @@ services:
   xai-grok: {provider: xai, official_source: "https://grok.com/", exact: [grok.com], phase: P2}
   stripe-dashboard: {provider: stripe, official_source: "https://dashboard.stripe.com/", exact: [dashboard.stripe.com], phase: P2}
   venmo: {provider: paypal, official_source: "https://venmo.com/", exact: [venmo.com], phase: P2}
+  slack: {provider: salesforce, official_source: "https://slack.com/help/articles/360001603387-Manage-Slack-connection-issues", exact: [app.slack.com, my.slack.com, wss-backup.slack.com, wss-mobile.slack.com, wss-primary.slack.com], suffix: [slack.com], phase: P2}
+  heroku: {provider: salesforce, official_source: "https://devcenter.heroku.com/articles/heroku-dashboard", exact: [api.heroku.com, dashboard.heroku.com, devcenter.heroku.com, www.heroku.com], phase: P2}

@@ -1,0 +1,6 @@
+# P2 Salesforce child service candidate; only first-party product/API/docs endpoints.
+# Customer app and DNS tenant domains (herokuapp.com, herokudns.com, herokuspace.com) are intentionally excluded.
+DOMAIN,api.heroku.com
+DOMAIN,dashboard.heroku.com
+DOMAIN,devcenter.heroku.com
+DOMAIN,www.heroku.com
