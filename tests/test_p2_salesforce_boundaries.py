@@ -43,7 +43,7 @@ def test_salesforce_p2_children_are_independent_review_services_with_exact_hosts
     program = _yaml("config/service_completion_program.yaml")
     adapters = _yaml("config/source_adapters.yaml").get("services", {})
 
-    salesforce_tree = set(program["P2_candidate_service_trees"]["salesforce"])
+    salesforce_tree = set(program["phases"]["P2_candidate_service_trees"]["salesforce"])
     assert {"slack", "heroku"} <= salesforce_tree
     assert {"slack", "heroku"} <= set(wave)
     assert {"slack", "heroku"} <= set(services)
