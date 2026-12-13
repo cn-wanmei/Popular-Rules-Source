@@ -1191,6 +1191,18 @@
       "snapshot_id": "snap-hellobike-2f40b385c128e7087ab9bcbe",
       "verified": true
     },
+    "heroku": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "heytap": {
       "blockers": [],
       "declared_state": "review",
@@ -2412,6 +2424,18 @@
       "release_digest": "7a7099dede028ddd8743260c855b9b314c750c2a93c04fe703528f00d9798e54",
       "snapshot_id": "snap-skhynix-7a7099dede028ddd8743260c",
       "verified": true
+    },
+    "slack": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "snowflake": {
       "blockers": [],
