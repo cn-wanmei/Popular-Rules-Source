@@ -1,0 +1,64 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:03699ac76aa20d4af941e3b8fb6c944a9804c45dcff934afc73dd484bf9b47b6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-meta-ai-001-c6015e1a6253"
+      ],
+      "service_id": "meta-ai",
+      "type": "domain",
+      "value": "meta.ai"
+    }
+  ],
+  "content_digest": "752a964227ecf4421fe8dc2112f8f1e2636ce466b40ac5ea52eb37a8c3c6da8a",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "c6015e1a625331af4d83e37ec6061ad7ddcbff1d5232cc91cdd710dba7be7121",
+      "domains_extracted": 1,
+      "evidence_id": "EV-meta-ai-001-c6015e1a6253",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://ai.meta.com/meta-ai/assistant/",
+      "retrieved_at": "2026-12-13T16:06:01.387434+00:00",
+      "service_id": "meta-ai",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://ai.meta.com/meta-ai/assistant/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "094d038da6b3a48ef2418c5a4f2a589587a49f63f4c453c5b12037fb091581fe",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "0890e1e9236d28fae48e0b9233bb7b7594265818732d31e70977f0ffd1badabf",
+  "release_digest": "4004e1c64d5d050dbf4f5d6d2aec9dff6c7d8ec882f0b6f5fb156234d85190b9",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "meta-ai",
+  "snapshot_id": "snap-meta-ai-4004e1c64d5d050dbf4f5d6d",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
