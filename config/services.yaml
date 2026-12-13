@@ -3507,8 +3507,9 @@ services:
     allowed_host_exact:
     - app.slack.com
     - my.slack.com
-    - slack.com
     - wss-backup.slack.com
+    allowed_host_suffixes:
+    - slack.com
     - wss-mobile.slack.com
     - wss-primary.slack.com
     allowed_host_suffixes: []
