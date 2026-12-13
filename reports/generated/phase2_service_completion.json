@@ -1192,16 +1192,14 @@
       "verified": true
     },
     "heroku": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 4,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "7004e58d7f7dfddec3e8286a5f33b75e982dc1799ef17afa2f99a4f8e2a010e0",
+      "snapshot_id": "snap-heroku-7004e58d7f7dfddec3e8286a",
+      "verified": true
     },
     "heytap": {
       "blockers": [],
@@ -2426,16 +2424,14 @@
       "verified": true
     },
     "slack": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 6,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "a822f5dd2ef56383eaba0b2bd5df200bccca3cc62bbc373efce5dcd2611a824c",
+      "snapshot_id": "snap-slack-a822f5dd2ef56383eaba0b2b",
+      "verified": true
     },
     "snowflake": {
       "blockers": [],

@@ -1430,15 +1430,15 @@
       "state": "review"
     },
     "heroku": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "70e236841dc1b127c2d6592e3b7870ec24fccde013c4f6a5e3bfcf84df7214a2",
+      "domain_count": 4,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "40ef1654068a1d4604fc27d6658fa31c12531d2bdd2409a103ec7fe783164b2f",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "42029b15a9d4d587b97d21bb50c931cdee17ab289eb0bc74e33f0896f2d710c3",
+      "release_digest": "7004e58d7f7dfddec3e8286a5f33b75e982dc1799ef17afa2f99a4f8e2a010e0",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-heroku-7004e58d7f7dfddec3e8286a",
       "state": "review"
     },
     "heytap": {
@@ -2906,15 +2906,15 @@
       "state": "review"
     },
     "slack": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "e659975afdd522de017674bcdcae14460d9a3c11a3b2d44f072976ff938e1578",
+      "domain_count": 6,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "fbfa6d469f5a5fd032fd9ee80c0ba860f6463ce4a9d08608d87521b6ae33859d",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "a6dcff2e9cb5c83d1d9a27b36a4ea04d483e632990411728e6913b8fab988710",
+      "release_digest": "a822f5dd2ef56383eaba0b2bd5df200bccca3cc62bbc373efce5dcd2611a824c",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-slack-a822f5dd2ef56383eaba0b2b",
       "state": "review"
     },
     "snowflake": {

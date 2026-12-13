@@ -61,40 +61,7 @@
       "value": "wss-primary.slack.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "e659975afdd522de017674bcdcae14460d9a3c11a3b2d44f072976ff938e1578",
-  "created_at": "2026-12-13T01:15:56.135087+00:00",
-  "domain_count": 6,
-  "domain_diff": {
-    "added": [
-      "app.slack.com",
-      "my.slack.com",
-      "slack.com",
-      "wss-backup.slack.com",
-      "wss-mobile.slack.com",
-      "wss-primary.slack.com"
-    ],
-    "added_count": 6,
-    "current_count": 6,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "app.slack.com",
-    "my.slack.com",
-    "slack.com",
-    "wss-backup.slack.com",
-    "wss-mobile.slack.com",
-    "wss-primary.slack.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -132,36 +99,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 6,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "a6dcff2e9cb5c83d1d9a27b36a4ea04d483e632990411728e6913b8fab988710",
-  "previous_domain_count": 0,
   "release_digest": "a822f5dd2ef56383eaba0b2bd5df200bccca3cc62bbc373efce5dcd2611a824c",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "9479d8eb995a4ba431ac7b6f70e9a2d0284cd5fe44cf8db5ebff86c2105c702e",
+  "schema": "source_provenance_v3",
   "service_id": "slack",
-  "snapshot_content_sha256": "e659975afdd522de017674bcdcae14460d9a3c11a3b2d44f072976ff938e1578",
   "snapshot_id": "snap-slack-a822f5dd2ef56383eaba0b2b",
-  "source_bindings": [
-    {
-      "adapter": "self_built",
-      "url": "https://slack.com/help/articles/360001603387-Manage-Slack-connection-issues"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 6,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }
