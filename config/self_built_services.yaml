@@ -1127,6 +1127,37 @@ services:
     - salesforce.com
     upstream_binding: null
     current_state: review
+  slack:
+    display_name: Slack
+    ecosystem: salesforce
+    mode: official_web
+    official_sources:
+    - https://slack.com/help/articles/360001603387-Manage-Slack-connection-issues
+    - https://slack.com/help/articles/221769328-Locate-your-Slack-URL-or-ID
+    allowed_host_exact:
+    - app.slack.com
+    - my.slack.com
+    - slack.com
+    - wss-backup.slack.com
+    - wss-mobile.slack.com
+    - wss-primary.slack.com
+    upstream_binding: null
+    current_state: review
+  heroku:
+    display_name: Heroku
+    ecosystem: salesforce
+    mode: official_web
+    official_sources:
+    - https://devcenter.heroku.com/articles/heroku-dashboard
+    - https://devcenter.heroku.com/articles/platform-api-reference
+    - https://devcenter.heroku.com/articles/custom-domains
+    allowed_host_exact:
+    - api.heroku.com
+    - dashboard.heroku.com
+    - devcenter.heroku.com
+    - www.heroku.com
+    upstream_binding: null
+    current_state: review
   cloudflare:
     display_name: Cloudflare
     ecosystem: cloudflare
