@@ -6900,3 +6900,102 @@ services:
       min_confidence: high
     boundary:
       shared_infrastructure_allowed: false
+  paypal:
+    display_name: PayPal
+    ecosystem: paypal
+    official_sources:
+    - https://www.paypal.com/us/digital-wallet/send-receive-money
+    allowed_host_exact:
+    - www.paypal.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  paypal-api:
+    display_name: PayPal REST API
+    ecosystem: paypal
+    official_sources:
+    - https://developer.paypal.com/api/rest/requests/
+    allowed_host_exact:
+    - api-m.paypal.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  xoom:
+    display_name: Xoom
+    ecosystem: paypal
+    official_sources:
+    - https://www.xoom.com/about
+    allowed_host_exact:
+    - www.xoom.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  braintree:
+    display_name: Braintree
+    ecosystem: paypal
+    official_sources:
+    - https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/
+    - https://developer.paypal.com/braintree/articles/get-started/try-it-out/
+    allowed_host_exact:
+    - api.braintreegateway.com
+    - www.braintreegateway.com
+    - gstatic.braintreegateway.com
+    - payments.braintree-api.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
+  stripe-api:
+    display_name: Stripe API
+    ecosystem: stripe
+    official_sources:
+    - https://docs.stripe.com/api
+    allowed_host_exact:
+    - api.stripe.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
