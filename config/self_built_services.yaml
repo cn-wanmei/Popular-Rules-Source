@@ -2648,6 +2648,7 @@ services:
     mode: official_web
     official_sources:
     - https://developer.paypal.com/api/rest/requests/
+    - https://raw.githubusercontent.com/paypal/paypal-rest-api-specifications/1d6f9b9ef2c04cac3e06762addbcb02c5cf93a01/openapi/payments_payment_v2.json
     upstream_binding: null
     current_state: review
     source_of_truth: p2_payments_service_tree_2026-12-14

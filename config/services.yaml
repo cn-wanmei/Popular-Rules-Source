@@ -6924,6 +6924,10 @@ services:
     ecosystem: paypal
     official_sources:
     - https://developer.paypal.com/api/rest/requests/
+    - https://raw.githubusercontent.com/paypal/paypal-rest-api-specifications/1d6f9b9ef2c04cac3e06762addbcb02c5cf93a01/openapi/payments_payment_v2.json
+    source_bindings:
+    - url: https://raw.githubusercontent.com/paypal/paypal-rest-api-specifications/1d6f9b9ef2c04cac3e06762addbcb02c5cf93a01/openapi/payments_payment_v2.json
+      adapter: official_web
     allowed_host_exact:
     - api-m.paypal.com
     allowed_host_suffixes: []
