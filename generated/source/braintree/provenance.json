@@ -42,36 +42,7 @@
       "value": "www.braintreegateway.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "6d6102b5686dc944c231d214ff6e4621fe5945c7dd7fbfb8143a273d1c79127a",
-  "created_at": "2026-12-14T12:36:31.325024+00:00",
-  "domain_count": 4,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 4,
-    "previous_count": 4,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "api.braintreegateway.com",
-      "gstatic.braintreegateway.com",
-      "payments.braintree-api.com",
-      "www.braintreegateway.com"
-    ],
-    "unchanged_count": 4
-  },
-  "domains": [
-    "api.braintreegateway.com",
-    "gstatic.braintreegateway.com",
-    "payments.braintree-api.com",
-    "www.braintreegateway.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -125,40 +96,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 5,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "be63a62823a52a8025dcc94c9874e7a483cc4e7a3e9e82412ea5020313c4bd62",
-  "previous_domain_count": 4,
   "release_digest": "0b12943222c087b30a9221b34e857b5bae76760d315ccdca122e30bc57a6fcea",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "ce9ca17c2a56a113d21cde63e26169508105b52ad068ec39d415b076f6288d65",
+  "schema": "source_provenance_v3",
   "service_id": "braintree",
-  "snapshot_content_sha256": "6d6102b5686dc944c231d214ff6e4621fe5945c7dd7fbfb8143a273d1c79127a",
   "snapshot_id": "snap-braintree-0b12943222c087b30a9221b3",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/"
-    },
-    {
-      "adapter": null,
-      "url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/"
-    }
-  ],
-  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 5,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

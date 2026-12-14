@@ -472,16 +472,14 @@
       "verified": true
     },
     "braintree": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 4,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "0b12943222c087b30a9221b34e857b5bae76760d315ccdca122e30bc57a6fcea",
+      "snapshot_id": "snap-braintree-0b12943222c087b30a9221b3",
+      "verified": true
     },
     "broadcom": {
       "blockers": [],
@@ -2094,16 +2092,14 @@
       "verified": true
     },
     "paypal": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "c43d7b878dcf4e993fe10461dd5b86e252f2b6810343b7a73b22af22b4f7759c",
+      "snapshot_id": "snap-paypal-c43d7b878dcf4e993fe10461",
+      "verified": true
     },
     "paypal-api": {
       "blockers": [],
@@ -2508,16 +2504,14 @@
       "verified": true
     },
     "stripe-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "79c8b0fbbd8144c882b7ab5bededb3c425d81e8d0ed263623960ae7941746d14",
+      "snapshot_id": "snap-stripe-api-79c8b0fbbd8144c882b7ab5b",
+      "verified": true
     },
     "stripe-dashboard": {
       "blockers": [],
@@ -3002,16 +2996,14 @@
       "verified": true
     },
     "xoom": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "af2d35202a7ef4d41ccb0563c77018cdd5d255e3cf7a20f6b4044f19584db634",
+      "snapshot_id": "snap-xoom-af2d35202a7ef4d41ccb0563",
+      "verified": true
     },
     "xunlei": {
       "blockers": [],

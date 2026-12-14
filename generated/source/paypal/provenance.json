@@ -11,30 +11,7 @@
       "value": "www.paypal.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 1.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "c7924eecaa5b649bd54027e41dcf911da23a1eed490ac6ca912c14950937f48f",
-  "created_at": "2026-12-14T12:36:10.679466+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [],
-    "added_count": 0,
-    "current_count": 1,
-    "previous_count": 1,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [
-      "www.paypal.com"
-    ],
-    "unchanged_count": 1
-  },
-  "domains": [
-    "www.paypal.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -72,36 +49,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "b9b3ae6760cee568c0731cb14feb320c106ea8a158332c8673af9bffe235bb24",
-  "previous_domain_count": 1,
   "release_digest": "c43d7b878dcf4e993fe10461dd5b86e252f2b6810343b7a73b22af22b4f7759c",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "684ae5f65ca60d44d2697b0053abd762dd7c9a298fea274c17d25a7362031871",
+  "schema": "source_provenance_v3",
   "service_id": "paypal",
-  "snapshot_content_sha256": "c7924eecaa5b649bd54027e41dcf911da23a1eed490ac6ca912c14950937f48f",
   "snapshot_id": "snap-paypal-c43d7b878dcf4e993fe10461",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://www.paypal.com/us/digital-wallet/send-receive-money"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 1,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }
