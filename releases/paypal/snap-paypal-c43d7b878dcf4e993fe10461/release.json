@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "7284ea7d5fd29698f14b728f8d87ef8949958cbbecadb3086c7a73f0941c3aa0",
+    "manifest.json": "4ed8bbe02bfc263837044925965f1173cfdda44f09eddfbca657ad00e60da033",
+    "provenance.json": "606c85d03f66d3b4ac914548c68b3400eac93d8bd2cce3b064d176388e0c1df2",
+    "snapshot_content.json": "3740129bc81b250bec5bed48538dd2146afadfd409a00e4dbc9bb772439beddd"
+  },
+  "content_digest": "c7924eecaa5b649bd54027e41dcf911da23a1eed490ac6ca912c14950937f48f",
+  "created_at": "2026-12-14T12:36:10.682340+00:00",
+  "evidence_digest": "2e3c36460e12725fbf8f98f96b95831c494f000167e0d5543d953972be93d1d1",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "b9b3ae6760cee568c0731cb14feb320c106ea8a158332c8673af9bffe235bb24",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "c43d7b878dcf4e993fe10461dd5b86e252f2b6810343b7a73b22af22b4f7759c",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "paypal",
+  "snapshot_id": "snap-paypal-c43d7b878dcf4e993fe10461",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 1.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}

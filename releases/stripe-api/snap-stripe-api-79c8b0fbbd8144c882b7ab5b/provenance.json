@@ -1,0 +1,64 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:71635dfbe46f9f468ec47b56fddd0e90476b78fdf49a9a4699b5f8b11615b169",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-stripe-api-001-07a53b43592b"
+      ],
+      "service_id": "stripe-api",
+      "type": "domain",
+      "value": "api.stripe.com"
+    }
+  ],
+  "content_digest": "f5bad28d5055accc8f6ffdd59d4d9842125a13023b5aba689dd7f573c779a987",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "07a53b43592b12f4de26359dd5bd1d04f6a4ea74104907159da97b33b6a12617",
+      "domains_extracted": 1,
+      "evidence_id": "EV-stripe-api-001-07a53b43592b",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://docs.stripe.com/api",
+      "retrieved_at": "2026-12-14T12:35:16.779876+00:00",
+      "service_id": "stripe-api",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://docs.stripe.com/api",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "473a550e275f300d9166a3a7fc7f762b61a95f1eca6c3c39fa56783e62aafdeb",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "10106a706e33747d70155872a78f50fca8a18ab49c1d972d97130be3ef8361be",
+  "release_digest": "79c8b0fbbd8144c882b7ab5bededb3c425d81e8d0ed263623960ae7941746d14",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "stripe-api",
+  "snapshot_id": "snap-stripe-api-79c8b0fbbd8144c882b7ab5b",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
