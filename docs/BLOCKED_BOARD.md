@@ -1,6 +1,6 @@
 # Source 阻塞看板（自动生成）
 
-> generated_at: `2026-12-14T02:03:33Z`
+> generated_at: `2026-12-14T02:05:59Z`
 
 权威：`config/source_canary_state.yaml` + `reports/generated/lifecycle.json`。
 
@@ -16,7 +16,6 @@
 |---|---|---|---:|
 | braintree | REVIEW | NO_SNAPSHOT | 0 |
 | paypal | REVIEW | NO_SNAPSHOT | 0 |
-| paypal-api | REVIEW | NO_SNAPSHOT | 0 |
 | stripe-api | REVIEW | NO_SNAPSHOT | 0 |
 | xoom | REVIEW | NO_SNAPSHOT | 0 |
 

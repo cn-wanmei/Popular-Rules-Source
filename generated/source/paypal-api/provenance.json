@@ -11,30 +11,7 @@
       "value": "api-m.paypal.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "fb42d0422e1817712d2bcf0e5debefa073f6dbc3d8dd55470945078450e802c8",
-  "created_at": "2026-12-14T02:04:23.317783+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [
-      "api-m.paypal.com"
-    ],
-    "added_count": 1,
-    "current_count": 1,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "api-m.paypal.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -72,36 +49,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 2,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "4adcaa562b98aec43f862f53e1d9cb360c84bc0f7d50937ec9d517b3938e46ef",
-  "previous_domain_count": 0,
   "release_digest": "defa8e4aaf6757df17f0a929088abc894b7e96d2f40284dc65295709ced4aa25",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "edb700ed25229edc634a4906ae6a4896ca84a64560c9991a8382d44550e19cfe",
+  "schema": "source_provenance_v3",
   "service_id": "paypal-api",
-  "snapshot_content_sha256": "fb42d0422e1817712d2bcf0e5debefa073f6dbc3d8dd55470945078450e802c8",
   "snapshot_id": "snap-paypal-api-defa8e4aaf6757df17f0a929",
-  "source_bindings": [
-    {
-      "adapter": "official_web",
-      "url": "https://raw.githubusercontent.com/paypal/paypal-rest-api-specifications/1d6f9b9ef2c04cac3e06762addbcb02c5cf93a01/openapi/payments_payment_v2.json"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 1,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

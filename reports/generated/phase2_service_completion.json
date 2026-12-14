@@ -2106,16 +2106,14 @@
       "verified": false
     },
     "paypal-api": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "defa8e4aaf6757df17f0a929088abc894b7e96d2f40284dc65295709ced4aa25",
+      "snapshot_id": "snap-paypal-api-defa8e4aaf6757df17f0a929",
+      "verified": true
     },
     "perfectworld": {
       "blockers": [],

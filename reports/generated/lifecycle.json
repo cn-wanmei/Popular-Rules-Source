@@ -2522,15 +2522,15 @@
       "state": "review"
     },
     "paypal-api": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "fb42d0422e1817712d2bcf0e5debefa073f6dbc3d8dd55470945078450e802c8",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "7de1b2bcdbc4b7a70cab7ec867b0618ef36cd64582d2c8a5fb7af95029aaaa1d",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "4adcaa562b98aec43f862f53e1d9cb360c84bc0f7d50937ec9d517b3938e46ef",
+      "release_digest": "defa8e4aaf6757df17f0a929088abc894b7e96d2f40284dc65295709ced4aa25",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-paypal-api-defa8e4aaf6757df17f0a929",
       "state": "review"
     },
     "perfectworld": {
