@@ -2633,3 +2633,49 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: p2_amazon_meta_service_tree
+  paypal:
+    display_name: PayPal
+    ecosystem: paypal
+    mode: official_web
+    official_sources:
+    - https://www.paypal.com/us/digital-wallet/send-receive-money
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_payments_service_tree_2026-12-14
+  paypal-api:
+    display_name: PayPal REST API
+    ecosystem: paypal
+    mode: official_web
+    official_sources:
+    - https://developer.paypal.com/api/rest/requests/
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_payments_service_tree_2026-12-14
+  xoom:
+    display_name: Xoom
+    ecosystem: paypal
+    mode: official_web
+    official_sources:
+    - https://www.xoom.com/about
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_payments_service_tree_2026-12-14
+  braintree:
+    display_name: Braintree
+    ecosystem: paypal
+    mode: official_web
+    official_sources:
+    - https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/
+    - https://developer.paypal.com/braintree/articles/get-started/try-it-out/
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_payments_service_tree_2026-12-14
+  stripe-api:
+    display_name: Stripe API
+    ecosystem: stripe
+    mode: official_web
+    official_sources:
+    - https://docs.stripe.com/api
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_payments_service_tree_2026-12-14

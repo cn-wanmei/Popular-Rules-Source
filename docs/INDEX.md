@@ -28,6 +28,9 @@
 - [Popular-Rules-Collection](https://github.com/cn-wanmei/Popular-Rules-Collection) — canonical identity & clients
 - [Popular-Rules-Icon](https://github.com/cn-wanmei/Popular-Rules-Icon) — icon assets
 
+## P2 service-tree discovery
+- [P2 Payments boundaries](P2_PAYMENTS_BOUNDARIES_2026-12-14.md) — official sources and exact-host candidate boundaries
+
 ## Historical
 - [archive/status/](archive/status/) — audit/phase notes
 

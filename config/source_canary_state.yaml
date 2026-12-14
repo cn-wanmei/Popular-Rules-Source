@@ -1537,3 +1537,28 @@ services:
     enabled: true
     reason: p2_amazon_meta_service_tree_discovery
     last_transition: '2026-12-12'
+  paypal:
+    state: review
+    enabled: true
+    reason: p2_payments_official_candidate_discovery_2026-12-14
+    last_transition: '2026-12-14'
+  paypal-api:
+    state: review
+    enabled: true
+    reason: p2_payments_official_candidate_discovery_2026-12-14
+    last_transition: '2026-12-14'
+  xoom:
+    state: review
+    enabled: true
+    reason: p2_payments_official_candidate_discovery_2026-12-14
+    last_transition: '2026-12-14'
+  braintree:
+    state: review
+    enabled: true
+    reason: p2_payments_official_candidate_discovery_2026-12-14
+    last_transition: '2026-12-14'
+  stripe-api:
+    state: review
+    enabled: true
+    reason: p2_payments_official_candidate_discovery_2026-12-14
+    last_transition: '2026-12-14'
