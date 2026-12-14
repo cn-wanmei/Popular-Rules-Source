@@ -1,0 +1,12 @@
+{
+  "content_digest": "45587da72cf20614da6e80163d70c82bc05d147735c17f113396705af25bc646",
+  "domains": [
+    "api.stripe.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "stripe-api",
+  "source_hashes": [
+    "15ac79377f5e1bc0b28b5f9065fa3bfddf69e3b5336cb1547442eef6d5c9531e"
+  ]
+}

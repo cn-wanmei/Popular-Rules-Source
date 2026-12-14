@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:c5b4f2f0e29b94716317471427ca0de394e762b0976a23c900dda8d8232573c6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-imdb-001-4443ab7ed82f",
+        "EV-imdb-002-aac17c951e28"
+      ],
+      "service_id": "imdb",
+      "type": "domain",
+      "value": "www.imdb.com"
+    }
+  ],
+  "content_digest": "2fc11c8a1c2760a1cd2cf7691c60c6ad087919032c56e9302552fed9e4b19919",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "4443ab7ed82f73ebad6bfb9ae9d5fd41608736f7d547dbab05651882afa920bb",
+      "domains_extracted": 1,
+      "evidence_id": "EV-imdb-001-4443ab7ed82f",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.imdb.com/",
+      "retrieved_at": "2026-12-14T17:33:27.584829+00:00",
+      "service_id": "imdb",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.imdb.com/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "aac17c951e285e013ad66b83c7619b2b8ee5f938825a6009f9e93c325673bc6a",
+      "domains_extracted": 1,
+      "evidence_id": "EV-imdb-002-aac17c951e28",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.imdb.com/pressroom/about/",
+      "retrieved_at": "2026-12-14T17:33:27.905379+00:00",
+      "service_id": "imdb",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.imdb.com/pressroom/about/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "f5d1d8b743586b4ecbcdba71fe7e1ce783ea1e67eab3c5943612f13ae32b0a2e",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "fc4456842b50d641f4d1d5e68a7fea425115f2d73303dec6949f8f1a6e95294b",
+  "release_digest": "15e601f272a5db8f9b99f7a3624488cb9e77ee4deb77eddc453c343edbc9d5a9",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "imdb",
+  "snapshot_id": "snap-imdb-15e601f272a5db8f9b99f7a3",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

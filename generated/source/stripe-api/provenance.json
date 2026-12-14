@@ -4,24 +4,47 @@
       "asset_id": "sha256:71635dfbe46f9f468ec47b56fddd0e90476b78fdf49a9a4699b5f8b11615b169",
       "classification": "service",
       "evidence_ids": [
-        "EV-stripe-api-001-07a53b43592b"
+        "EV-stripe-api-001-15ac79377f5e"
       ],
       "service_id": "stripe-api",
       "type": "domain",
       "value": "api.stripe.com"
     }
   ],
-  "content_digest": "f5bad28d5055accc8f6ffdd59d4d9842125a13023b5aba689dd7f573c779a987",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "45587da72cf20614da6e80163d70c82bc05d147735c17f113396705af25bc646",
+  "created_at": "2026-12-14T17:34:46.191742+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "api.stripe.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "api.stripe.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "07a53b43592b12f4de26359dd5bd1d04f6a4ea74104907159da97b33b6a12617",
+      "content_hash": "15ac79377f5e1bc0b28b5f9065fa3bfddf69e3b5336cb1547442eef6d5c9531e",
       "domains_extracted": 1,
-      "evidence_id": "EV-stripe-api-001-07a53b43592b",
+      "evidence_id": "EV-stripe-api-001-15ac79377f5e",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://docs.stripe.com/api",
-      "retrieved_at": "2026-12-14T12:35:16.779876+00:00",
+      "retrieved_at": "2026-12-14T17:34:46.012412+00:00",
       "service_id": "stripe-api",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -30,7 +53,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "473a550e275f300d9166a3a7fc7f762b61a95f1eca6c3c39fa56783e62aafdeb",
+  "evidence_digest": "01b4632884885ba2dc7a845652a767255c5db3728a025b8b145e5860d4f9d0b8",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -49,16 +72,36 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "10106a706e33747d70155872a78f50fca8a18ab49c1d972d97130be3ef8361be",
-  "release_digest": "79c8b0fbbd8144c882b7ab5bededb3c425d81e8d0ed263623960ae7941746d14",
+  "previous_domain_count": 1,
+  "release_digest": "1f6c938a5dd4cc73d4dfd6a1109bcb400ae027c2cf366cfcb821604e374a8ece",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "f58bbdaf0fe7f860a78b043ecb9031e9c7cf1a701027f43021990f6009dc3a42",
   "service_id": "stripe-api",
-  "snapshot_id": "snap-stripe-api-79c8b0fbbd8144c882b7ab5b",
+  "snapshot_content_sha256": "45587da72cf20614da6e80163d70c82bc05d147735c17f113396705af25bc646",
+  "snapshot_id": "snap-stripe-api-1f6c938a5dd4cc73d4dfd6a1",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://docs.stripe.com/api"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
