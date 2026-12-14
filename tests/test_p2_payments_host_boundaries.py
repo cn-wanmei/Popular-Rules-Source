@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import yaml
 
+from source_engine.extract import extract_domains_from_json
 from source_engine.normalize import host_allowed
 
 
@@ -77,3 +78,35 @@ def test_p2_payment_services_remain_review_only():
     for service_id in PAYMENT_BOUNDARIES:
         assert lifecycle[service_id]["state"] == "review"
         assert lifecycle[service_id]["enabled"] is True
+
+
+PAYPAL_API_DOCS_URL = "https://developer.paypal.com/api/rest/requests/"
+PAYPAL_API_OPENAPI_URL = "https://raw.githubusercontent.com/paypal/paypal-rest-api-specifications/1d6f9b9ef2c04cac3e06762addbcb02c5cf93a01/openapi/payments_payment_v2.json"
+
+
+def test_paypal_api_uses_pinned_official_openapi_input():
+    config = _payment_services()["paypal-api"]
+
+    assert PAYPAL_API_DOCS_URL in config["official_sources"]
+    assert PAYPAL_API_OPENAPI_URL in config["official_sources"]
+    assert config["source_bindings"] == [
+        {"url": PAYPAL_API_OPENAPI_URL, "adapter": "official_web"}
+    ]
+
+
+def test_paypal_api_json_extraction_keeps_live_server_and_rejects_sandbox():
+    import json
+
+    payload = {
+        "servers": [
+            {"url": "https://api-m.paypal.com"},
+            {"url": "https://api-m.sandbox.paypal.com"},
+        ]
+    }
+    found = extract_domains_from_json(
+        json.dumps(payload).encode("utf-8"),
+        ("api-m.paypal.com",),
+        (),
+    )
+
+    assert found == ["api-m.paypal.com"]
