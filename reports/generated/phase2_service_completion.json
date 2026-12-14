@@ -471,6 +471,18 @@
       "snapshot_id": "snap-boss-b8731077f1f1142b7d25a49d",
       "verified": true
     },
+    "braintree": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "broadcom": {
       "blockers": [],
       "declared_state": "review",
@@ -2081,6 +2093,30 @@
       "snapshot_id": "snap-panasonic-d9dd1a00047fc636c6e8f220",
       "verified": true
     },
+    "paypal": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
+    "paypal-api": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "perfectworld": {
       "blockers": [],
       "declared_state": "review",
@@ -2472,6 +2508,18 @@
       "release_digest": "41c09bfae0acf920377bc390947fb39cd5aa08297c61851b6aca9b475577bd18",
       "snapshot_id": "snap-starlink-41c09bfae0acf920377bc390",
       "verified": true
+    },
+    "stripe-api": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "stripe-dashboard": {
       "blockers": [],
@@ -2954,6 +3002,18 @@
       "release_digest": "2b53bc5f66746fd60b9ab31cfa882f1aba36ceb6b605bba210a9a6dfd9cc8a35",
       "snapshot_id": "snap-xigua-2b53bc5f66746fd60b9ab31c",
       "verified": true
+    },
+    "xoom": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
     },
     "xunlei": {
       "blockers": [],

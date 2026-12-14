@@ -1,6 +1,6 @@
 # Source 阻塞看板（自动生成）
 
-> generated_at: `2026-12-13T01:17:21Z`
+> generated_at: `2026-12-14T01:49:14Z`
 
 权威：`config/source_canary_state.yaml` + `reports/generated/lifecycle.json`。
 
@@ -14,7 +14,11 @@
 
 | Service | Lifecycle | Release | Domains |
 |---|---|---|---:|
-| — | — | — | — |
+| braintree | REVIEW | NO_SNAPSHOT | 0 |
+| paypal | REVIEW | NO_SNAPSHOT | 0 |
+| paypal-api | REVIEW | NO_SNAPSHOT | 0 |
+| stripe-api | REVIEW | NO_SNAPSHOT | 0 |
+| xoom | REVIEW | NO_SNAPSHOT | 0 |
 
 ## 处理原则
 
