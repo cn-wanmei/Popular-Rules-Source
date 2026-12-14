@@ -39,3 +39,8 @@ services:
   venmo: {provider: paypal, official_source: "https://venmo.com/", exact: [venmo.com], phase: P2}
   slack: {provider: salesforce, official_source: "https://slack.com/help/articles/360001603387-Manage-Slack-connection-issues", exact: [app.slack.com, my.slack.com, wss-backup.slack.com, wss-mobile.slack.com, wss-primary.slack.com], suffix: [slack.com], phase: P2}
   heroku: {provider: salesforce, official_source: "https://devcenter.heroku.com/articles/heroku-dashboard", exact: [api.heroku.com, dashboard.heroku.com, devcenter.heroku.com, www.heroku.com], phase: P2}
+  paypal: {provider: paypal, official_source: "https://www.paypal.com/us/digital-wallet/send-receive-money", exact: [www.paypal.com], phase: P2}
+  paypal-api: {provider: paypal, official_source: "https://developer.paypal.com/api/rest/requests/", exact: [api-m.paypal.com], phase: P2}
+  xoom: {provider: paypal, official_source: "https://www.xoom.com/about", exact: [www.xoom.com], phase: P2}
+  braintree: {provider: paypal, official_source: "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/", exact: [api.braintreegateway.com, www.braintreegateway.com, gstatic.braintreegateway.com, payments.braintree-api.com], phase: P2}
+  stripe-api: {provider: stripe, official_source: "https://docs.stripe.com/api", exact: [api.stripe.com], phase: P2}
