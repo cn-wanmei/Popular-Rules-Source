@@ -2883,6 +2883,29 @@ services:
       min_confidence: high
     boundary:
       shared_infrastructure_allowed: false
+  twitter:
+    display_name: X
+    ecosystem: xai
+    official_sources:
+    - https://x.com/
+    - https://help.x.com/en/rules-and-policies/x-cookies
+    - https://help.x.com/en/using-x/url-shortener
+    allowed_host_suffixes:
+    - x.com
+    - twitter.com
+    allowed_host_exact:
+    - t.co
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
   xai-grok:
     display_name: Grok
     ecosystem: xai
