@@ -4,24 +4,47 @@
       "asset_id": "sha256:89dfefabc575df879cb8c3c8364bc25e332c3de60e08f5fa0141948a521f5fa6",
       "classification": "service",
       "evidence_ids": [
-        "EV-amazonpay-001-df226962cf62"
+        "EV-amazonpay-001-39001aa19a9c"
       ],
       "service_id": "amazonpay",
       "type": "domain",
       "value": "pay.amazon.com"
     }
   ],
-  "content_digest": "66b217fc7a9079d14dc2c739eebe5371e1538d0778536c28faaf520fba25d525",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "d1f8d547d93b68c609b9aabf320e997ffcada3c0fcc94539b00eaa39d34ca25a",
+  "created_at": "2026-12-15T21:45:55.350332+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "pay.amazon.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "pay.amazon.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "df226962cf629e25f85cd209dfbea79862e7913139ee4df203bd980fd05ae801",
+      "content_hash": "39001aa19a9c99616530068722cd8daa75f96885ee5ec15d4480f90860c5685b",
       "domains_extracted": 1,
-      "evidence_id": "EV-amazonpay-001-df226962cf62",
+      "evidence_id": "EV-amazonpay-001-39001aa19a9c",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://pay.amazon.com/",
-      "retrieved_at": "2026-12-12T21:52:51.364158+00:00",
+      "retrieved_at": "2026-12-15T21:45:55.194355+00:00",
       "service_id": "amazonpay",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -30,7 +53,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "d8ab6a494c5d6366035099046fb0c51bb8054b9ccc3fe36a495d4c36c808d3d8",
+  "evidence_digest": "b5ad75b5f6ec21c6752235ce0fc3cc38a3508395b61d613ce4feb471e67b3d7c",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -49,16 +72,36 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "055814fa01db765f611f00f838dbb8eee8b589142f4ffd25e4dbecf02facd03a",
-  "release_digest": "db5f6369bf559df919bb7b1ade462d850c3950fe22d994179f2de31715fec226",
+  "previous_domain_count": 1,
+  "release_digest": "9295f54ec4099178f1691991143bac5b540750a56e1aff69d74eb9eb865ea40f",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "72c5ec82f9568b7857f07e726cc92a158d9537bd6cc478e095da763bc98d13e4",
   "service_id": "amazonpay",
-  "snapshot_id": "snap-amazonpay-db5f6369bf559df919bb7b1a",
+  "snapshot_content_sha256": "d1f8d547d93b68c609b9aabf320e997ffcada3c0fcc94539b00eaa39d34ca25a",
+  "snapshot_id": "snap-amazonpay-9295f54ec4099178f1691991",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://pay.amazon.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

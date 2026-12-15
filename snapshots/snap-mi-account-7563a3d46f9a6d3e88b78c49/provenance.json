@@ -1,0 +1,101 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:7338d9e0f48704e43a7afaf3c2f675939389501a1d1143d451b9d28ba6df4493",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-mi-account-001-fec1e1b56526",
+        "EV-mi-account-002-4aeeb8e1a10c"
+      ],
+      "service_id": "mi-account",
+      "type": "domain",
+      "value": "account.xiaomi.com"
+    },
+    {
+      "asset_id": "sha256:27726a9edb2c79c5f1763af1ad88afaff2f2426aa0d6f0f3351cee78045b5464",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-mi-account-001-fec1e1b56526"
+      ],
+      "service_id": "mi-account",
+      "type": "domain",
+      "value": "id.mi.com"
+    },
+    {
+      "asset_id": "sha256:faca8c599162bb15ee2580c44f0aff5dca1b092f4b6fae42adc098f7f121e7ce",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-mi-account-002-4aeeb8e1a10c"
+      ],
+      "service_id": "mi-account",
+      "type": "domain",
+      "value": "www.account.xiaomi.com"
+    }
+  ],
+  "content_digest": "2261d098da2f1a579375b7997c394476eef6860e1e06f4189a286bcf2191127a",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "fec1e1b56526700e8975ef97f35cb37b9e50c4a47650a0d706990ef2c5ddd545",
+      "domains_extracted": 2,
+      "evidence_id": "EV-mi-account-001-fec1e1b56526",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://account.xiaomi.com/helpcenter/faq/en_US/01.guide/02.login/faq-1",
+      "retrieved_at": "2026-12-15T21:48:34.537114+00:00",
+      "service_id": "mi-account",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://account.xiaomi.com/helpcenter/faq/en_US/01.guide/02.login/faq-1",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "4aeeb8e1a10c0debe6d5a75051b29cb53fbc805017ccb2e0b8fe918866a63c8b",
+      "domains_extracted": 2,
+      "evidence_id": "EV-mi-account-002-4aeeb8e1a10c",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://static.account.xiaomi.com/html/agreement/user/en_US.html",
+      "retrieved_at": "2026-12-15T21:48:35.529159+00:00",
+      "service_id": "mi-account",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://static.account.xiaomi.com/html/agreement/user/en_US.html",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "bfccff885cdff9d8a3d61dc0dc656ab373e674713d4efdc8b37aba04508f5ee0",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "1117c35d89fcb0604649fa5e28f87eb37f516cb8cbf18dffd528153595b0c3e9",
+  "release_digest": "7563a3d46f9a6d3e88b78c4975664a8ec3b9b66951e5fb43c3be08554738e1c3",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "mi-account",
+  "snapshot_id": "snap-mi-account-7563a3d46f9a6d3e88b78c49",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content_digest": "dc38d2e5cfe338e34ab9cdfe29e63436d3dc07d84d8c49057b689f68dfd66568",
+  "domains": [
+    "mail.126.com",
+    "mail.163.com",
+    "mail.yeah.net"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "neteasemail",
+  "source_hashes": [
+    "0a88e781cdf43b7b409ea1ff8521326a6896f79eb49275477ef4585c6c831ee9",
+    "0f98b06edf7a1a6b676dca021beff72feab94fe0596574f04754527db23504cf",
+    "3f2a957e1f2c4e2f2c47c6e65a34f6f912037bdaa43ff0bc3d096e1fa7d18b88"
+  ]
+}

@@ -4,8 +4,8 @@
       "asset_id": "sha256:01ae6e2e50d543edfb11c1396ab0804f4f5f692a0098ce04e1267fa0b8131420",
       "classification": "service",
       "evidence_ids": [
-        "EV-bitbucket-002-d6924805a83c",
-        "EV-bitbucket-004-79fbd6beb639"
+        "EV-bitbucket-002-951ec6b04e6b",
+        "EV-bitbucket-004-033d6018a4cf"
       ],
       "service_id": "bitbucket",
       "type": "domain",
@@ -15,8 +15,8 @@
       "asset_id": "sha256:39e4b212acb1546b4bed3ea0a0e0ba6c00104a125a9951bdbc5f3ee0433519bb",
       "classification": "service",
       "evidence_ids": [
-        "EV-bitbucket-002-d6924805a83c",
-        "EV-bitbucket-004-79fbd6beb639"
+        "EV-bitbucket-002-951ec6b04e6b",
+        "EV-bitbucket-004-033d6018a4cf"
       ],
       "service_id": "bitbucket",
       "type": "domain",
@@ -26,10 +26,10 @@
       "asset_id": "sha256:e13dd994876fe8cb1e633a325990006992189a0c39f0f7964d8d749c722a8f63",
       "classification": "service",
       "evidence_ids": [
-        "EV-bitbucket-001-7c52d68cdb2e",
-        "EV-bitbucket-002-d6924805a83c",
-        "EV-bitbucket-003-4d173d3c5bbe",
-        "EV-bitbucket-004-79fbd6beb639"
+        "EV-bitbucket-001-729304e8f010",
+        "EV-bitbucket-002-951ec6b04e6b",
+        "EV-bitbucket-003-9599a7028b1e",
+        "EV-bitbucket-004-033d6018a4cf"
       ],
       "service_id": "bitbucket",
       "type": "domain",
@@ -39,25 +39,54 @@
       "asset_id": "sha256:b7c27b25689733101d5d980fd469a3a17663941c15b23404a4d1170a90004c49",
       "classification": "service",
       "evidence_ids": [
-        "EV-bitbucket-003-4d173d3c5bbe",
-        "EV-bitbucket-004-79fbd6beb639"
+        "EV-bitbucket-003-9599a7028b1e",
+        "EV-bitbucket-004-033d6018a4cf"
       ],
       "service_id": "bitbucket",
       "type": "domain",
       "value": "ssh.bitbucket.org"
     }
   ],
-  "content_digest": "c9ce02177543aadb3225e31db67afa64d0a829a4015c67d2a419291d2ee83353",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "ab48b2566fa06ccb4febdfab0753099e84350b4ab32bffc65084d52bd6192cc5",
+  "created_at": "2026-12-15T21:46:26.144403+00:00",
+  "domain_count": 4,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 4,
+    "previous_count": 4,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "altssh.bitbucket.org",
+      "api.bitbucket.org",
+      "bitbucket.org",
+      "ssh.bitbucket.org"
+    ],
+    "unchanged_count": 4
+  },
+  "domains": [
+    "altssh.bitbucket.org",
+    "api.bitbucket.org",
+    "bitbucket.org",
+    "ssh.bitbucket.org"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "7c52d68cdb2ee9a0f1d439a6e5421ba9ee06e5cb7ecaa60343fdfe4247c2e23b",
+      "content_hash": "729304e8f010299e4523dddbe0562697d5a0b7d268e9f2fe229056c20800837c",
       "domains_extracted": 1,
-      "evidence_id": "EV-bitbucket-001-7c52d68cdb2e",
+      "evidence_id": "EV-bitbucket-001-729304e8f010",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://bitbucket.org/",
-      "retrieved_at": "2026-12-12T21:52:20.102764+00:00",
+      "retrieved_at": "2026-12-15T21:46:23.896136+00:00",
       "service_id": "bitbucket",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -68,12 +97,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "d6924805a83cb2e62928d39003edbf3cabe087806f89825193306522e725d8cd",
+      "content_hash": "951ec6b04e6bf743eff39944cf40978b6fca11e83deb6f19287d59816544a237",
       "domains_extracted": 3,
-      "evidence_id": "EV-bitbucket-002-d6924805a83c",
+      "evidence_id": "EV-bitbucket-002-951ec6b04e6b",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/",
-      "retrieved_at": "2026-12-12T21:52:20.308955+00:00",
+      "retrieved_at": "2026-12-15T21:46:24.650543+00:00",
       "service_id": "bitbucket",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -84,12 +113,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "4d173d3c5bbea61588c90cc57f59c2a5ebb2362d296443a2af6d1643bace64de",
+      "content_hash": "9599a7028b1e1fc69f90cbcc70a0be87e14a7f90c9ffcb871feb362f9864dd17",
       "domains_extracted": 2,
-      "evidence_id": "EV-bitbucket-003-4d173d3c5bbe",
+      "evidence_id": "EV-bitbucket-003-9599a7028b1e",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://developer.atlassian.com/cloud/bitbucket/changelog/",
-      "retrieved_at": "2026-12-12T21:52:20.499754+00:00",
+      "retrieved_at": "2026-12-15T21:46:24.976460+00:00",
       "service_id": "bitbucket",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -100,12 +129,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "79fbd6beb6397eeea8f7af8102f706c7860dff8d518de297231c0b7078c6dca4",
+      "content_hash": "033d6018a4cfbbbc698ed2b870766b1aafe60f894807afac243981843669c573",
       "domains_extracted": 4,
-      "evidence_id": "EV-bitbucket-004-79fbd6beb639",
+      "evidence_id": "EV-bitbucket-004-033d6018a4cf",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://support.atlassian.com/bitbucket-cloud/docs/what-are-the-bitbucket-cloud-ip-addresses-i-should-use-to-configure-my-corporate-firewall/",
-      "retrieved_at": "2026-12-12T21:52:20.635061+00:00",
+      "retrieved_at": "2026-12-15T21:46:25.982888+00:00",
       "service_id": "bitbucket",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -114,7 +143,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "bd005c93d507822e3b41cc68a911d2fb6539e58119f89ca6f9c0cc52de8b83ab",
+  "evidence_digest": "45ffa248512d7ff146f5641667935800e1335a4c646fe3873a46f258a837060a",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -133,16 +162,48 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 10,
+  "official_source_count": 4,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "500c1ba72c1711df13a9d52b3a5860e82715ce19ecc2858ff36ba6be04054551",
-  "release_digest": "9e79edfff6bdc6890206e17ebea2b4412205cfa0a6dbb8f9453af02f0c2e3f3c",
+  "previous_domain_count": 4,
+  "release_digest": "e95fa3d06882b4a1e495c41b35adf3702f6cecc21d615abff3e251345bccd21c",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "452426cb61590fc508b5f4dfde37fed4c3ac18cf602f37b437bc12630da08c82",
   "service_id": "bitbucket",
-  "snapshot_id": "snap-bitbucket-9e79edfff6bdc6890206e17e",
+  "snapshot_content_sha256": "ab48b2566fa06ccb4febdfab0753099e84350b4ab32bffc65084d52bd6192cc5",
+  "snapshot_id": "snap-bitbucket-e95fa3d06882b4a1e495c41b",
+  "source_bindings": [
+    {
+      "adapter": "official_web",
+      "url": "https://bitbucket.org/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://developer.atlassian.com/cloud/bitbucket/changelog/"
+    },
+    {
+      "adapter": "official_web",
+      "url": "https://support.atlassian.com/bitbucket-cloud/docs/what-are-the-bitbucket-cloud-ip-addresses-i-should-use-to-configure-my-corporate-firewall/"
+    }
+  ],
+  "source_count": 4,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 10,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
