@@ -1,0 +1,10 @@
+# Self-built candidate rule asset
+# service_id: twitter
+# provider: xai
+# evidence_mode: official_web
+# status: CANDIDATE
+# Official X Help Center documents .x.com and .twitter.com service domains and t.co link service.
+# Candidate only; shared infrastructure and unverified ancillary domains are intentionally excluded.
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN,t.co
