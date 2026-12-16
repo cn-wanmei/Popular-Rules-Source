@@ -785,6 +785,22 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: self_built_official_wave
+  twitter:
+    display_name: X
+    ecosystem: xai
+    mode: official_web
+    official_sources:
+    - https://x.com/
+    - https://help.x.com/en/rules-and-policies/x-cookies
+    - https://help.x.com/en/using-x/url-shortener
+    allowed_host_exact:
+    - t.co
+    allowed_host_suffixes:
+    - x.com
+    - twitter.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: self_built_official_wave
   xai-grok:
     display_name: Grok
     ecosystem: xai

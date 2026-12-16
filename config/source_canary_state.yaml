@@ -587,6 +587,11 @@ services:
     enabled: true
     reason: p1_p2_self_built_official_entry
     last_transition: '2026-09-26'
+  twitter:
+    state: review
+    enabled: true
+    reason: p1_p2_self_built_official_entry
+    last_transition: '2026-12-15'
   xai-grok:
     state: review
     enabled: true
