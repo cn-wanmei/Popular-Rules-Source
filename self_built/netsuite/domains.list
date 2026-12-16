@@ -1,0 +1,5 @@
+# Official NetSuite dynamic URL discovery endpoints only.
+# Account-specific <accountID>.<service>.netsuite.com URLs are deliberately excluded.
+DOMAIN,webservices.netsuite.com
+DOMAIN,rest.netsuite.com
+DOMAIN,system.netsuite.com
