@@ -1,6 +1,6 @@
 # Source 阻塞看板（自动生成）
 
-> generated_at: `2026-12-14T12:37:43Z`
+> generated_at: `2026-12-16T14:21:32Z`
 
 权威：`config/source_canary_state.yaml` + `reports/generated/lifecycle.json`。
 

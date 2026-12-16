@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "1137975d7cbe4b342911575db5e5feb0e60f0ac8234f09e37fac8ae5601bd38f",
+    "manifest.json": "011ed8911614feb15adc62f62ad1f2941a908b0933e9f60854c3fe19c3ea3932",
+    "provenance.json": "12862e7234e2814e647799cb593db2e3d06ab945daba813fd58b26dc9e3b03b9",
+    "snapshot_content.json": "83bd7c9227cdddd6ae25ac113285749cb539f99377243e3f3bc19d0158d3cdf3"
+  },
+  "content_digest": "1cca9d9e7d7eb822cddccda137d02fb8bc01542d2d46dffe722149d1d48d49bf",
+  "created_at": "2026-12-16T14:20:29.867972+00:00",
+  "evidence_digest": "e52f6b3d74c366bd4980e75a92bc2b1f7bd1c4f9fba9b5b6cf1d879768fa9416",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "762c8ebcc08ebaa8163c86070b09d7704bdd276d85ee23c0865c1cda173632cc",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "53f0d7d91a1f9cf7949b2bff319fb295882b5d21b9286f52c959676740dfbea3",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "trello",
+  "snapshot_id": "snap-trello-53f0d7d91a1f9cf7949b2bff",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}
