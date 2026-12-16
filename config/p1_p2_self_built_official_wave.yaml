@@ -47,4 +47,4 @@ services:
   trello: {provider: atlassian, official_source: "https://support.atlassian.com/trello/docs/configuring-your-firewall-for-trello/", exact: [a.trellocdn.com], suffix: [trello.com, trello.services, trellostatus.com, butlerfortrello.com], phase: P2}
   loom: {provider: atlassian, official_source: "https://support.atlassian.com/loom/kb/domains-protocols-and-ports-required-for-loom-to-work-on-your-servers/", exact: [], suffix: [loom.com], phase: P2}
   statuspage: {provider: atlassian, official_source: "https://support.atlassian.com/statuspage/docs/what-are-the-different-apis-under-statuspage/", exact: [], suffix: [statuspage.io], phase: P2}
-  netsuite: {provider: oracle, official_source: "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html", exact: [webservices.netsuite.com, rest.netsuite.com, system.netsuite.com], phase: P2}
+  netsuite: {provider: oracle, official_source: "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html", exact: [webservices.netsuite.com, rest.netsuite.com, system.netsuite.com], suffix: [], phase: P2}

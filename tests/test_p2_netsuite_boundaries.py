@@ -65,7 +65,7 @@ def test_netsuite_uses_only_official_exact_discovery_hosts_and_stays_review() ->
     assert wave["provider"] == "oracle"
     assert wave["phase"] == "P2"
     assert set(wave["exact"]) == EXPECTED_EXACT
-    assert not wave.get("suffix")
+    assert wave["suffix"] == []
 
     assert _asset_entries() == (EXPECTED_EXACT, set())
 
