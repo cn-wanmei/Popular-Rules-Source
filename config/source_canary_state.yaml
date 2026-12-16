@@ -1562,3 +1562,18 @@ services:
     enabled: true
     reason: p2_payments_official_candidate_discovery_2026-12-14
     last_transition: '2026-12-14'
+  trello:
+    state: review
+    enabled: true
+    reason: p2_atlassian_independent_service_candidates_2026-12-15
+    last_transition: '2026-12-15'
+  loom:
+    state: review
+    enabled: true
+    reason: p2_atlassian_independent_service_candidates_2026-12-15
+    last_transition: '2026-12-15'
+  statuspage:
+    state: review
+    enabled: true
+    reason: p2_atlassian_independent_service_candidates_2026-12-15
+    last_transition: '2026-12-15'

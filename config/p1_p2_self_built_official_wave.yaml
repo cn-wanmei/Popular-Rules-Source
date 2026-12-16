@@ -44,3 +44,6 @@ services:
   xoom: {provider: paypal, official_source: "https://www.xoom.com/about", exact: [www.xoom.com], phase: P2}
   braintree: {provider: paypal, official_source: "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/", exact: [api.braintreegateway.com, www.braintreegateway.com, gstatic.braintreegateway.com, payments.braintree-api.com], phase: P2}
   stripe-api: {provider: stripe, official_source: "https://docs.stripe.com/api", exact: [api.stripe.com], phase: P2}
+  trello: {provider: atlassian, official_source: "https://support.atlassian.com/trello/docs/configuring-your-firewall-for-trello/", exact: [a.trellocdn.com], suffix: [trello.com, trello.services, trellostatus.com, butlerfortrello.com], phase: P2}
+  loom: {provider: atlassian, official_source: "https://support.atlassian.com/loom/kb/domains-protocols-and-ports-required-for-loom-to-work-on-your-servers/", exact: [], suffix: [loom.com], phase: P2}
+  statuspage: {provider: atlassian, official_source: "https://support.atlassian.com/statuspage/docs/what-are-the-different-apis-under-statuspage/", exact: [], suffix: [statuspage.io], phase: P2}
