@@ -2738,3 +2738,19 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: p2_atlassian_independent_service_tree_2026-12-15
+  netsuite:
+    display_name: NetSuite
+    ecosystem: oracle
+    mode: official_web
+    official_sources:
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1498251763.html
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1546938065.html
+    allowed_host_exact:
+    - webservices.netsuite.com
+    - rest.netsuite.com
+    - system.netsuite.com
+    allowed_host_suffixes: []
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_oracle_netsuite_service_tree_2026-12-17

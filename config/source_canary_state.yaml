@@ -1582,3 +1582,8 @@ services:
     enabled: true
     reason: p2_atlassian_independent_service_candidates_2026-12-15
     last_transition: '2026-12-15'
+  netsuite:
+    state: review
+    enabled: true
+    reason: p2_oracle_netsuite_service_tree_2026-12-17
+    last_transition: '2026-12-17'

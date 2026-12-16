@@ -7098,3 +7098,29 @@ services:
       min_confidence: high
     boundary:
       shared_infrastructure_allowed: false
+  netsuite:
+    display_name: NetSuite
+    ecosystem: oracle
+    official_sources:
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1498251763.html
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1546938065.html
+    source_bindings:
+    - url: https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html
+      adapter: self_built
+    allowed_host_exact:
+    - webservices.netsuite.com
+    - rest.netsuite.com
+    - system.netsuite.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false

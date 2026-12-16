@@ -90,3 +90,19 @@ candidates:
       Compass-exclusive hostname. Do not assign api.atlassian.com or
       atlassian.net to Compass as a product-only rule.
     next_action: require_compass_specific_routable_hostname_before_registration
+  netsuite-account-domains:
+    display_name: NetSuite account-specific domains
+    ecosystem: oracle
+    status: review
+    disposition: tenant_specific_account_domains_not_generically_routable
+    official_sources:
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1498251763.html
+    - https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1546938065.html
+    allowed_host_exact: []
+    allowed_host_suffixes: []
+    rationale: >-
+      Oracle documents account-specific service URLs as <account ID>.<service>.netsuite.com
+      and explicitly says not to construct them. Each account's Company URLs tab
+      is authoritative; the correct URLs are account-specific and must be obtained
+      at runtime. Do not create a generic netsuite.com suffix or tenant wildcard.
+    next_action: require_account_scoped_company_urls_or_runtime_discovery_before_routing
