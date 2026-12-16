@@ -2017,6 +2017,18 @@
       "snapshot_id": "snap-linkedin-454eb7556f0cd23a8662a2c1",
       "state": "review"
     },
+    "loom": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "lufax": {
       "content_digest": "65c0423c50672f34b5fa8411ca41cb1a0c1e1ed2666e93c3335f39a5adfdffad",
       "domain_count": 2,
@@ -3001,6 +3013,18 @@
       "snapshot_id": "snap-starlink-41c09bfae0acf920377bc390",
       "state": "review"
     },
+    "statuspage": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "stripe-api": {
       "content_digest": "f5bad28d5055accc8f6ffdd59d4d9842125a13023b5aba689dd7f573c779a987",
       "domain_count": 1,
@@ -3287,6 +3311,18 @@
       "release_digest": "4836a7c531003b2faf336477e3338c7f4f379ef5be8f10cde385315a673186a5",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-transsion-4836a7c531003b2faf336477",
+      "state": "review"
+    },
+    "trello": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
       "state": "review"
     },
     "tsmc": {
