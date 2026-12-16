@@ -1682,16 +1682,14 @@
       "verified": true
     },
     "loom": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "5e59370b6220f28a0d506eead6d340eaebb29da5c67b10d40c6a31198e73c9f8",
+      "snapshot_id": "snap-loom-5e59370b6220f28a0d506eea",
+      "verified": true
     },
     "lufax": {
       "blockers": [],
@@ -2516,16 +2514,14 @@
       "verified": true
     },
     "statuspage": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 1,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "986e08d770de80f957603a400f71328832698d6e5590e63b99a331e87e1655ad",
+      "snapshot_id": "snap-statuspage-986e08d770de80f957603a40",
+      "verified": true
     },
     "stripe-api": {
       "blockers": [],
@@ -2770,16 +2766,14 @@
       "verified": true
     },
     "trello": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 5,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "53f0d7d91a1f9cf7949b2bff319fb295882b5d21b9286f52c959676740dfbea3",
+      "snapshot_id": "snap-trello-53f0d7d91a1f9cf7949b2bff",
+      "verified": true
     },
     "tsmc": {
       "blockers": [],

@@ -2018,15 +2018,15 @@
       "state": "review"
     },
     "loom": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "bc989fe2d9a189a036634013d2b8f93450538c1a828463cb1c257c755c1a9362",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "e4ce06cb31adaec3c79f24bfd64a2884aa5e9a50d39696369f4d928893de99dc",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "159b2d9acb864949e9617c35dc897f8088ede53087515badac148277ad453d5c",
+      "release_digest": "5e59370b6220f28a0d506eead6d340eaebb29da5c67b10d40c6a31198e73c9f8",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-loom-5e59370b6220f28a0d506eea",
       "state": "review"
     },
     "lufax": {
@@ -3014,15 +3014,15 @@
       "state": "review"
     },
     "statuspage": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "cc5d197555c618afe74004a38fcbee19549f0a28d7c2b15ce8846ae7a0caefd3",
+      "domain_count": 1,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "baedba46859fd15079aec503eec2713281f51a36426999fc919826f31cf4a165",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "ff85d9eabf298bb4156b4e7607f5972e404ae0cf20741a5853ee00558927a482",
+      "release_digest": "986e08d770de80f957603a400f71328832698d6e5590e63b99a331e87e1655ad",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-statuspage-986e08d770de80f957603a40",
       "state": "review"
     },
     "stripe-api": {
@@ -3314,15 +3314,15 @@
       "state": "review"
     },
     "trello": {
-      "content_digest": null,
-      "domain_count": 0,
+      "content_digest": "1cca9d9e7d7eb822cddccda137d02fb8bc01542d2d46dffe722149d1d48d49bf",
+      "domain_count": 5,
       "enabled": true,
-      "evidence_digest": null,
-      "generator_digest": null,
-      "policy_digest": null,
-      "release_digest": null,
-      "release_state": "NO_SNAPSHOT",
-      "snapshot_id": null,
+      "evidence_digest": "e52f6b3d74c366bd4980e75a92bc2b1f7bd1c4f9fba9b5b6cf1d879768fa9416",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "762c8ebcc08ebaa8163c86070b09d7704bdd276d85ee23c0865c1cda173632cc",
+      "release_digest": "53f0d7d91a1f9cf7949b2bff319fb295882b5d21b9286f52c959676740dfbea3",
+      "release_state": "CANDIDATE",
+      "snapshot_id": "snap-trello-53f0d7d91a1f9cf7949b2bff",
       "state": "review"
     },
     "tsmc": {

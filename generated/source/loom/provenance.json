@@ -11,30 +11,7 @@
       "value": "loom.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "bc989fe2d9a189a036634013d2b8f93450538c1a828463cb1c257c755c1a9362",
-  "created_at": "2026-12-16T14:19:40.382130+00:00",
-  "domain_count": 1,
-  "domain_diff": {
-    "added": [
-      "loom.com"
-    ],
-    "added_count": 1,
-    "current_count": 1,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "loom.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -72,36 +49,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 1,
-  "official_source_count": 1,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "159b2d9acb864949e9617c35dc897f8088ede53087515badac148277ad453d5c",
-  "previous_domain_count": 0,
   "release_digest": "5e59370b6220f28a0d506eead6d340eaebb29da5c67b10d40c6a31198e73c9f8",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "5d1d571553b01ef95f6df94fdeb119553f30905748fa38af0d6758a3cf306c56",
+  "schema": "source_provenance_v3",
   "service_id": "loom",
-  "snapshot_content_sha256": "bc989fe2d9a189a036634013d2b8f93450538c1a828463cb1c257c755c1a9362",
   "snapshot_id": "snap-loom-5e59370b6220f28a0d506eea",
-  "source_bindings": [
-    {
-      "adapter": "self_built",
-      "url": "https://support.atlassian.com/loom/kb/domains-protocols-and-ports-required-for-loom-to-work-on-your-servers/"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 1,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }
