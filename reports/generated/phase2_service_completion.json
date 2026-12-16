@@ -1681,6 +1681,16 @@
       "snapshot_id": "snap-linkedin-454eb7556f0cd23a8662a2c1",
       "verified": true
     },
+    "loom": {
+      "blockers": [],
+      "declared_state": "review",
+      "domain_count": 1,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": "5e59370b6220f28a0d506eead6d340eaebb29da5c67b10d40c6a31198e73c9f8",
+      "snapshot_id": "snap-loom-5e59370b6220f28a0d506eea",
+      "verified": true
+    },
     "lufax": {
       "blockers": [],
       "declared_state": "review",
@@ -2503,6 +2513,16 @@
       "snapshot_id": "snap-starlink-41c09bfae0acf920377bc390",
       "verified": true
     },
+    "statuspage": {
+      "blockers": [],
+      "declared_state": "review",
+      "domain_count": 1,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": "986e08d770de80f957603a400f71328832698d6e5590e63b99a331e87e1655ad",
+      "snapshot_id": "snap-statuspage-986e08d770de80f957603a40",
+      "verified": true
+    },
     "stripe-api": {
       "blockers": [],
       "declared_state": "review",
@@ -2743,6 +2763,16 @@
       "production_activated": false,
       "release_digest": "4836a7c531003b2faf336477e3338c7f4f379ef5be8f10cde385315a673186a5",
       "snapshot_id": "snap-transsion-4836a7c531003b2faf336477",
+      "verified": true
+    },
+    "trello": {
+      "blockers": [],
+      "declared_state": "review",
+      "domain_count": 5,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": "53f0d7d91a1f9cf7949b2bff319fb295882b5d21b9286f52c959676740dfbea3",
+      "snapshot_id": "snap-trello-53f0d7d91a1f9cf7949b2bff",
       "verified": true
     },
     "tsmc": {

@@ -19,3 +19,74 @@ candidates:
       account, CDN, telemetry, or shared platform endpoints from the device
       listing.
     next_action: require_service_specific_official_runtime_endpoint_before_registration
+  jira:
+    display_name: Jira
+    ecosystem: atlassian
+    status: review
+    disposition: shared_atlassian_host_and_api_surface_no_product_specific_host_proven
+    official_sources:
+    - https://support.atlassian.com/organization-administration/docs/ip-addresses-and-domains-for-atlassian-cloud-products/
+    - https://support.atlassian.com/organization-administration/docs/can-i-change-the-url-used-to-access-a-product/
+    allowed_host_exact: []
+    allowed_host_suffixes: []
+    rationale: >-
+      Atlassian documents atlassian.net and jira.com as shared Jira/Confluence
+      cloud domains, while atlassian.com, atl-paas.net and ss-inf.net are used
+      across Atlassian apps and services. Product identity is expressed in URL
+      paths and tenant context, not a Jira-exclusive hostname. A host-only rule
+      would capture Confluence and other Atlassian services; do not duplicate
+      shared suffixes into a Jira-specific rule.
+    next_action: require_jira_specific_routable_hostname_before_registration
+  confluence:
+    display_name: Confluence
+    ecosystem: atlassian
+    status: review
+    disposition: shared_atlassian_host_and_api_surface_no_product_specific_host_proven
+    official_sources:
+    - https://support.atlassian.com/organization-administration/docs/ip-addresses-and-domains-for-atlassian-cloud-products/
+    - https://support.atlassian.com/organization-administration/docs/can-i-change-the-url-used-to-access-a-product/
+    allowed_host_exact: []
+    allowed_host_suffixes: []
+    rationale: >-
+      Atlassian documents atlassian.net and jira.com as shared Jira/Confluence
+      cloud domains, while atlassian.com, atl-paas.net and ss-inf.net are used
+      across Atlassian apps and services. Confluence Cloud uses the same tenant
+      host as Jira and Jira Service Management. A host-only rule cannot isolate
+      Confluence without capturing sibling products.
+    next_action: require_confluence_specific_routable_hostname_before_registration
+  jira-service-management:
+    display_name: Jira Service Management
+    ecosystem: atlassian
+    status: review
+    disposition: shared_atlassian_host_and_api_surface_no_product_specific_host_proven
+    official_sources:
+    - https://support.atlassian.com/organization-administration/docs/ip-addresses-and-domains-for-atlassian-cloud-products/
+    - https://support.atlassian.com/jira/kb/what-type-of-project-am-i-using/
+    - https://support.atlassian.com/organization-administration/docs/can-i-change-the-url-used-to-access-a-product/
+    allowed_host_exact: []
+    allowed_host_suffixes: []
+    rationale: >-
+      Jira Service Management uses the organization's atlassian.net tenant
+      hostname, with service-desk product identity expressed in the /servicedesk/
+      URL path. Atlassian documents this tenant domain as shared with Jira and
+      Confluence. Host-only routing cannot isolate JSM from those sibling
+      products; do not add the shared suffix as a JSM-only rule.
+    next_action: require_jira_service_management_specific_routable_hostname_before_registration
+  compass:
+    display_name: Compass
+    ecosystem: atlassian
+    status: review
+    disposition: shared_atlassian_host_and_api_surface_no_product_specific_host_proven
+    official_sources:
+    - https://developer.atlassian.com/cloud/compass/rest/v1/intro/
+    - https://developer.atlassian.com/cloud/compass/graphql/
+    - https://support.atlassian.com/organization-administration/docs/ip-addresses-and-domains-for-atlassian-cloud-products/
+    allowed_host_exact: []
+    allowed_host_suffixes: []
+    rationale: >-
+      Compass REST operations use api.atlassian.com/compass/cloud/... and the
+      Atlassian GraphQL gateway uses shared api.atlassian.com or tenant
+      atlassian.net endpoints. These are shared platform/API surfaces, not a
+      Compass-exclusive hostname. Do not assign api.atlassian.com or
+      atlassian.net to Compass as a product-only rule.
+    next_action: require_compass_specific_routable_hostname_before_registration

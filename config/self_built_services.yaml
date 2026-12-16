@@ -2696,3 +2696,45 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: p2_payments_service_tree_2026-12-14
+  trello:
+    display_name: Trello
+    ecosystem: atlassian
+    mode: official_web
+    official_sources:
+    - https://support.atlassian.com/trello/docs/configuring-your-firewall-for-trello/
+    allowed_host_exact:
+    - a.trellocdn.com
+    allowed_host_suffixes:
+    - trello.com
+    - trello.services
+    - trellostatus.com
+    - butlerfortrello.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_atlassian_independent_service_tree_2026-12-15
+  loom:
+    display_name: Loom
+    ecosystem: atlassian
+    mode: official_web
+    official_sources:
+    - https://support.atlassian.com/loom/kb/domains-protocols-and-ports-required-for-loom-to-work-on-your-servers/
+    allowed_host_exact: []
+    allowed_host_suffixes:
+    - loom.com
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_atlassian_independent_service_tree_2026-12-15
+  statuspage:
+    display_name: Statuspage
+    ecosystem: atlassian
+    mode: official_web
+    official_sources:
+    - https://support.atlassian.com/statuspage/docs/what-are-the-different-apis-under-statuspage/
+    - https://developer.statuspage.io/
+    - https://support.atlassian.com/statuspage/docs/set-a-custom-domain-and-ssl/
+    allowed_host_exact: []
+    allowed_host_suffixes:
+    - statuspage.io
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_atlassian_independent_service_tree_2026-12-15

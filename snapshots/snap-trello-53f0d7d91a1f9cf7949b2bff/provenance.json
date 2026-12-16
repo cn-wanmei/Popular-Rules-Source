@@ -1,0 +1,104 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:83e6ae7101790b04b3e00e795e8670246a62b49d8ab93640b14848d6b942e848",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-trello-001-955d424f4396"
+      ],
+      "service_id": "trello",
+      "type": "domain",
+      "value": "a.trellocdn.com"
+    },
+    {
+      "asset_id": "sha256:f26a2c1b348a56f47ea07ece2523e9e8344546bd5ecf0fd53fda58e5eeef91ba",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-trello-001-955d424f4396"
+      ],
+      "service_id": "trello",
+      "type": "domain",
+      "value": "butlerfortrello.com"
+    },
+    {
+      "asset_id": "sha256:81da7a07c45392b1dd420dafe1a3367552854401d3c304f06dd751afb77d13d6",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-trello-001-955d424f4396"
+      ],
+      "service_id": "trello",
+      "type": "domain",
+      "value": "trello.com"
+    },
+    {
+      "asset_id": "sha256:23858c51a59529810336deb840faaf45eeb4b7069daa66506df92d5f729697c2",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-trello-001-955d424f4396"
+      ],
+      "service_id": "trello",
+      "type": "domain",
+      "value": "trello.services"
+    },
+    {
+      "asset_id": "sha256:dcf3f55360fc9952f053ead48982be1c6106fa72ea62441ea89b397647f38e0e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-trello-001-955d424f4396"
+      ],
+      "service_id": "trello",
+      "type": "domain",
+      "value": "trellostatus.com"
+    }
+  ],
+  "content_digest": "1cca9d9e7d7eb822cddccda137d02fb8bc01542d2d46dffe722149d1d48d49bf",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "955d424f43967298186c97309600122372fa98451cab680682285a1e8e99132c",
+      "domains_extracted": 5,
+      "evidence_id": "EV-trello-001-955d424f4396",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://support.atlassian.com/trello/docs/configuring-your-firewall-for-trello/",
+      "retrieved_at": "1797430744508544164",
+      "service_id": "trello",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://support.atlassian.com/trello/docs/configuring-your-firewall-for-trello/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "e52f6b3d74c366bd4980e75a92bc2b1f7bd1c4f9fba9b5b6cf1d879768fa9416",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "762c8ebcc08ebaa8163c86070b09d7704bdd276d85ee23c0865c1cda173632cc",
+  "release_digest": "53f0d7d91a1f9cf7949b2bff319fb295882b5d21b9286f52c959676740dfbea3",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "trello",
+  "snapshot_id": "snap-trello-53f0d7d91a1f9cf7949b2bff",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

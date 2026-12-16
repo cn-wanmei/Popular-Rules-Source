@@ -1,0 +1,6 @@
+# Official Trello first-party host scopes from Atlassian firewall guidance.
+DOMAIN,a.trellocdn.com
+DOMAIN-SUFFIX,trello.com
+DOMAIN-SUFFIX,trello.services
+DOMAIN-SUFFIX,trellostatus.com
+DOMAIN-SUFFIX,butlerfortrello.com
