@@ -76,7 +76,7 @@ def test_netsuite_account_specific_domains_are_non_routable_not_wildcarded() -> 
     assert item["disposition"] == "tenant_specific_account_domains_not_generically_routable"
     assert item["allowed_host_exact"] == []
     assert item["allowed_host_suffixes"] == []
-    assert "do not construct" in item["rationale"].lower()
+    assert "not to construct" in item["rationale"].lower()
     assert item["next_action"].startswith("require_")
 
     # The candidate must never turn account-specific service URLs into a suffix rule.
