@@ -1,0 +1,144 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:e8f29bf9c7c4f29c8c88e9ad90a1e1495dc15a4f02b5c0dea5439735446cfbb7",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "about.x.com"
+    },
+    {
+      "asset_id": "sha256:c7d5a60d5b0a01fb1c52792a9f78d0d5051a70b93b7817263873609a981be85d",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "api.x.com"
+    },
+    {
+      "asset_id": "sha256:20825836ada12981f2a2105937001e42dadef6059912781516bf9e3fcd469221",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "business.x.com"
+    },
+    {
+      "asset_id": "sha256:b69d2a92f4b64918f54c9d2f3318f5abf446e146920c9383292c069104f9e247",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "careers.x.com"
+    },
+    {
+      "asset_id": "sha256:7c71b81761c1e8b6bd3286eef181906e8d14ab573cc83b9859417752b8ce4c07",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "developer.x.com"
+    },
+    {
+      "asset_id": "sha256:38fea426f672a8c9c8ce4e803830470aa2296430e726572bda226d6f859c2a21",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "help.x.com"
+    },
+    {
+      "asset_id": "sha256:cc1a08e18fc679277476f724df3c86800b7dafc891d1a536d8ee92c4e6c327f2",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "support.x.com"
+    },
+    {
+      "asset_id": "sha256:fc4eed814b4fc7f04b83cd1d51d7b4c94556a6ecb00764e416b03bdeebd58bdb",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "t.co"
+    },
+    {
+      "asset_id": "sha256:9e1fd6a9c142bb6b1c4e78b603a58f1f7ebe57ea5db665105178ecb105cf3f9e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-c960b8efd186"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "x.com"
+    }
+  ],
+  "content_digest": "e28a37338262afa7aa58b9a7ffd76c5c66e8903dcd2b08bbf99a059c0a2a4e5c",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "c960b8efd186d3cd0dabe942cc1ee32e4ff7fb9339c9d61aa90ba6fca565d4b9",
+      "domains_extracted": 9,
+      "evidence_id": "EV-twitter-001-c960b8efd186",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://x.com/",
+      "retrieved_at": "2026-12-17T08:35:19.965786+00:00",
+      "service_id": "twitter",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://x.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "5e0f0ab622c28f1192ecb796454c13499b3e71f03b37dc88ff338823f74344fe",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "ae9d9bbfd40ec1d3a67c5f65445bad7d4d814c3ad092946be7227c65069f587d",
+  "release_digest": "4dbf7c4470dd198a03a8ba07c9bd590ca770ed94d4247f1527a58883e3dc58be",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "twitter",
+  "snapshot_id": "snap-twitter-4dbf7c4470dd198a03a8ba07",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
