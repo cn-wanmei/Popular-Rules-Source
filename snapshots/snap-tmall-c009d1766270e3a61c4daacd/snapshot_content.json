@@ -1,0 +1,19 @@
+{
+  "content_digest": "6aecc1cae66e3c6bca3a74cc0ddfb4ad6df6ee8df90266d9206c01f429ee51d4",
+  "domains": [
+    "book.tmall.com",
+    "car.tmall.com",
+    "chaoshi.tmall.com",
+    "detail.tmall.com",
+    "fragment.tmall.com",
+    "jstracker.www.tmall.com",
+    "tmall.com",
+    "www.tmall.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "tmall",
+  "source_hashes": [
+    "fc2f8c90b9a0d33956a937af48f3a52c3b1a3fc1f382391fd0fe9150f514e836"
+  ]
+}

@@ -4,24 +4,47 @@
       "asset_id": "sha256:278e1b3ae9a5110e242e09ec61bfc9d4541e893343cd72e62682c5f6573f1f94",
       "classification": "service",
       "evidence_ids": [
-        "EV-xoom-001-87f2a53e2eda"
+        "EV-xoom-001-6645c5658602"
       ],
       "service_id": "xoom",
       "type": "domain",
       "value": "www.xoom.com"
     }
   ],
-  "content_digest": "b7e9aa8c58c04ea2e3003cb183fc6efcf17889abbc4845d043e50e0c0b3deffa",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "894d1691649436fb902f79d0b654da1ebee34a3634770e79d2a60d777b33f697",
+  "created_at": "2026-12-17T08:35:39.078115+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.xoom.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.xoom.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "87f2a53e2edacad3e7956539ac164fde723fe6d8fc70632fd3743492fd53aa53",
+      "content_hash": "6645c5658602c1ce7d40f2474e380f4c46c89a834599b5672fae0a62056fbe9a",
       "domains_extracted": 1,
-      "evidence_id": "EV-xoom-001-87f2a53e2eda",
+      "evidence_id": "EV-xoom-001-6645c5658602",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.xoom.com/about",
-      "retrieved_at": "2026-12-14T12:35:13.253463+00:00",
+      "retrieved_at": "2026-12-17T08:35:38.938783+00:00",
       "service_id": "xoom",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -30,7 +53,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "0eaabbc7b4ef9103cae6ebc78a5a46571e596556946c419d2ab6ed3e6bb8cf97",
+  "evidence_digest": "805faf125d47042f72eab95f56f69bfd57405c8a196485ff2551f9c64ee002cd",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -49,16 +72,36 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "36e37e0ca6d3c54d273e664bcf597d21a5c950b276d054da4fb50901aab60b9e",
-  "release_digest": "af2d35202a7ef4d41ccb0563c77018cdd5d255e3cf7a20f6b4044f19584db634",
+  "previous_domain_count": 1,
+  "release_digest": "1ab724a233cf147b24a5e8707321caa391ba80e2e27367a00fa2f562366fa75f",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "7f23ef86bac56053efb34ef3d403a1185f331a40cf70dcdd2b91f027f4891e53",
   "service_id": "xoom",
-  "snapshot_id": "snap-xoom-af2d35202a7ef4d41ccb0563",
+  "snapshot_content_sha256": "894d1691649436fb902f79d0b654da1ebee34a3634770e79d2a60d777b33f697",
+  "snapshot_id": "snap-xoom-1ab724a233cf147b24a5e870",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.xoom.com/about"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
