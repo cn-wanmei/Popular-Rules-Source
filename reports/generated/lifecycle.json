@@ -2353,6 +2353,18 @@
       "snapshot_id": "snap-netflix-267e5983ab57eeda50034b48",
       "state": "verified"
     },
+    "netsuite": {
+      "content_digest": null,
+      "domain_count": 0,
+      "enabled": true,
+      "evidence_digest": null,
+      "generator_digest": null,
+      "policy_digest": null,
+      "release_digest": null,
+      "release_state": "NO_SNAPSHOT",
+      "snapshot_id": null,
+      "state": "review"
+    },
     "nintendo": {
       "content_digest": "ef91968695f17d1ed4f948c3fa060d510c5339358d17179464babd6a562d99a8",
       "domain_count": 2,
@@ -3371,6 +3383,18 @@
       "release_digest": "16c26b60e6393f9efcece68972315c6dfd19a386aae0ac2dc07516aa2a41a17f",
       "release_state": "CANDIDATE",
       "snapshot_id": "snap-twitch-16c26b60e6393f9efcece689",
+      "state": "review"
+    },
+    "twitter": {
+      "content_digest": "647c1688375ade0c99303ac436e1da0fc06ae6166bcf51940b56f3829f46c891",
+      "domain_count": 9,
+      "enabled": true,
+      "evidence_digest": "4ca1a5f4803966c92db1f843248b4775181f71dbf47da4cf7654a1be4292e001",
+      "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+      "policy_digest": "ae9d9bbfd40ec1d3a67c5f65445bad7d4d814c3ad092946be7227c65069f587d",
+      "release_digest": "3687a1e96cb97fe39581395d3f0774db45e6e315e78337b8f717766ae64843a2",
+      "release_state": "REVIEW",
+      "snapshot_id": "snap-twitter-3687a1e96cb97fe39581395d",
       "state": "review"
     },
     "umc": {

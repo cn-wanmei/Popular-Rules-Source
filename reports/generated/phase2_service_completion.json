@@ -1961,6 +1961,18 @@
       "snapshot_id": "snap-netflix-267e5983ab57eeda50034b48",
       "verified": true
     },
+    "netsuite": {
+      "blockers": [
+        "no_snapshot"
+      ],
+      "declared_state": "review",
+      "domain_count": 0,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": null,
+      "snapshot_id": null,
+      "verified": false
+    },
     "nintendo": {
       "blockers": [],
       "declared_state": "review",
@@ -2814,6 +2826,19 @@
       "release_digest": "16c26b60e6393f9efcece68972315c6dfd19a386aae0ac2dc07516aa2a41a17f",
       "snapshot_id": "snap-twitch-16c26b60e6393f9efcece689",
       "verified": true
+    },
+    "twitter": {
+      "blockers": [
+        "release_state:REVIEW",
+        "source_errors"
+      ],
+      "declared_state": "review",
+      "domain_count": 9,
+      "enabled": true,
+      "production_activated": false,
+      "release_digest": "3687a1e96cb97fe39581395d3f0774db45e6e315e78337b8f717766ae64843a2",
+      "snapshot_id": "snap-twitter-3687a1e96cb97fe39581395d",
+      "verified": false
     },
     "umc": {
       "blockers": [],

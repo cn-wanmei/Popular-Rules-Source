@@ -91,49 +91,7 @@
       "value": "x.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "647c1688375ade0c99303ac436e1da0fc06ae6166bcf51940b56f3829f46c891",
-  "created_at": "2026-12-17T00:01:16.917739+00:00",
-  "domain_count": 9,
-  "domain_diff": {
-    "added": [
-      "about.x.com",
-      "api.x.com",
-      "business.x.com",
-      "careers.x.com",
-      "developer.x.com",
-      "help.x.com",
-      "support.x.com",
-      "t.co",
-      "x.com"
-    ],
-    "added_count": 9,
-    "current_count": 9,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "about.x.com",
-    "api.x.com",
-    "business.x.com",
-    "careers.x.com",
-    "developer.x.com",
-    "help.x.com",
-    "support.x.com",
-    "t.co",
-    "x.com"
-  ],
-  "errors": [
-    "https://help.x.com/en/rules-and-policies/x-cookies: official_web: https://help.x.com/en/rules-and-policies/x-cookies: 403 Client Error: Forbidden for url: https://help.x.com/en/rules-and-policies/x-cookies",
-    "https://help.x.com/en/using-x/url-shortener: official_web: https://help.x.com/en/using-x/url-shortener: 403 Client Error: Forbidden for url: https://help.x.com/en/using-x/url-shortener"
-  ],
   "evidence": [
     {
       "authority": "official",
@@ -171,46 +129,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 9,
-  "official_source_count": 3,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "ae9d9bbfd40ec1d3a67c5f65445bad7d4d814c3ad092946be7227c65069f587d",
-  "previous_domain_count": 0,
   "release_digest": "3687a1e96cb97fe39581395d3f0774db45e6e315e78337b8f717766ae64843a2",
   "release_identity_version": "2",
-  "release_reasons": [
-    "source_fetch_degraded"
-  ],
-  "release_state": "REVIEW",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "a616f6caf53c44d17ba17489813ea61535e58ab5cd8dbb841ce599dcd08fd975",
+  "schema": "source_provenance_v3",
   "service_id": "twitter",
-  "snapshot_content_sha256": "647c1688375ade0c99303ac436e1da0fc06ae6166bcf51940b56f3829f46c891",
   "snapshot_id": "snap-twitter-3687a1e96cb97fe39581395d",
-  "source_bindings": [
-    {
-      "adapter": null,
-      "url": "https://x.com/"
-    },
-    {
-      "adapter": null,
-      "url": "https://help.x.com/en/rules-and-policies/x-cookies"
-    },
-    {
-      "adapter": null,
-      "url": "https://help.x.com/en/using-x/url-shortener"
-    }
-  ],
-  "source_count": 3,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 9,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }
