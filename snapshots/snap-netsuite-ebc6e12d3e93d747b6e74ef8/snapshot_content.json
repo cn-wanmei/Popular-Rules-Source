@@ -1,0 +1,14 @@
+{
+  "content_digest": "61315987f708bc7499ce10e2382efa2a3065b7147e02cb4696dc37777a180394",
+  "domains": [
+    "rest.netsuite.com",
+    "system.netsuite.com",
+    "webservices.netsuite.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "netsuite",
+  "source_hashes": [
+    "94fc23eb849a8c6c7a287476a2478e4677bb019b90cabb2b257cff3c3b236b2d"
+  ]
+}

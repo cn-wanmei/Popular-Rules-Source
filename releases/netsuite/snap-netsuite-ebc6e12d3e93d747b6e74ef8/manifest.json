@@ -1,0 +1,131 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:53bf4befd7b4ce9d2734b914eda91b63b65b309576f953df7352f29aa526de1c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-netsuite-001-94fc23eb849a"
+      ],
+      "service_id": "netsuite",
+      "type": "domain",
+      "value": "rest.netsuite.com"
+    },
+    {
+      "asset_id": "sha256:27811143e6de55c6c0a9a247b4a7062dcdad76dfd07c37e8c9556cb350caea79",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-netsuite-001-94fc23eb849a"
+      ],
+      "service_id": "netsuite",
+      "type": "domain",
+      "value": "system.netsuite.com"
+    },
+    {
+      "asset_id": "sha256:f38a1c5e45313eff7c9848e924da78b2c990a438179585e9dd9631b8629a221e",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-netsuite-001-94fc23eb849a"
+      ],
+      "service_id": "netsuite",
+      "type": "domain",
+      "value": "webservices.netsuite.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 0.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "61315987f708bc7499ce10e2382efa2a3065b7147e02cb4696dc37777a180394",
+  "created_at": "2026-12-17T00:07:22.808971+00:00",
+  "domain_count": 3,
+  "domain_diff": {
+    "added": [
+      "rest.netsuite.com",
+      "system.netsuite.com",
+      "webservices.netsuite.com"
+    ],
+    "added_count": 3,
+    "current_count": 3,
+    "previous_count": 0,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [],
+    "unchanged_count": 0
+  },
+  "domains": [
+    "rest.netsuite.com",
+    "system.netsuite.com",
+    "webservices.netsuite.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "94fc23eb849a8c6c7a287476a2478e4677bb019b90cabb2b257cff3c3b236b2d",
+      "domains_extracted": 3,
+      "evidence_id": "EV-netsuite-001-94fc23eb849a",
+      "parser_version": "self-built-rule-v1",
+      "resolved_url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html",
+      "retrieved_at": "1797465982713008482",
+      "service_id": "netsuite",
+      "source_method": "self_built",
+      "source_type": "self_built",
+      "source_url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "4eb2618f0b18eb42514921aae5b65b89f384e192c0d916cb4e78a2b1b9c390f2",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 3,
+  "official_source_count": 3,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "f71899b0e553ce6a0e623e349585f2274e2248d4f89b01241c33d9c3bb0875c3",
+  "previous_domain_count": 0,
+  "release_digest": "ebc6e12d3e93d747b6e74ef893a3c363407faa025e008d7b5afebd237a0b95e6",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "7a49493851a135865f2bf6f67ece8331e4e61e021f07231360e33239fd4258a5",
+  "service_id": "netsuite",
+  "snapshot_content_sha256": "61315987f708bc7499ce10e2382efa2a3065b7147e02cb4696dc37777a180394",
+  "snapshot_id": "snap-netsuite-ebc6e12d3e93d747b6e74ef8",
+  "source_bindings": [
+    {
+      "adapter": "self_built",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html"
+    }
+  ],
+  "source_count": 1,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 3,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

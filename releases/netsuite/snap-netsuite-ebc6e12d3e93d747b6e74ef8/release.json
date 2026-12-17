@@ -1,0 +1,33 @@
+{
+  "checksums": {
+    "domains.txt": "00210044379ca39afc4f583ee1ca1a8d2a194cf55ec9f65f7bba4dd34dda5e85",
+    "manifest.json": "e880b059ec38bbfc4369bb2eafa2b36cc4fb7d70ff6c398e509e8d6586d5b9db",
+    "provenance.json": "6e5e5f4d3be80f62fbc812434be82eae05f18f2333b6e846ca44ec3d1911626d",
+    "snapshot_content.json": "9ff415159c3b6e9ebf91ed651ecabc2195a60159313e379f4947ddd3410bf618"
+  },
+  "content_digest": "61315987f708bc7499ce10e2382efa2a3065b7147e02cb4696dc37777a180394",
+  "created_at": "2026-12-17T00:07:59.509009+00:00",
+  "evidence_digest": "4eb2618f0b18eb42514921aae5b65b89f384e192c0d916cb4e78a2b1b9c390f2",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "f71899b0e553ce6a0e623e349585f2274e2248d4f89b01241c33d9c3bb0875c3",
+  "reconciliation": {
+    "status": "PENDING_COLLECTION_AUDIT"
+  },
+  "release_digest": "ebc6e12d3e93d747b6e74ef893a3c363407faa025e008d7b5afebd237a0b95e6",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "netsuite",
+  "snapshot_id": "snap-netsuite-ebc6e12d3e93d747b6e74ef8",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [],
+    "handoff_eligible": true,
+    "release_state": "CANDIDATE"
+  },
+  "version": "0.5.0"
+}
