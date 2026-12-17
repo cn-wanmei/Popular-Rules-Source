@@ -1,6 +1,6 @@
 # Source 阻塞看板（自动生成）
 
-> generated_at: `2026-12-17T00:06:41Z`
+> generated_at: `2026-12-17T00:09:03Z`
 
 权威：`config/source_canary_state.yaml` + `reports/generated/lifecycle.json`。
 
@@ -14,7 +14,7 @@
 
 | Service | Lifecycle | Release | Domains |
 |---|---|---|---:|
-| netsuite | REVIEW | NO_SNAPSHOT | 0 |
+| — | — | — | — |
 
 ## 处理原则
 

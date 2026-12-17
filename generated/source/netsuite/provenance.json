@@ -31,34 +31,7 @@
       "value": "webservices.netsuite.com"
     }
   ],
-  "change_assessment": {
-    "growth_ratio": 0.0,
-    "removal_ratio": 0.0,
-    "status": "OK"
-  },
   "content_digest": "61315987f708bc7499ce10e2382efa2a3065b7147e02cb4696dc37777a180394",
-  "created_at": "2026-12-17T00:07:22.808971+00:00",
-  "domain_count": 3,
-  "domain_diff": {
-    "added": [
-      "rest.netsuite.com",
-      "system.netsuite.com",
-      "webservices.netsuite.com"
-    ],
-    "added_count": 3,
-    "current_count": 3,
-    "previous_count": 0,
-    "removed": [],
-    "removed_count": 0,
-    "unchanged": [],
-    "unchanged_count": 0
-  },
-  "domains": [
-    "rest.netsuite.com",
-    "system.netsuite.com",
-    "webservices.netsuite.com"
-  ],
-  "errors": [],
   "evidence": [
     {
       "authority": "official",
@@ -96,36 +69,16 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
-  "generator_version": "3.1.0",
-  "last_known_good": false,
-  "official_extracted": 3,
-  "official_source_count": 3,
-  "parser_version": "domain-extractor-v4",
   "policy_digest": "f71899b0e553ce6a0e623e349585f2274e2248d4f89b01241c33d9c3bb0875c3",
-  "previous_domain_count": 0,
   "release_digest": "ebc6e12d3e93d747b6e74ef893a3c363407faa025e008d7b5afebd237a0b95e6",
   "release_identity_version": "2",
-  "release_reasons": [],
-  "release_state": "CANDIDATE",
-  "schema": "source_snapshot_v2",
-  "service_config_digest": "7a49493851a135865f2bf6f67ece8331e4e61e021f07231360e33239fd4258a5",
+  "schema": "source_provenance_v3",
   "service_id": "netsuite",
-  "snapshot_content_sha256": "61315987f708bc7499ce10e2382efa2a3065b7147e02cb4696dc37777a180394",
   "snapshot_id": "snap-netsuite-ebc6e12d3e93d747b6e74ef8",
-  "source_bindings": [
-    {
-      "adapter": "self_built",
-      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7094653807.html"
-    }
-  ],
-  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  },
-  "trusted_extracted": 3,
-  "unverified_candidate_count": 0,
-  "unverified_candidate_domains": []
+  }
 }

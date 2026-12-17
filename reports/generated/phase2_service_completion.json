@@ -1962,16 +1962,14 @@
       "verified": true
     },
     "netsuite": {
-      "blockers": [
-        "no_snapshot"
-      ],
+      "blockers": [],
       "declared_state": "review",
-      "domain_count": 0,
+      "domain_count": 3,
       "enabled": true,
       "production_activated": false,
-      "release_digest": null,
-      "snapshot_id": null,
-      "verified": false
+      "release_digest": "ebc6e12d3e93d747b6e74ef893a3c363407faa025e008d7b5afebd237a0b95e6",
+      "snapshot_id": "snap-netsuite-ebc6e12d3e93d747b6e74ef8",
+      "verified": true
     },
     "nintendo": {
       "blockers": [],
