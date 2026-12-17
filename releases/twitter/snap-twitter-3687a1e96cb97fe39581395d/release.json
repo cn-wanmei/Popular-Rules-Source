@@ -1,0 +1,36 @@
+{
+  "checksums": {
+    "domains.txt": "1c6358119215c0f0284f094bd44d04b98756b3276e8f63e322b43c8666390ff8",
+    "manifest.json": "ce2d7c463cd568b29562a9e50173666254df734e9f6dd7a355c11b148991a747",
+    "provenance.json": "fbb98c20b7978e174faa4210dd17f1c02369d422e4c8fbb42722f4c86c4b218b",
+    "snapshot_content.json": "30e2834fa4fcda5a09bf54f625469a6645d3745e41fcbb2476b3605f4192a8ce"
+  },
+  "content_digest": "647c1688375ade0c99303ac436e1da0fc06ae6166bcf51940b56f3829f46c891",
+  "created_at": "2026-12-17T00:01:16.919620+00:00",
+  "evidence_digest": "4ca1a5f4803966c92db1f843248b4775181f71dbf47da4cf7654a1be4292e001",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "policy_digest": "ae9d9bbfd40ec1d3a67c5f65445bad7d4d814c3ad092946be7227c65069f587d",
+  "reconciliation": {
+    "status": "AUDIT_ARCHIVE_ONLY"
+  },
+  "release_digest": "3687a1e96cb97fe39581395d3f0774db45e6e315e78337b8f717766ae64843a2",
+  "release_identity_version": "2",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "schema": "popular_rules_source_release_v1",
+  "service_id": "twitter",
+  "snapshot_id": "snap-twitter-3687a1e96cb97fe39581395d",
+  "validation": {
+    "change_assessment": {
+      "growth_ratio": 0.0,
+      "removal_ratio": 0.0,
+      "status": "OK"
+    },
+    "errors": [
+      "https://help.x.com/en/rules-and-policies/x-cookies: official_web: https://help.x.com/en/rules-and-policies/x-cookies: 403 Client Error: Forbidden for url: https://help.x.com/en/rules-and-policies/x-cookies",
+      "https://help.x.com/en/using-x/url-shortener: official_web: https://help.x.com/en/using-x/url-shortener: 403 Client Error: Forbidden for url: https://help.x.com/en/using-x/url-shortener"
+    ],
+    "handoff_eligible": false,
+    "release_state": "REVIEW"
+  },
+  "version": "0.5.0"
+}
