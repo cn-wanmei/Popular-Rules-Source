@@ -7098,6 +7098,28 @@ services:
       min_confidence: high
     boundary:
       shared_infrastructure_allowed: false
+  java:
+    display_name: Oracle Java Public Release API
+    ecosystem: oracle
+    official_sources:
+    - https://docs.oracle.com/en-us/iaas/jms/doc/public-api-oracle-java-releases.html
+    source_bindings:
+    - url: https://docs.oracle.com/en-us/iaas/jms/doc/public-api-oracle-java-releases.html
+      adapter: self_built
+    allowed_host_exact:
+    - java.oraclecloud.com
+    allowed_host_suffixes: []
+    coverage:
+      domain: review
+      ip: unknown
+      cidr: none
+    source_policy:
+      official_required: true
+      allowed_authorities:
+      - official
+      min_confidence: high
+    boundary:
+      shared_infrastructure_allowed: false
   netsuite:
     display_name: NetSuite
     ecosystem: oracle
