@@ -2738,6 +2738,18 @@ services:
     upstream_binding: null
     current_state: review
     source_of_truth: p2_atlassian_independent_service_tree_2026-12-15
+  java:
+    display_name: Oracle Java Public Release API
+    ecosystem: oracle
+    mode: official_web
+    official_sources:
+    - https://docs.oracle.com/en-us/iaas/jms/doc/public-api-oracle-java-releases.html
+    allowed_host_exact:
+    - java.oraclecloud.com
+    allowed_host_suffixes: []
+    upstream_binding: null
+    current_state: review
+    source_of_truth: p2_oracle_java_public_release_api_2026-12-18
   netsuite:
     display_name: NetSuite
     ecosystem: oracle
