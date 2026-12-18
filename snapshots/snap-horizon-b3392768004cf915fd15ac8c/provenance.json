@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:893029d974f28b4ee374f2ed65e89b38701cac18015c519c623213f11508dcbf",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-horizon-001-07a60e0505d8",
+        "EV-horizon-002-a271c52f0547"
+      ],
+      "service_id": "horizon",
+      "type": "domain",
+      "value": "horizon.meta.com"
+    }
+  ],
+  "content_digest": "a467c33d077f99efbb18eed4b887afd168acf2ae932fb7a198407cecc2d2bc03",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "07a60e0505d86df7b5048f5c34bfbbfd54e6bb7253265bf5ecf51404965dbbe8",
+      "domains_extracted": 1,
+      "evidence_id": "EV-horizon-001-07a60e0505d8",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://horizon.meta.com/",
+      "retrieved_at": "2026-12-18T08:23:08.363122+00:00",
+      "service_id": "horizon",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://horizon.meta.com/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "a271c52f0547a3cfa0e24fbf14f2750532607b641863eb18fd97e35e524b9cc8",
+      "domains_extracted": 1,
+      "evidence_id": "EV-horizon-002-a271c52f0547",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.meta.com/help/",
+      "retrieved_at": "2026-12-18T08:23:09.483850+00:00",
+      "service_id": "horizon",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.meta.com/help/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "4707e79cb7df6efe0d7eee414f245fd7fbe01006369912096e1162d51df538fb",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "323dc695ce34dbb9f46123d221d64e6d449080eeb3aa819c1b586e91ca5cb1e6",
+  "release_digest": "b3392768004cf915fd15ac8c75351ab94cb82c24dbdc4ae6db436f122586e587",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "horizon",
+  "snapshot_id": "snap-horizon-b3392768004cf915fd15ac8c",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
