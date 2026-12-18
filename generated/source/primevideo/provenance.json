@@ -4,25 +4,48 @@
       "asset_id": "sha256:6120792dc1c677b51f547a30e85620100979a8b7951f1f10c80206c02d37bc50",
       "classification": "service",
       "evidence_ids": [
-        "EV-primevideo-001-6f2868bdb81a",
-        "EV-primevideo-002-4ebb93565053"
+        "EV-primevideo-001-eadd6cf63b34",
+        "EV-primevideo-002-50afe1be1093"
       ],
       "service_id": "primevideo",
       "type": "domain",
       "value": "www.primevideo.com"
     }
   ],
-  "content_digest": "ba2d3716cbe77ed7b0b98e22f35c37c571c6b73a4a92537ecb37e18f19a5184c",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "9b286d928b9e9285d390cfc07d0a331dd850c5c3ddf7dbffe69711094a07eb74",
+  "created_at": "2026-12-18T08:24:03.891407+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.primevideo.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.primevideo.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "6f2868bdb81a482372626f830eb94ea8965ac63d3d3ee5a59c8d8f532b222b0f",
+      "content_hash": "eadd6cf63b34872377a7663033457f1e67c63ea363a74570a85d1c1939f7afe9",
       "domains_extracted": 1,
-      "evidence_id": "EV-primevideo-001-6f2868bdb81a",
+      "evidence_id": "EV-primevideo-001-eadd6cf63b34",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.primevideo.com/",
-      "retrieved_at": "2026-12-12T21:52:10.879462+00:00",
+      "retrieved_at": "2026-12-18T08:24:03.248122+00:00",
       "service_id": "primevideo",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -33,12 +56,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "4ebb935650533a6115a58cce474f0a5c0894bb2b56939079ccc04e112412a689",
+      "content_hash": "50afe1be1093a8164ae698c15554d132ab8a0e8dcf999c266075da9ef0ed7dc8",
       "domains_extracted": 1,
-      "evidence_id": "EV-primevideo-002-4ebb93565053",
+      "evidence_id": "EV-primevideo-002-50afe1be1093",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.primevideo.com/help/",
-      "retrieved_at": "2026-12-12T21:52:11.608473+00:00",
+      "retrieved_at": "2026-12-18T08:24:03.807298+00:00",
       "service_id": "primevideo",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -47,7 +70,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "1fa73c6fdf40d5569b7e4780c7712e6fc1c22b22b783676166e9c7742b2692d9",
+  "evidence_digest": "e75cc3f45123db3ffd12a61d4b4bb01cc09b9a9b37125b07bcd53d719460756b",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -66,16 +89,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "a7ba61161964dc6d6b62339c5191a4110ed9e6a0c60b44c39ddb731d4eff63bf",
-  "release_digest": "1b3e83db5e96a6b097bc33ad8723a012b6488a15e3b1ccac9d2aefd308565410",
+  "previous_domain_count": 1,
+  "release_digest": "e7eb9ca68d20f2520a427c85739f9c17d6c9589e66d88b9fedcee974ff5999ed",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "310a813a6f296035f8a772ee5ad1ff464ef51e17d0e01fa66f87ad298245f84c",
   "service_id": "primevideo",
-  "snapshot_id": "snap-primevideo-1b3e83db5e96a6b097bc33ad",
+  "snapshot_content_sha256": "9b286d928b9e9285d390cfc07d0a331dd850c5c3ddf7dbffe69711094a07eb74",
+  "snapshot_id": "snap-primevideo-e7eb9ca68d20f2520a427c85",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.primevideo.com/"
+    },
+    {
+      "adapter": null,
+      "url": "https://www.primevideo.com/help/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
