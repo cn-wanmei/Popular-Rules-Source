@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:53c610a01b5aabe79a4f1e6d4a32800b304bd09bdc84259068d0ea1a01fb91f3",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-instagram-001-b3b526ebff93",
+        "EV-instagram-002-4cb6ac88be2b"
+      ],
+      "service_id": "instagram",
+      "type": "domain",
+      "value": "www.instagram.com"
+    }
+  ],
+  "content_digest": "62f63c9863dc67fa00a0edb673f282d5f46e1428f08d6b33a75b7e81475726cf",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "b3b526ebff9376f76168628a9a7b378f85c4cf185e5ee59a6302d46145545cd3",
+      "domains_extracted": 1,
+      "evidence_id": "EV-instagram-001-b3b526ebff93",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.meta.com/instagram/",
+      "retrieved_at": "2026-12-19T07:59:57.696846+00:00",
+      "service_id": "instagram",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.meta.com/instagram/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "4cb6ac88be2b82933844e1cae516ca8c8268d5d8933032b7afa99dec82370859",
+      "domains_extracted": 1,
+      "evidence_id": "EV-instagram-002-4cb6ac88be2b",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.instagram.com/",
+      "retrieved_at": "2026-12-19T07:59:58.398110+00:00",
+      "service_id": "instagram",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.instagram.com/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "fb338bb3b42ae4af456f87a6b630f0c3ce1e415ebebff8ea186c5301af9d9c2d",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "09fa40bc5749b9e2d2e62660a8521dc8488172ed0d174a9821c9b89c2c0093e6",
+  "release_digest": "fb9b8058a64b67e3dd675c197c9ecd75acd7903a3e9a322b090446b4626149b6",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "instagram",
+  "snapshot_id": "snap-instagram-fb9b8058a64b67e3dd675c19",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}

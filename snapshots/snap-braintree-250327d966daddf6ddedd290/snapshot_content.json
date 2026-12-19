@@ -1,0 +1,16 @@
+{
+  "content_digest": "d02161d179104122c4e355355f1bc3b73d73abc47b99a89ae62da84a7e4c8078",
+  "domains": [
+    "api.braintreegateway.com",
+    "gstatic.braintreegateway.com",
+    "payments.braintree-api.com",
+    "www.braintreegateway.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "braintree",
+  "source_hashes": [
+    "830f3f6450a4db8b0e08bf7369505ef1b559f7438f385a687812b42d02c0f65e",
+    "c4d77c5a7cc6f7600d632736f56fe27ca8bddf41643ba2d057c317d8cac93761"
+  ]
+}

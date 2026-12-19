@@ -4,7 +4,7 @@
       "asset_id": "sha256:635cbe3f88e345e580d829251bc2eff008c5a9efb94dd155f190d20bd3798f1b",
       "classification": "service",
       "evidence_ids": [
-        "EV-tencentmeeting-001-45f5bc7cf8a5"
+        "EV-tencentmeeting-001-1e249656d03d"
       ],
       "service_id": "tencentmeeting",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:a844b1a3fe9aecb835d6ab84b8f4e80c0b2214a426217c5222897899ebb7440d",
       "classification": "service",
       "evidence_ids": [
-        "EV-tencentmeeting-001-45f5bc7cf8a5"
+        "EV-tencentmeeting-001-1e249656d03d"
       ],
       "service_id": "tencentmeeting",
       "type": "domain",
@@ -24,24 +24,51 @@
       "asset_id": "sha256:3f95ab11efecd79e1ba7011e276f0b2e2f21636e1bf04d9e3977ebded1b4f725",
       "classification": "service",
       "evidence_ids": [
-        "EV-tencentmeeting-001-45f5bc7cf8a5"
+        "EV-tencentmeeting-001-1e249656d03d"
       ],
       "service_id": "tencentmeeting",
       "type": "domain",
       "value": "report.meeting.tencent.com"
     }
   ],
-  "content_digest": "9ea1e67c498f4ade36ab622b553d43f31cf893ae76fb4f0348258351e268abaa",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "a422ffc47d203ed48d5209fcdaef7c9e785acb5c01c677942faea83c52830c6b",
+  "created_at": "2026-12-19T08:01:08.887602+00:00",
+  "domain_count": 3,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 3,
+    "previous_count": 3,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "cdn.meeting.tencent.com",
+      "meeting.tencent.com",
+      "report.meeting.tencent.com"
+    ],
+    "unchanged_count": 3
+  },
+  "domains": [
+    "cdn.meeting.tencent.com",
+    "meeting.tencent.com",
+    "report.meeting.tencent.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "45f5bc7cf8a5dd64193562ff7934d25b95616f774c432ceac89fe5288dec85b4",
+      "content_hash": "1e249656d03d07ece91e30a9b9e0fac6d0d9671950398e52c10cae8de010a0a1",
       "domains_extracted": 3,
-      "evidence_id": "EV-tencentmeeting-001-45f5bc7cf8a5",
+      "evidence_id": "EV-tencentmeeting-001-1e249656d03d",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://meeting.tencent.com/",
-      "retrieved_at": "2026-12-12T17:01:01.459540+00:00",
+      "retrieved_at": "2026-12-19T08:01:08.815184+00:00",
       "service_id": "tencentmeeting",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -50,7 +77,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "46d1cebf607587152ad3822beb810c57c669a93c80d84169271b3dbdf5aafab7",
+  "evidence_digest": "7fe02e4048a38d2e6ccb5636ea462bc59223d5e58e3b789f7b7dd0e85ac5d639",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -69,16 +96,36 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 3,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "3007582d5d95028c4fc41eaaa7a0e1f42565b05285b580293711f683217c0a1d",
-  "release_digest": "ab1b13f83897ee3aaa97f1cc7b92b465341ac5c2b39fcc5dda80a25bda361999",
+  "previous_domain_count": 3,
+  "release_digest": "63d641f03c0e8243af52a6f05c94a6effa42843ca2b131bfc16911f71651ff5b",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "5fc6971a499bfe846bb85c6a5cc86b75a48285554dd13fe4dade5ad6d4020655",
   "service_id": "tencentmeeting",
-  "snapshot_id": "snap-tencentmeeting-ab1b13f83897ee3aaa97f1cc",
+  "snapshot_content_sha256": "a422ffc47d203ed48d5209fcdaef7c9e785acb5c01c677942faea83c52830c6b",
+  "snapshot_id": "snap-tencentmeeting-63d641f03c0e8243af52a6f0",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://meeting.tencent.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 3,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
