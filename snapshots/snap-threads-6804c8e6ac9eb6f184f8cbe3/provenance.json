@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:8a0f5ead1a3a47aee397d3d529e25fa0fb45ab250700f465d0b451cfe8a1e3b8",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-threads-001-8b2de4b73420",
+        "EV-threads-002-34216d66c655"
+      ],
+      "service_id": "threads",
+      "type": "domain",
+      "value": "www.threads.com"
+    }
+  ],
+  "content_digest": "51367fed52bf7e25551cc812df15314642a3f8fe48b93170300b5e0371353784",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "8b2de4b73420caf9abbb0dcc978be464e40517abc4fb0bd50fd6f264ca4f350c",
+      "domains_extracted": 1,
+      "evidence_id": "EV-threads-001-8b2de4b73420",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://www.threads.com/",
+      "retrieved_at": "2026-12-19T08:01:11.937450+00:00",
+      "service_id": "threads",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://www.threads.com/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "34216d66c6556b11132d99f8b91b5cd5f35d541f23099818edcbf8776cbd1bd6",
+      "domains_extracted": 1,
+      "evidence_id": "EV-threads-002-34216d66c655",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://about.fb.com/news/2025/04/new-features-threads-web-experience/",
+      "retrieved_at": "2026-12-19T08:01:13.434902+00:00",
+      "service_id": "threads",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://about.fb.com/news/2025/04/new-features-threads-web-experience/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "8cd598a0aabe3db973d86c2c986eaf80b78c4f686efa054fbcf909fd8dab6ca4",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "633b038387257dc86551d1741b6c0d3f20b6b45dc276e978f254f90cb20e0109",
+  "release_digest": "6804c8e6ac9eb6f184f8cbe310830e14dab9ecbd4604146802cb3cff349e67ec",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "threads",
+  "snapshot_id": "snap-threads-6804c8e6ac9eb6f184f8cbe3",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
