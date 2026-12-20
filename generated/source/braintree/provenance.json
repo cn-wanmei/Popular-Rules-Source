@@ -4,7 +4,7 @@
       "asset_id": "sha256:81ef0384c690821c89e1fcb6faba79b70bdbf7e2f72dd249ced537c59f34b446",
       "classification": "service",
       "evidence_ids": [
-        "EV-braintree-001-046ed438bbc2"
+        "EV-braintree-001-aabbb190d317"
       ],
       "service_id": "braintree",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:e28296bed1e0f1565fd107b9c0f3b3eb7dd5345e3345366c8ec94ad0d42953e3",
       "classification": "service",
       "evidence_ids": [
-        "EV-braintree-001-046ed438bbc2"
+        "EV-braintree-001-aabbb190d317"
       ],
       "service_id": "braintree",
       "type": "domain",
@@ -24,7 +24,7 @@
       "asset_id": "sha256:89a4459d6dc8274cd780c01e9c78e8e261a70e1f74eedd0ef85df9736a63917c",
       "classification": "service",
       "evidence_ids": [
-        "EV-braintree-001-046ed438bbc2"
+        "EV-braintree-001-aabbb190d317"
       ],
       "service_id": "braintree",
       "type": "domain",
@@ -34,25 +34,54 @@
       "asset_id": "sha256:acfedc3542e3ab1bc5c4084d4c9bfadfa916e3934c51db69ecdfb437d27079c5",
       "classification": "service",
       "evidence_ids": [
-        "EV-braintree-001-046ed438bbc2",
-        "EV-braintree-002-557c5e497c79"
+        "EV-braintree-001-aabbb190d317",
+        "EV-braintree-002-a200c79a9d08"
       ],
       "service_id": "braintree",
       "type": "domain",
       "value": "www.braintreegateway.com"
     }
   ],
-  "content_digest": "6d6102b5686dc944c231d214ff6e4621fe5945c7dd7fbfb8143a273d1c79127a",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "c2cd4ae62890911f7f10f419e3c14a3b9bd42ecd903bf81807281ca36bd95e68",
+  "created_at": "2026-12-20T08:17:06.494359+00:00",
+  "domain_count": 4,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 4,
+    "previous_count": 4,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "api.braintreegateway.com",
+      "gstatic.braintreegateway.com",
+      "payments.braintree-api.com",
+      "www.braintreegateway.com"
+    ],
+    "unchanged_count": 4
+  },
+  "domains": [
+    "api.braintreegateway.com",
+    "gstatic.braintreegateway.com",
+    "payments.braintree-api.com",
+    "www.braintreegateway.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "046ed438bbc2ab0abac8afc24d94e65aee4d058e03dd44fb39251f7030ee455e",
+      "content_hash": "aabbb190d3171e16fb4cc0243f936ad8a1eec61245a2037e4ddc8c266bee2e4d",
       "domains_extracted": 4,
-      "evidence_id": "EV-braintree-001-046ed438bbc2",
+      "evidence_id": "EV-braintree-001-aabbb190d317",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/",
-      "retrieved_at": "2026-12-14T12:36:30.476272+00:00",
+      "retrieved_at": "2026-12-20T08:17:05.540321+00:00",
       "service_id": "braintree",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -63,12 +92,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "557c5e497c7918f3c36a88bfa83528286a9d7cab2b7a25f6a9b5e32225506d53",
+      "content_hash": "a200c79a9d08894d78656afde5dbe3d024a1a9830b5c6d43e16b07397f373d4f",
       "domains_extracted": 1,
-      "evidence_id": "EV-braintree-002-557c5e497c79",
+      "evidence_id": "EV-braintree-002-a200c79a9d08",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/",
-      "retrieved_at": "2026-12-14T12:36:31.204981+00:00",
+      "retrieved_at": "2026-12-20T08:17:06.367957+00:00",
       "service_id": "braintree",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -77,7 +106,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "b586956a4b8497e49b9aa5e42322edd1c8471dcd43984677abb821e9f7ff8cf2",
+  "evidence_digest": "fe70cb6b0de63b18c71ae22eb2a3a42871b0196b81d246082b1732c5d9a012d6",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -96,16 +125,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 5,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "be63a62823a52a8025dcc94c9874e7a483cc4e7a3e9e82412ea5020313c4bd62",
-  "release_digest": "0b12943222c087b30a9221b34e857b5bae76760d315ccdca122e30bc57a6fcea",
+  "previous_domain_count": 4,
+  "release_digest": "f79c7a8d6f0e373fc10e45730582b31b1cf51faf1f136e9ee5ba055b5c333874",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "ce9ca17c2a56a113d21cde63e26169508105b52ad068ec39d415b076f6288d65",
   "service_id": "braintree",
-  "snapshot_id": "snap-braintree-0b12943222c087b30a9221b3",
+  "snapshot_content_sha256": "c2cd4ae62890911f7f10f419e3c14a3b9bd42ecd903bf81807281ca36bd95e68",
+  "snapshot_id": "snap-braintree-f79c7a8d6f0e373fc10e4573",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/"
+    },
+    {
+      "adapter": null,
+      "url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 5,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

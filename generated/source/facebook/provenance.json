@@ -4,25 +4,48 @@
       "asset_id": "sha256:806e133279610ba174e995c773cb63b6ddd95cbae5a34354e1c93129c84c2b61",
       "classification": "service",
       "evidence_ids": [
-        "EV-facebook-001-4a031f09bc34",
-        "EV-facebook-002-31f7d15c28ce"
+        "EV-facebook-001-c060875dce10",
+        "EV-facebook-002-ce13d9ca0950"
       ],
       "service_id": "facebook",
       "type": "domain",
       "value": "www.facebook.com"
     }
   ],
-  "content_digest": "91d2e754692eee5dad5d4eb99c8acc634f0842e9f349447a0a18135bf9966df3",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "2ff1f2481839ed4d4c428a92fa3614a7527883b95917ee3d69486e06f5b58ea3",
+  "created_at": "2026-12-20T08:17:40.793627+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.facebook.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.facebook.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "4a031f09bc34778f11313f72ec0106a8888fef4e2659a22bf74de4b4296b7126",
+      "content_hash": "c060875dce1050e17299e4a88778989392c68fc840d27196f08b142c61d57d53",
       "domains_extracted": 1,
-      "evidence_id": "EV-facebook-001-4a031f09bc34",
+      "evidence_id": "EV-facebook-001-c060875dce10",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.meta.com/facebook-app/",
-      "retrieved_at": "2026-12-12T21:51:53.806980+00:00",
+      "retrieved_at": "2026-12-20T08:17:39.840063+00:00",
       "service_id": "facebook",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -33,12 +56,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "31f7d15c28ce3eb871b548f018a74c64d42356f61a359e7eca94a834df04c696",
+      "content_hash": "ce13d9ca0950c32579803d52c95bb1c2eb4443ad43c2c5ebe5a4f344943dc3fc",
       "domains_extracted": 1,
-      "evidence_id": "EV-facebook-002-31f7d15c28ce",
+      "evidence_id": "EV-facebook-002-ce13d9ca0950",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.facebook.com/",
-      "retrieved_at": "2026-12-12T21:51:54.929599+00:00",
+      "retrieved_at": "2026-12-20T08:17:40.640261+00:00",
       "service_id": "facebook",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -47,7 +70,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "76c38872506018c97c3592502c1250824c05511f1c8b39a1efee7ed469c958f7",
+  "evidence_digest": "0cc54209d7dbc895c8fab8486bf356ae0cd41133982ae16d2b47c41a07891349",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -66,16 +89,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "7e7e776c81d29b87c0afe26944407e01f738e2e333dbdc642db6c5b6cfc4a5c0",
-  "release_digest": "11b12e8257db27f6214f2f7e328fad3b768431b9e83554bdb577ef0386ecc1fd",
+  "previous_domain_count": 1,
+  "release_digest": "17a3049e64bc70272de3535b6f8270561d89efaeb15281c9f526508457952003",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "a0fadedfae8eef40bc29f0c0f41fe77a0124c37e74300edf9ecfd7b10f1cce00",
   "service_id": "facebook",
-  "snapshot_id": "snap-facebook-11b12e8257db27f6214f2f7e",
+  "snapshot_content_sha256": "2ff1f2481839ed4d4c428a92fa3614a7527883b95917ee3d69486e06f5b58ea3",
+  "snapshot_id": "snap-facebook-17a3049e64bc70272de3535b",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.meta.com/facebook-app/"
+    },
+    {
+      "adapter": null,
+      "url": "https://www.facebook.com/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
