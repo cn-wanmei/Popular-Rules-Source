@@ -1,0 +1,111 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:81ef0384c690821c89e1fcb6faba79b70bdbf7e2f72dd249ced537c59f34b446",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-be2a15fd888b"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "api.braintreegateway.com"
+    },
+    {
+      "asset_id": "sha256:e28296bed1e0f1565fd107b9c0f3b3eb7dd5345e3345366c8ec94ad0d42953e3",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-be2a15fd888b"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "gstatic.braintreegateway.com"
+    },
+    {
+      "asset_id": "sha256:89a4459d6dc8274cd780c01e9c78e8e261a70e1f74eedd0ef85df9736a63917c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-be2a15fd888b"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "payments.braintree-api.com"
+    },
+    {
+      "asset_id": "sha256:acfedc3542e3ab1bc5c4084d4c9bfadfa916e3934c51db69ecdfb437d27079c5",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-be2a15fd888b",
+        "EV-braintree-002-acd7e0e62b97"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "www.braintreegateway.com"
+    }
+  ],
+  "content_digest": "02709a0f4f1545e794085ecf4b531212338fb60384a667d693c61691b9b57272",
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "be2a15fd888be943b46cd7e16dc040ab5dfd305f9ff9d29fb9e2ea5609851dcd",
+      "domains_extracted": 4,
+      "evidence_id": "EV-braintree-001-be2a15fd888b",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/",
+      "retrieved_at": "2026-12-21T09:01:48.322504+00:00",
+      "service_id": "braintree",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "acd7e0e62b97bd170fbd12613b5cac314912bab2183d4976e2654351b07fd1ae",
+      "domains_extracted": 1,
+      "evidence_id": "EV-braintree-002-acd7e0e62b97",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/",
+      "retrieved_at": "2026-12-21T09:01:49.132542+00:00",
+      "service_id": "braintree",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "d89c0a68404b0f92ea31ddcd3bde87094474cf3d6e8e9e43a9f1cddb61c6a33a",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "policy_digest": "be63a62823a52a8025dcc94c9874e7a483cc4e7a3e9e82412ea5020313c4bd62",
+  "release_digest": "5ccbe1beb1bc68dc7d1e9fe32a50a923f32b5c62c03478d30d67fde5c6bc1237",
+  "release_identity_version": "2",
+  "schema": "source_provenance_v3",
+  "service_id": "braintree",
+  "snapshot_id": "snap-braintree-5ccbe1beb1bc68dc7d1e9fe3",
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  }
+}
