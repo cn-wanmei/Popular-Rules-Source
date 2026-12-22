@@ -1,0 +1,164 @@
+{
+  "assets": [
+    {
+      "asset_id": "sha256:81ef0384c690821c89e1fcb6faba79b70bdbf7e2f72dd249ced537c59f34b446",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-69ae3a8328e9"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "api.braintreegateway.com"
+    },
+    {
+      "asset_id": "sha256:e28296bed1e0f1565fd107b9c0f3b3eb7dd5345e3345366c8ec94ad0d42953e3",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-69ae3a8328e9"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "gstatic.braintreegateway.com"
+    },
+    {
+      "asset_id": "sha256:89a4459d6dc8274cd780c01e9c78e8e261a70e1f74eedd0ef85df9736a63917c",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-69ae3a8328e9"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "payments.braintree-api.com"
+    },
+    {
+      "asset_id": "sha256:acfedc3542e3ab1bc5c4084d4c9bfadfa916e3934c51db69ecdfb437d27079c5",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-braintree-001-69ae3a8328e9",
+        "EV-braintree-002-68b3293aad3e"
+      ],
+      "service_id": "braintree",
+      "type": "domain",
+      "value": "www.braintreegateway.com"
+    }
+  ],
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "17530499ac2c7f596a4ff6b64570659b43f77295914c2fba97d560f9b2e7f072",
+  "created_at": "2026-12-22T09:00:14.554487+00:00",
+  "domain_count": 4,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 4,
+    "previous_count": 4,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "api.braintreegateway.com",
+      "gstatic.braintreegateway.com",
+      "payments.braintree-api.com",
+      "www.braintreegateway.com"
+    ],
+    "unchanged_count": 4
+  },
+  "domains": [
+    "api.braintreegateway.com",
+    "gstatic.braintreegateway.com",
+    "payments.braintree-api.com",
+    "www.braintreegateway.com"
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "69ae3a8328e9ead4ebc973b45a48d889838f1389a1042a88f5d6231ea8cf0b9e",
+      "domains_extracted": 4,
+      "evidence_id": "EV-braintree-001-69ae3a8328e9",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/",
+      "retrieved_at": "2026-12-22T09:00:13.840604+00:00",
+      "service_id": "braintree",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/",
+      "status": "verified",
+      "strength": "S3"
+    },
+    {
+      "authority": "official",
+      "confidence": "high",
+      "content_hash": "68b3293aad3e165007b2e21edc51c8e0e8ef068cda9e77f6f449d002c7699aa8",
+      "domains_extracted": 1,
+      "evidence_id": "EV-braintree-002-68b3293aad3e",
+      "parser_version": "domain-extractor-v4",
+      "resolved_url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/",
+      "retrieved_at": "2026-12-22T09:00:14.490380+00:00",
+      "service_id": "braintree",
+      "source_method": "official_web",
+      "source_type": "official_web",
+      "source_url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/",
+      "status": "verified",
+      "strength": "S3"
+    }
+  ],
+  "evidence_digest": "74a7c16a200c7d165af5d158a8a80f5589d8d372dcf2a0e3eefe96419b3efe96",
+  "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
+  "generator_inputs": {
+    "code_inputs": {
+      "source_engine/adapters.py": "987362c5237c3e822eb529ceb71a94c0dd074454e2bf84c20c1a306ff2544838",
+      "source_engine/build.py": "1ab3e042334998c10b4336ce6c12dc67e8b7e9d1e91ffe1cef47f8ea52ac4121",
+      "source_engine/diff.py": "2800cb5ab27cb496c7a2b77308282776199ebc3b5320e67573a343165c4192dd",
+      "source_engine/extract.py": "e0e2e931b7da4ad9257bde9adc70efe747e06c4a2499dc8997a4ed81ec01001a",
+      "source_engine/fetch.py": "506fce62f9eee4c523d89c4cfdd20f9d4a8875fc58d7919ae4b031228281738f",
+      "source_engine/models.py": "4c921c58259274be286fab60e66720258d4aa76142d5c1d8b0e651a025aa8833",
+      "source_engine/normalize.py": "c7d7ce49bed8dd7e8d52de9ad46d757b951a821321bb034873d632aa30996b1a",
+      "source_engine/overrides.py": "81c033664c4f59f7350c340a06dcc07e2487ecefcd84de645427798525d05a6d",
+      "source_engine/policy.py": "7395682932b421deb37e1b449daf6504958eb950e2df13b4a4d1892d86e135d0",
+      "source_engine/tombstone.py": "7d5a04012218c147458dabd3d330af6d13943d8c25e0f86401c51df49be1d2dc"
+    },
+    "config_inputs": {
+      "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
+    }
+  },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 5,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
+  "policy_digest": "be63a62823a52a8025dcc94c9874e7a483cc4e7a3e9e82412ea5020313c4bd62",
+  "previous_domain_count": 4,
+  "release_digest": "3202ab20eb5f02153c2d69d6560f7bea6bbb051d1a5a2f07f489e49b71045acf",
+  "release_identity_version": "2",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "ce9ca17c2a56a113d21cde63e26169508105b52ad068ec39d415b076f6288d65",
+  "service_id": "braintree",
+  "snapshot_content_sha256": "17530499ac2c7f596a4ff6b64570659b43f77295914c2fba97d560f9b2e7f072",
+  "snapshot_id": "snap-braintree-3202ab20eb5f02153c2d69d6",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses/"
+    },
+    {
+      "adapter": null,
+      "url": "https://developer.paypal.com/braintree/articles/get-started/try-it-out/"
+    }
+  ],
+  "source_count": 2,
+  "source_policy": {
+    "allowed_authorities": [
+      "official"
+    ],
+    "official_required": true
+  },
+  "trusted_extracted": 5,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
+}

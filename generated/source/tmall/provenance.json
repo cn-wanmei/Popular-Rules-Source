@@ -4,7 +4,7 @@
       "asset_id": "sha256:25db61baf5e77d450db202ad2bbb1e85a2fb1b93f9659597b3bd73350f162e5f",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -14,7 +14,7 @@
       "asset_id": "sha256:37e05383a2701d40830606a2108ff1b9d1f02e430ed839262243e6a047ce6de6",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -24,7 +24,7 @@
       "asset_id": "sha256:03e1ce68e9592360c4fbd3d4b54dfd55588207262e50b03030612716534f1365",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -34,7 +34,7 @@
       "asset_id": "sha256:8c8f85c3f69c90d11b9120c1de895ecd373da4739ad63e6132707a212d6d6e43",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -44,7 +44,7 @@
       "asset_id": "sha256:57c65f80efd74bf712300035a70d6a818c4419ed99b5072178b6810b8cdd7bed",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -54,7 +54,7 @@
       "asset_id": "sha256:63c5c62fa4b657c0ce92ac6bb1acab2bbe48fed483a20e530526213412fe5ae2",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -64,7 +64,7 @@
       "asset_id": "sha256:2307193736999ac38b4f928873f3befa9450db1922b7354bf002cda9d7b996bb",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
@@ -74,24 +74,61 @@
       "asset_id": "sha256:21a7ab983373e39919b775ce370d79db498a247f1a65b4a9e5ab15c0d394d2ce",
       "classification": "service",
       "evidence_ids": [
-        "EV-tmall-001-6d58d9661f40"
+        "EV-tmall-001-b3ce718689d4"
       ],
       "service_id": "tmall",
       "type": "domain",
       "value": "www.tmall.com"
     }
   ],
-  "content_digest": "d10a86dcd30e94c1ef6c5b3b85677d90617f3f7c42f71c3439c6a071169b19e2",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "ebc66e3c083a09006174e0d5f7761a3295d17e1e58ad5f82cf91780482a71028",
+  "created_at": "2026-12-22T09:02:35.183890+00:00",
+  "domain_count": 8,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 8,
+    "previous_count": 8,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "book.tmall.com",
+      "car.tmall.com",
+      "chaoshi.tmall.com",
+      "detail.tmall.com",
+      "fragment.tmall.com",
+      "jstracker.www.tmall.com",
+      "tmall.com",
+      "www.tmall.com"
+    ],
+    "unchanged_count": 8
+  },
+  "domains": [
+    "book.tmall.com",
+    "car.tmall.com",
+    "chaoshi.tmall.com",
+    "detail.tmall.com",
+    "fragment.tmall.com",
+    "jstracker.www.tmall.com",
+    "tmall.com",
+    "www.tmall.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "6d58d9661f407bc172cbfe7f2b7ad562e3d686eb422e0caf393ff89e0d6efc95",
+      "content_hash": "b3ce718689d4a86df37a2c0de651b843d12c6c0f5b092e9dd348e7a6e5b12576",
       "domains_extracted": 8,
-      "evidence_id": "EV-tmall-001-6d58d9661f40",
+      "evidence_id": "EV-tmall-001-b3ce718689d4",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.tmall.com/",
-      "retrieved_at": "2026-12-12T21:53:33.434411+00:00",
+      "retrieved_at": "2026-12-22T09:02:35.117912+00:00",
       "service_id": "tmall",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -100,7 +137,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "70cf53e872eeaae8af559182cf372b2755c995be395fbc06281765eb4c01adb2",
+  "evidence_digest": "65e34375d3fc87242f514c183c5a64ae4bdbd9dea8de6eb80c3656d4f4702e04",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -119,16 +156,36 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 8,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "b4b1b408ca2bfe03e2af68103ed2e3dc598350120217d287733a119f9c7f82aa",
-  "release_digest": "a4c95a28262b271da5756fb4046b6c336d4207e09f6d8b01d6f9d0136bb4a3eb",
+  "previous_domain_count": 8,
+  "release_digest": "8efe62c96b419a25b81b401c129891887baf321b9a52b68cc5a065e0d43856ef",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "ab6c0e2ee6c27b769daca221f917928fef85158b1d9f98e3b963bb52bf223df2",
   "service_id": "tmall",
-  "snapshot_id": "snap-tmall-a4c95a28262b271da5756fb4",
+  "snapshot_content_sha256": "ebc66e3c083a09006174e0d5f7761a3295d17e1e58ad5f82cf91780482a71028",
+  "snapshot_id": "snap-tmall-8efe62c96b419a25b81b401c",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.tmall.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 8,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
