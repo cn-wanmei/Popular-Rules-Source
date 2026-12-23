@@ -1,20 +1,10 @@
 {
   "assets": [
     {
-      "asset_id": "sha256:e8f29bf9c7c4f29c8c88e9ad90a1e1495dc15a4f02b5c0dea5439735446cfbb7",
-      "classification": "service",
-      "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
-      ],
-      "service_id": "twitter",
-      "type": "domain",
-      "value": "about.x.com"
-    },
-    {
       "asset_id": "sha256:c7d5a60d5b0a01fb1c52792a9f78d0d5051a70b93b7817263873609a981be85d",
       "classification": "service",
       "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
+        "EV-twitter-001-b5d1d6d36261"
       ],
       "service_id": "twitter",
       "type": "domain",
@@ -24,84 +14,100 @@
       "asset_id": "sha256:20825836ada12981f2a2105937001e42dadef6059912781516bf9e3fcd469221",
       "classification": "service",
       "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
+        "EV-twitter-001-b5d1d6d36261"
       ],
       "service_id": "twitter",
       "type": "domain",
       "value": "business.x.com"
     },
     {
-      "asset_id": "sha256:b69d2a92f4b64918f54c9d2f3318f5abf446e146920c9383292c069104f9e247",
-      "classification": "service",
-      "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
-      ],
-      "service_id": "twitter",
-      "type": "domain",
-      "value": "careers.x.com"
-    },
-    {
-      "asset_id": "sha256:7c71b81761c1e8b6bd3286eef181906e8d14ab573cc83b9859417752b8ce4c07",
-      "classification": "service",
-      "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
-      ],
-      "service_id": "twitter",
-      "type": "domain",
-      "value": "developer.x.com"
-    },
-    {
       "asset_id": "sha256:38fea426f672a8c9c8ce4e803830470aa2296430e726572bda226d6f859c2a21",
       "classification": "service",
       "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
+        "EV-twitter-001-b5d1d6d36261"
       ],
       "service_id": "twitter",
       "type": "domain",
       "value": "help.x.com"
     },
     {
+      "asset_id": "sha256:70c3cbb1d576cbf1f4ead48ccc86284d04862770fb6402ba79e706e42c98aaca",
+      "classification": "service",
+      "evidence_ids": [
+        "EV-twitter-001-b5d1d6d36261"
+      ],
+      "service_id": "twitter",
+      "type": "domain",
+      "value": "legal.x.com"
+    },
+    {
       "asset_id": "sha256:cc1a08e18fc679277476f724df3c86800b7dafc891d1a536d8ee92c4e6c327f2",
       "classification": "service",
       "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
+        "EV-twitter-001-b5d1d6d36261"
       ],
       "service_id": "twitter",
       "type": "domain",
       "value": "support.x.com"
     },
     {
-      "asset_id": "sha256:fc4eed814b4fc7f04b83cd1d51d7b4c94556a6ecb00764e416b03bdeebd58bdb",
-      "classification": "service",
-      "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
-      ],
-      "service_id": "twitter",
-      "type": "domain",
-      "value": "t.co"
-    },
-    {
       "asset_id": "sha256:9e1fd6a9c142bb6b1c4e78b603a58f1f7ebe57ea5db665105178ecb105cf3f9e",
       "classification": "service",
       "evidence_ids": [
-        "EV-twitter-001-13acfb9fcebd"
+        "EV-twitter-001-b5d1d6d36261"
       ],
       "service_id": "twitter",
       "type": "domain",
       "value": "x.com"
     }
   ],
-  "content_digest": "647c1688375ade0c99303ac436e1da0fc06ae6166bcf51940b56f3829f46c891",
+  "change_assessment": {
+    "growth_ratio": 0.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "5192e5d9209ba55bbad75943a8eab7d09addf62086badda924749809d3e7dd7a",
+  "created_at": "2026-12-22T09:02:40.631903+00:00",
+  "domain_count": 6,
+  "domain_diff": {
+    "added": [
+      "api.x.com",
+      "business.x.com",
+      "help.x.com",
+      "legal.x.com",
+      "support.x.com",
+      "x.com"
+    ],
+    "added_count": 6,
+    "current_count": 6,
+    "previous_count": 0,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [],
+    "unchanged_count": 0
+  },
+  "domains": [
+    "api.x.com",
+    "business.x.com",
+    "help.x.com",
+    "legal.x.com",
+    "support.x.com",
+    "x.com"
+  ],
+  "errors": [
+    "https://help.x.com/en/rules-and-policies/x-cookies: official_web: https://help.x.com/en/rules-and-policies/x-cookies: 403 Client Error: Forbidden for url: https://help.x.com/en/rules-and-policies/x-cookies",
+    "https://help.x.com/en/using-x/url-shortener: official_web: https://help.x.com/en/using-x/url-shortener: 403 Client Error: Forbidden for url: https://help.x.com/en/using-x/url-shortener"
+  ],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "13acfb9fcebdb35af2cbe3b3aae9d51bf2f6a964d78c50f551cbca9485df7f61",
-      "domains_extracted": 9,
-      "evidence_id": "EV-twitter-001-13acfb9fcebd",
+      "content_hash": "b5d1d6d3626152ef01b811249bddcf426d2400ab14c00804a3dd0212204d6946",
+      "domains_extracted": 6,
+      "evidence_id": "EV-twitter-001-b5d1d6d36261",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://x.com/",
-      "retrieved_at": "2026-12-17T00:01:16.458047+00:00",
+      "retrieved_at": "2026-12-22T09:02:40.367575+00:00",
       "service_id": "twitter",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -110,7 +116,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "4ca1a5f4803966c92db1f843248b4775181f71dbf47da4cf7654a1be4292e001",
+  "evidence_digest": "d198bc778e375b3f1a2110f828e063df43b6c14b173594fa66e36a0661e2b1f4",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -129,16 +135,46 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 6,
+  "official_source_count": 3,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "ae9d9bbfd40ec1d3a67c5f65445bad7d4d814c3ad092946be7227c65069f587d",
-  "release_digest": "3687a1e96cb97fe39581395d3f0774db45e6e315e78337b8f717766ae64843a2",
+  "previous_domain_count": 0,
+  "release_digest": "aa55deea58ceccbf3bcb0c1459fadfd8e03934e3fadd907ca6295666468905d9",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [
+    "source_fetch_degraded"
+  ],
+  "release_state": "REVIEW",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "a616f6caf53c44d17ba17489813ea61535e58ab5cd8dbb841ce599dcd08fd975",
   "service_id": "twitter",
-  "snapshot_id": "snap-twitter-3687a1e96cb97fe39581395d",
+  "snapshot_content_sha256": "5192e5d9209ba55bbad75943a8eab7d09addf62086badda924749809d3e7dd7a",
+  "snapshot_id": "snap-twitter-aa55deea58ceccbf3bcb0c14",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://x.com/"
+    },
+    {
+      "adapter": null,
+      "url": "https://help.x.com/en/rules-and-policies/x-cookies"
+    },
+    {
+      "adapter": null,
+      "url": "https://help.x.com/en/using-x/url-shortener"
+    }
+  ],
+  "source_count": 3,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 6,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
