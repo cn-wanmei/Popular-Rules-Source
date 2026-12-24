@@ -4,25 +4,48 @@
       "asset_id": "sha256:8a0f5ead1a3a47aee397d3d529e25fa0fb45ab250700f465d0b451cfe8a1e3b8",
       "classification": "service",
       "evidence_ids": [
-        "EV-threads-001-7033f954911f",
-        "EV-threads-002-8d277ad1eda5"
+        "EV-threads-001-bc64e57896df",
+        "EV-threads-002-c6a4e7d4dc0d"
       ],
       "service_id": "threads",
       "type": "domain",
       "value": "www.threads.com"
     }
   ],
-  "content_digest": "5a167e5a726d95adfb62d6b980409f7c698af98487a66ab074616dfab5ab763f",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "55e3eef6300e1a0358dc1ab91c9c358fa6c8752d524ba4cc88be374fa436e74c",
+  "created_at": "2026-12-24T08:59:16.703336+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.threads.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.threads.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "7033f954911f65f6d8c64413fdebe8784dc403b0425ae9c37546bff7298ee26c",
+      "content_hash": "bc64e57896df15fc97ebd0503fe42cbeeaee810532828886f481cb350e4322fb",
       "domains_extracted": 1,
-      "evidence_id": "EV-threads-001-7033f954911f",
+      "evidence_id": "EV-threads-001-bc64e57896df",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.threads.com/",
-      "retrieved_at": "2026-12-12T21:53:15.044849+00:00",
+      "retrieved_at": "2026-12-24T08:59:12.458092+00:00",
       "service_id": "threads",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -33,12 +56,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "8d277ad1eda5811225d51c4dfed741742709b037153a3a7617a591066950d3c2",
+      "content_hash": "c6a4e7d4dc0d70ebcc83a1284838d351c32f1036060fb6ea12b758f1ce9acfd4",
       "domains_extracted": 1,
-      "evidence_id": "EV-threads-002-8d277ad1eda5",
+      "evidence_id": "EV-threads-002-c6a4e7d4dc0d",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://about.fb.com/news/2025/04/new-features-threads-web-experience/",
-      "retrieved_at": "2026-12-12T21:53:16.248124+00:00",
+      "retrieved_at": "2026-12-24T08:59:16.599298+00:00",
       "service_id": "threads",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -47,7 +70,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "8f7419fa8eaff84753b1793bccb870e54a95835a56a5f3fe930212f6e8cb5b40",
+  "evidence_digest": "0d93250a50001a87dd0e9affc4c482f30cc5f7f1248dbb4487d846f2d7147779",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -66,16 +89,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "633b038387257dc86551d1741b6c0d3f20b6b45dc276e978f254f90cb20e0109",
-  "release_digest": "f609d5d06a42c5e37636b1417db3f8fd53687ef3dc24a8a998c7817eb0d999f4",
+  "previous_domain_count": 1,
+  "release_digest": "16b788f40a998fcd2fc197334a020234cd93cb2a3c94acad023ee88bb5af1d6a",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "c3c52288b86ec327c84121be1c2189b05487ca3f87cc360f6f8327bba0ecd061",
   "service_id": "threads",
-  "snapshot_id": "snap-threads-f609d5d06a42c5e37636b141",
+  "snapshot_content_sha256": "55e3eef6300e1a0358dc1ab91c9c358fa6c8752d524ba4cc88be374fa436e74c",
+  "snapshot_id": "snap-threads-16b788f40a998fcd2fc19733",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.threads.com/"
+    },
+    {
+      "adapter": null,
+      "url": "https://about.fb.com/news/2025/04/new-features-threads-web-experience/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
