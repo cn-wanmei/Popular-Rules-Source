@@ -4,25 +4,48 @@
       "asset_id": "sha256:c5b4f2f0e29b94716317471427ca0de394e762b0976a23c900dda8d8232573c6",
       "classification": "service",
       "evidence_ids": [
-        "EV-imdb-001-fa2767b29abc",
-        "EV-imdb-002-21db972562e7"
+        "EV-imdb-001-9509b39f1baf",
+        "EV-imdb-002-92c50d432527"
       ],
       "service_id": "imdb",
       "type": "domain",
       "value": "www.imdb.com"
     }
   ],
-  "content_digest": "60954b78bc0f0f9f0d8af439af26aff6c6a178f2b1247fc50e852845e440c0f8",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "20bc62253d48f69ba99c5c3875d643542436f8446e295a2beb299392073d2339",
+  "created_at": "2026-12-25T09:06:33.885053+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.imdb.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.imdb.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "fa2767b29abc6dfc242a767127e1f5aa91c4dc550bdfe941c98d6f889e267fdd",
+      "content_hash": "9509b39f1baf06af00a25a8d9e8dffc50689c648e4a0b7814841eef88dbc76b9",
       "domains_extracted": 1,
-      "evidence_id": "EV-imdb-001-fa2767b29abc",
+      "evidence_id": "EV-imdb-001-9509b39f1baf",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.imdb.com/",
-      "retrieved_at": "2026-12-12T21:51:46.683002+00:00",
+      "retrieved_at": "2026-12-25T09:06:33.584442+00:00",
       "service_id": "imdb",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -33,12 +56,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "21db972562e748697617f73f0c2840d0407924ae6759d9ed28c362f44270b2f0",
+      "content_hash": "92c50d43252732ee67f4f8d83d7febce34b5705819a810271758d4e250a390e9",
       "domains_extracted": 1,
-      "evidence_id": "EV-imdb-002-21db972562e7",
+      "evidence_id": "EV-imdb-002-92c50d432527",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.imdb.com/pressroom/about/",
-      "retrieved_at": "2026-12-12T21:51:46.997799+00:00",
+      "retrieved_at": "2026-12-25T09:06:33.827352+00:00",
       "service_id": "imdb",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -47,7 +70,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "5d91f5fcef01fda4541d60211dc866501b1d0ce6426990f454159608fcd7168c",
+  "evidence_digest": "f256e87ac2612accf1f5a8e3a307b54b139f79da1f25b2b94b0288fc2108a50e",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -66,16 +89,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "fc4456842b50d641f4d1d5e68a7fea425115f2d73303dec6949f8f1a6e95294b",
-  "release_digest": "3b128e853261bbed8ce76eb572a115ad5598eda8aa054f8df7c576328b522061",
+  "previous_domain_count": 1,
+  "release_digest": "b3a6f1d5f1cf8379f12ca56bdaf2651b35294bde52923c4d33917e99c93ccf54",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "dadc3285ec6f9115ad2562a67e73458301d647d95ea7461d0c1432a404c387c1",
   "service_id": "imdb",
-  "snapshot_id": "snap-imdb-3b128e853261bbed8ce76eb5",
+  "snapshot_content_sha256": "20bc62253d48f69ba99c5c3875d643542436f8446e295a2beb299392073d2339",
+  "snapshot_id": "snap-imdb-b3a6f1d5f1cf8379f12ca56b",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.imdb.com/"
+    },
+    {
+      "adapter": null,
+      "url": "https://www.imdb.com/pressroom/about/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
