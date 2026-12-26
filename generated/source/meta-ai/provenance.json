@@ -4,24 +4,47 @@
       "asset_id": "sha256:03699ac76aa20d4af941e3b8fb6c944a9804c45dcff934afc73dd484bf9b47b6",
       "classification": "service",
       "evidence_ids": [
-        "EV-meta-ai-001-206181b73f89"
+        "EV-meta-ai-001-e7f45b4c65b7"
       ],
       "service_id": "meta-ai",
       "type": "domain",
       "value": "meta.ai"
     }
   ],
-  "content_digest": "bdfc79cc6a004a848fe6e27b97e1416dbbeb24e82517abd933cc61d003f240a1",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "4bf9f895fd610c88418e101889c6bfd3a0b90f7a750137a83710812018a42a44",
+  "created_at": "2026-12-26T08:45:30.633012+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "meta.ai"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "meta.ai"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "206181b73f891a223e7711a7bb5561fd049dd937bf68eef7cf574927c01e70eb",
+      "content_hash": "e7f45b4c65b79354fbc6898aa8a2a9303d88a3deda9bfd109c06dd275858a24e",
       "domains_extracted": 1,
-      "evidence_id": "EV-meta-ai-001-206181b73f89",
+      "evidence_id": "EV-meta-ai-001-e7f45b4c65b7",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://ai.meta.com/meta-ai/assistant/",
-      "retrieved_at": "2026-12-12T21:51:50.772570+00:00",
+      "retrieved_at": "2026-12-26T08:45:30.492714+00:00",
       "service_id": "meta-ai",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -30,7 +53,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "03566eabfd19f7ccf9808894dd559f8b79baa0aa690458c660a3917c5a5597dc",
+  "evidence_digest": "0a11d18767fe2815df30d7384e2d95dc605e30cad7f0dc43333597472112e99b",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -49,16 +72,36 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "0890e1e9236d28fae48e0b9233bb7b7594265818732d31e70977f0ffd1badabf",
-  "release_digest": "ff48fee86319a23d47519adba77021fbe161ab2e50d30166f338134edcf687d1",
+  "previous_domain_count": 1,
+  "release_digest": "80f2ea1ef949a00c20512ff3fe4ebd19116678f127968efac9e65480b5550c80",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "0b8fa64d5ab39bd041632aee39b6ad75b3ff9e73624103a1a0591931d7339ec9",
   "service_id": "meta-ai",
-  "snapshot_id": "snap-meta-ai-ff48fee86319a23d47519adb",
+  "snapshot_content_sha256": "4bf9f895fd610c88418e101889c6bfd3a0b90f7a750137a83710812018a42a44",
+  "snapshot_id": "snap-meta-ai-80f2ea1ef949a00c20512ff3",
+  "source_bindings": [
+    {
+      "adapter": "official_web",
+      "url": "https://ai.meta.com/meta-ai/assistant/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
