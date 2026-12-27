@@ -4,25 +4,48 @@
       "asset_id": "sha256:53c610a01b5aabe79a4f1e6d4a32800b304bd09bdc84259068d0ea1a01fb91f3",
       "classification": "service",
       "evidence_ids": [
-        "EV-instagram-001-0b86890bf516",
-        "EV-instagram-002-d4a9bfb20a07"
+        "EV-instagram-001-a521a7d766a8",
+        "EV-instagram-002-07249365c65b"
       ],
       "service_id": "instagram",
       "type": "domain",
       "value": "www.instagram.com"
     }
   ],
-  "content_digest": "948f83937739e139daa977d1b356c686ba24b703c0f46787af55b14781a49cff",
+  "change_assessment": {
+    "growth_ratio": 1.0,
+    "removal_ratio": 0.0,
+    "status": "OK"
+  },
+  "content_digest": "1dc470bb8b7c5d6c4005c018b528fabef204b6451c6274e9df01e92f28cf5a8e",
+  "created_at": "2026-12-27T08:56:45.337809+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 1,
+    "removed": [],
+    "removed_count": 0,
+    "unchanged": [
+      "www.instagram.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "www.instagram.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "0b86890bf516c709dd83066eda1fa2f4bc3b500af6d9ff86288e0f938b751da9",
+      "content_hash": "a521a7d766a8dc675fc9cc288a3df3ae3ad8e8503bd1aba34f550a722c58ab91",
       "domains_extracted": 1,
-      "evidence_id": "EV-instagram-001-0b86890bf516",
+      "evidence_id": "EV-instagram-001-a521a7d766a8",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.meta.com/instagram/",
-      "retrieved_at": "2026-12-12T21:51:54.706594+00:00",
+      "retrieved_at": "2026-12-27T08:56:44.730740+00:00",
       "service_id": "instagram",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -33,12 +56,12 @@
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "d4a9bfb20a07b73e7462a1e98d8124b37c12b35cd9c613519dc45920bb5fac1f",
+      "content_hash": "07249365c65bf0b2a709219f3fdfc0f2c5ab7e8173026106153c7d33b2f7ada2",
       "domains_extracted": 1,
-      "evidence_id": "EV-instagram-002-d4a9bfb20a07",
+      "evidence_id": "EV-instagram-002-07249365c65b",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://www.instagram.com/",
-      "retrieved_at": "2026-12-12T21:51:55.311240+00:00",
+      "retrieved_at": "2026-12-27T08:56:45.224190+00:00",
       "service_id": "instagram",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -47,7 +70,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "9cdc1031d2684c0ac35d3d168ab07a95bcc32bf4c78be676024484ea68c4f044",
+  "evidence_digest": "227a4dfb71a10a20e2a5c7203a869c342ed4a628ab4914c333a0c8ec124eb4f8",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -66,16 +89,40 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 2,
+  "official_source_count": 2,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "09fa40bc5749b9e2d2e62660a8521dc8488172ed0d174a9821c9b89c2c0093e6",
-  "release_digest": "bf90f0a141aece0553014e55a726933a15380a7c050b2371064c7923e1e0921a",
+  "previous_domain_count": 1,
+  "release_digest": "d70cf0000afc7ef44488db26284a89181ccd9067216eb3a623b6d9013a77dfb1",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [],
+  "release_state": "CANDIDATE",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "1c0fc8aaf384c784e29a430bf621b56bd37570a3ee65924f1cf21adcf3e95e85",
   "service_id": "instagram",
-  "snapshot_id": "snap-instagram-bf90f0a141aece0553014e55",
+  "snapshot_content_sha256": "1dc470bb8b7c5d6c4005c018b528fabef204b6451c6274e9df01e92f28cf5a8e",
+  "snapshot_id": "snap-instagram-d70cf0000afc7ef44488db26",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://www.meta.com/instagram/"
+    },
+    {
+      "adapter": null,
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "source_count": 2,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 2,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }

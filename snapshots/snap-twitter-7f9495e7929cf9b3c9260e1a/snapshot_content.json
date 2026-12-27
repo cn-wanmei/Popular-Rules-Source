@@ -1,0 +1,20 @@
+{
+  "content_digest": "d31144353d00a38d6b3e39b99b1f54ed937755f31f87be0ba6ebbad935d5b634",
+  "domains": [
+    "about.x.com",
+    "api.x.com",
+    "business.x.com",
+    "careers.x.com",
+    "developer.x.com",
+    "help.x.com",
+    "legal.x.com",
+    "support.x.com",
+    "x.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "twitter",
+  "source_hashes": [
+    "a79b3fc27f1bcc70eaf2538f4234b40e6aef87dc9d6d563f922d9a20057dd285"
+  ]
+}

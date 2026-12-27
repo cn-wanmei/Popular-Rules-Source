@@ -1,0 +1,14 @@
+{
+  "content_digest": "eafd47663ffefd3c355ff547b9af7aeb604531c1e0f9c04ce5b71d0852989ff9",
+  "domains": [
+    "cdn.meeting.tencent.com",
+    "meeting.tencent.com",
+    "report.meeting.tencent.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "tencentmeeting",
+  "source_hashes": [
+    "f5b88478884630aaea97735e626658d2f7f57ec77b7a64d2fcbb960133eaf100"
+  ]
+}
