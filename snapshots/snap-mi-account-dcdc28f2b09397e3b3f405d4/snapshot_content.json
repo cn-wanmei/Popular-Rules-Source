@@ -1,0 +1,15 @@
+{
+  "content_digest": "161fd2f163cffcae9aff487056e72cbeff15e53388f3ebc7e448b389e748213e",
+  "domains": [
+    "account.xiaomi.com",
+    "id.mi.com",
+    "www.account.xiaomi.com"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "mi-account",
+  "source_hashes": [
+    "2d714cf900cd822bace8ee097f7fd3cf5b6d6462ca1d5430c89fe6ec0d800a03",
+    "4aeeb8e1a10c0debe6d5a75051b29cb53fbc805017ccb2e0b8fe918866a63c8b"
+  ]
+}
