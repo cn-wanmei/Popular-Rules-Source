@@ -1,0 +1,18 @@
+{
+  "content_digest": "2fac80e2951cf7f3a0d2a2ac23f2a0c32d70229f19ae4c1ae22a0f80d1b03c2e",
+  "domains": [
+    "altssh.bitbucket.org",
+    "api.bitbucket.org",
+    "bitbucket.org",
+    "ssh.bitbucket.org"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "bitbucket",
+  "source_hashes": [
+    "181b8f59ae3fa9d9f6e66f7d3ff445586f13aef0525cacc7d7f13b4bc215d0f9",
+    "28069bdbecda50335973a0602b9404f6f558a8a4059ef8e3cbaf7847ec98f950",
+    "567d359337197704d10c0e6ed5eb3eb9e3b1264ef8d8dc8af59241ec0c8cdcac",
+    "c0d6c3f7cdc20efa79d40d787479cb9776426111e2c57650c96b5cf772dce68f"
+  ]
+}
