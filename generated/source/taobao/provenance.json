@@ -4,24 +4,61 @@
       "asset_id": "sha256:1ebd3af642ca29a464a0687cc5ed41dd8fddb6764d225d8128475940cedb083d",
       "classification": "service",
       "evidence_ids": [
-        "EV-taobao-001-a1979a3fc733"
+        "EV-taobao-001-a50fd5b95d46"
       ],
       "service_id": "taobao",
       "type": "domain",
       "value": "open.taobao.com"
     }
   ],
-  "content_digest": "dbe0d99dbf0ba83e41246555af2dda9129c5c88b2d95422a5011e8eb4d32e394",
+  "change_assessment": {
+    "growth_ratio": 0.07142857142857142,
+    "removal_ratio": 0.9285714285714286,
+    "status": "REVIEW_REMOVAL"
+  },
+  "content_digest": "4270669e285c1371a2fe09daa8cb91367cf61fb6e6b714121625f46d2d2fcf36",
+  "created_at": "2026-12-30T09:30:10.415572+00:00",
+  "domain_count": 1,
+  "domain_diff": {
+    "added": [],
+    "added_count": 0,
+    "current_count": 1,
+    "previous_count": 14,
+    "removed": [
+      "alimarket.taobao.com",
+      "eco.taobao.com",
+      "gw.api.taobao.com",
+      "ju.taobao.com",
+      "login.taobao.com",
+      "my.open.taobao.com",
+      "oauth.taobao.com",
+      "open.bbs.taobao.com",
+      "open.m.taobao.com",
+      "tbk.bbs.taobao.com",
+      "trip.taobao.com",
+      "work.open.taobao.com",
+      "www.taobao.com"
+    ],
+    "removed_count": 13,
+    "unchanged": [
+      "open.taobao.com"
+    ],
+    "unchanged_count": 1
+  },
+  "domains": [
+    "open.taobao.com"
+  ],
+  "errors": [],
   "evidence": [
     {
       "authority": "official",
       "confidence": "high",
-      "content_hash": "a1979a3fc7338202f6f57fbe22421aa2d078585162af4dd0559dc11e7c0fd2cb",
+      "content_hash": "a50fd5b95d462d075e8eda5a5411fad021af4f94e3589d1d513b62bcd606f6de",
       "domains_extracted": 1,
-      "evidence_id": "EV-taobao-001-a1979a3fc733",
+      "evidence_id": "EV-taobao-001-a50fd5b95d46",
       "parser_version": "domain-extractor-v4",
       "resolved_url": "https://open.taobao.com/index.htm",
-      "retrieved_at": "2026-12-12T21:51:53.727483+00:00",
+      "retrieved_at": "2026-12-30T09:30:10.297758+00:00",
       "service_id": "taobao",
       "source_method": "official_web",
       "source_type": "official_web",
@@ -30,7 +67,7 @@
       "strength": "S3"
     }
   ],
-  "evidence_digest": "071cadf4fdbafc1cf70ab36324db62745865fd6eef6d4f804532e9e7639af881",
+  "evidence_digest": "30bc829f34d5fbb297e0272c61fe5afa64b3d1db79ba1c65bde785e9eae6bd85",
   "generator_digest": "4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a",
   "generator_inputs": {
     "code_inputs": {
@@ -49,16 +86,38 @@
       "config/source_adapters.yaml": "857de9014ceb9259fe36556a3e5dfe103b0145c618fdd29c3b482634b27f6347"
     }
   },
+  "generator_version": "3.1.0",
+  "last_known_good": false,
+  "official_extracted": 1,
+  "official_source_count": 1,
+  "parser_version": "domain-extractor-v4",
   "policy_digest": "9e38c8ab8072e03dc76b9f462b72c893730db1977cd0bb401988aa2f4e427038",
-  "release_digest": "42ae90924e815be351b53aebe4fab40ee6dc23e58e0f5a575a6e7a275d2ccb12",
+  "previous_domain_count": 14,
+  "release_digest": "cdba6da8ae6f7e54a8130481f50e40fbec849e11997b3cfa826a4c2a069d1b37",
   "release_identity_version": "2",
-  "schema": "source_provenance_v3",
+  "release_reasons": [
+    "count_change:REVIEW_REMOVAL"
+  ],
+  "release_state": "REVIEW",
+  "schema": "source_snapshot_v2",
+  "service_config_digest": "75fd394a59073ca2112861ad162ed815b4265a05d3cba86d56f75b4f7e571d59",
   "service_id": "taobao",
-  "snapshot_id": "snap-taobao-42ae90924e815be351b53aeb",
+  "snapshot_content_sha256": "4270669e285c1371a2fe09daa8cb91367cf61fb6e6b714121625f46d2d2fcf36",
+  "snapshot_id": "snap-taobao-cdba6da8ae6f7e54a8130481",
+  "source_bindings": [
+    {
+      "adapter": null,
+      "url": "https://open.taobao.com/"
+    }
+  ],
+  "source_count": 1,
   "source_policy": {
     "allowed_authorities": [
       "official"
     ],
     "official_required": true
-  }
+  },
+  "trusted_extracted": 1,
+  "unverified_candidate_count": 0,
+  "unverified_candidate_domains": []
 }
