@@ -1,0 +1,19 @@
+{
+  "content_digest": "6b76b047eed72cf866b3d5501b70fc51580abeb843aad058071dccff349e06c7",
+  "domains": [
+    "signal.art",
+    "signal.group",
+    "signal.link",
+    "signal.me",
+    "signal.org",
+    "signal.tube",
+    "signalusers.org",
+    "whispersystems.org"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "signal",
+  "source_hashes": [
+    "da9a0831b23cba20d7b68471fbb63cd423e51e2d39c2d96e263f13bbb98b3735"
+  ]
+}

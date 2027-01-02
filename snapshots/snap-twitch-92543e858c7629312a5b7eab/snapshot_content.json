@@ -1,0 +1,16 @@
+{
+  "content_digest": "277c9ea9e3562cb2ad403c2cc15d9286d45c757ba6b2adce7bb0c08c996e904d",
+  "domains": [
+    "help.twitch.tv",
+    "twitch.tv",
+    "www.twitch.tv"
+  ],
+  "release_identity_version": "2",
+  "schema": "source_snapshot_content_v2",
+  "service_id": "twitch",
+  "source_hashes": [
+    "2483871ee51e803c8ab8482b9574e3346a6a8185ad89a5d45e02b8b79c64412d",
+    "a2996c8fc1fff6223d5414c9ea6fda333e82f4e7ce131f664e1d4dee813f1d5a",
+    "fd4d9ecd8489f399394882bf46c3a2f5977134fed96b8b8013d4f0cabd3989c7"
+  ]
+}
