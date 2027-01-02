@@ -1,0 +1,45 @@
+{
+  "schema": "branch_cleanup_safe_to_delete_v1",
+  "generated_at": "2027-01-02T09:50:00+08:00",
+  "repository": "cn-wanmei/Popular-Rules-Source",
+  "default_branch": "main",
+  "branch_refs_observed": 40,
+  "protected_branches": [
+    "main"
+  ],
+  "candidates": [
+    {
+      "branch": "automation/source-refresh-49000666834",
+      "head": "a8f2d0d188925195cdaade7e8b14e6f2e04b74a6",
+      "relation": "behind",
+      "ahead": 0,
+      "behind": 46,
+      "merge_base": "a8f2d0d188925195cdaade7e8b14e6f2e04b74a6",
+      "last_commit_at": "2026-12-12T17:01:36Z",
+      "author": "github-actions[bot]",
+      "subject": "chore(source): refresh official source snapshots",
+      "associated_prs": [
+        231
+      ],
+      "active_runs": [],
+      "reason": "head is an ancestor of current main; PR #231 is closed; no active workflow runs found for branch"
+    },
+    {
+      "branch": "refresh/official-snapshots-mainline-20261212",
+      "head": "c969b8fe6f52ebf638c89477ef673a23e3cbde19",
+      "relation": "behind",
+      "ahead": 0,
+      "behind": 47,
+      "merge_base": "c969b8fe6f52ebf638c89477ef673a23e3cbde19",
+      "last_commit_at": "2026-12-11T23:39:38Z",
+      "author": "cn-wanmei",
+      "subject": "fix(messenger): validate immutable snapshot provenance",
+      "associated_prs": [],
+      "active_runs": [],
+      "reason": "head is an ancestor of current main; no PR association found; no workflow runs found for branch"
+    }
+  ],
+  "actual_deletions": 0,
+  "deletion_blocker": "Connected GitHub write tools expose no delete_branch/delete_ref operation. Do not simulate deletion with update_ref or force-push.",
+  "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion."
+}
