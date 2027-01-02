@@ -31,3 +31,10 @@
 2. 比较 PR #267 与 #269 的服务集、snapshot IDs、release/provenance/checksum/generator/evidence/policy digests；只有完全替代时才关闭旧批次。
 3. PR 合并后核验 main push CI、Durable Bridge 每个 matrix job、Persist/Seal artifact 和 Phase-2 report。
 4. 仅当 exact-ref 生命周期及 digest 全部合格时，才允许 Collection handoff 生成小范围 binding PR；所有 review/canary 保持隔离。
+
+
+## Branch lifecycle audit — 2027-01-02
+- REST branch enumeration: 40 refs; protected refs reported by branch API: main.
+- Non-default branch comparison: all unique non-default heads compared to main. Safe-to-delete candidates are listed in `BRANCH_CLEANUP_SAFE_TO_DELETE.json`; all other ahead/diverged/P1/P2/open-PR branches are retained.
+- Actual deletions: 0. The connected write API has no delete-branch/delete-ref operation; no update_ref/force-push workaround was used.
+- Classic branch protection API returned 403 Resource not accessible by integration; detailed required-review/check rules are unknown. Branch API protected flags are reported separately.
