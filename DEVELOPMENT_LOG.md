@@ -38,3 +38,7 @@
 - Non-default branch comparison: all unique non-default heads compared to main. Safe-to-delete candidates are listed in `BRANCH_CLEANUP_SAFE_TO_DELETE.json`; all other ahead/diverged/P1/P2/open-PR branches are retained.
 - Actual deletions: 0. The connected write API has no delete-branch/delete-ref operation; no update_ref/force-push workaround was used.
 - Classic branch protection API returned 403 Resource not accessible by integration; detailed required-review/check rules are unknown. Branch API protected flags are reported separately.
+
+
+## Branch comparison summary update — 2027-01-02 09:55 Asia/Shanghai
+Source latest refs=40; non-default=39; 34 unique heads (5 duplicate refs): ahead=18, behind=3, diverged=13, no-common-ancestor=0.
