@@ -41,5 +41,13 @@
   ],
   "actual_deletions": 0,
   "deletion_blocker": "Connected GitHub write tools expose no delete_branch/delete_ref operation. Do not simulate deletion with update_ref or force-push.",
-  "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion."
+  "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion.",
+  "comparison_summary": {
+    "non_default_refs": 39,
+    "unique_heads": 34,
+    "ahead_only": 18,
+    "behind_only": 3,
+    "diverged": 13,
+    "no_common_ancestor": 0
+  }
 }
